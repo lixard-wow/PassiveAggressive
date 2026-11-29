@@ -1,0 +1,1503 @@
+{
+  "researched": "2026-11-29",
+  "instances": [
+    {
+      "id": "ragefire-chasm",
+      "name": "Ragefire Chasm",
+      "kind": "dungeon",
+      "new_in_forever": false,
+      "levels": "13-18",
+      "min_level": 10,
+      "group_size": 5,
+      "zone": "Orgrimmar",
+      "entrance": "Inside the Cleft of Shadow in the middle of Orgrimmar (about 52, 49).",
+      "faction_notes": "Horde dungeon: every quest is Horde-only. Alliance can run it for loot, but must get through Orgrimmar. Hall of Thanes is the Alliance counterpart in Forever.",
+      "theme": "Lava - Troggs - Cultists",
+      "summary": "Short lava cave under Orgrimmar held by troggs and the Searing Blade cult. Easiest dungeon in the game; the only real danger is tight caster packs and patrols in the second half.",
+      "length": "short",
+      "keys_attunement": null,
+      "route": [
+        "Clear the first trogg room. Ragefire Shamans and Troggs come in packs of 3-4.",
+        "Take the small cave off to the right of the first trogg room for Oggleflint (Maur Grimtotem's body is here for the Thunder Bluff quest).",
+        "Go down into the big lava cavern and work along the walkway. Searing Blade Cultists, Enforcers and Warlocks line it, with patrols nearby.",
+        "Kill Taragaman the Hungerer on the center platform of the X-shaped path. Pull him away from the lava edge.",
+        "Before the last room, take the right ramp up to Bazzalan on the upper walkway. His right-side add can be pulled alone first.",
+        "Drop back down and kill Jergosh the Invoker at the back of the last room."
+      ],
+      "tank_quick": [
+        "Searing Blade Warlocks spam Shadow Bolt and have a Voidwalker. Break line of sight so the casters walk to you.",
+        "Watch for patrols joining pulls in the lava cavern.",
+        "Ask for CC (Polymorph) on one add at Oggleflint, Jergosh and Bazzalan.",
+        "Taragaman's Uppercut knocks you back. Keep your back away from the lava.",
+        "Face Oggleflint away from the group (Cleave)."
+      ],
+      "group_quick": [
+        "Interrupt Healing Wave from Ragefire Shamans.",
+        "Kill adds before the boss on every boss pull.",
+        "Bazzalan's Deadly Poison should be cleansed.",
+        "Ranged stand far from Taragaman to avoid Fire Nova."
+      ],
+      "trash": {
+        "priority": [
+          "Searing Blade Warlock - spams Shadow Bolt on the tank and brings a Voidwalker",
+          "Ragefire Shaman - heals other troggs"
+        ],
+        "kick": [
+          "Healing Wave (Ragefire Shaman) - heals the pack and drags the pull out",
+          "Shadow Bolt (Searing Blade Warlock) - heavy damage on the tank"
+        ],
+        "dispel": [
+          "Deadly Poison (Bazzalan) - poison",
+          "Curse of Weakness (Jergosh the Invoker) - curse",
+          "Immolate (Jergosh the Invoker) - magic"
+        ],
+        "danger": [
+          "Searing Blade packs of 2-4 with patrols walking near them in the lava cavern"
+        ]
+      },
+      "bosses": [
+        {
+          "name": "Oggleflint",
+          "optional": false,
+          "where": "Small cave right of the first trogg room",
+          "summary": "Trogg chief with two elite troggs.",
+          "tank": ["CC one trogg, pick up the other and the boss.", "Face Oggleflint away from the group; he uses Cleave."],
+          "healer": ["Steady tank damage; little else."],
+          "dps": ["Kill the free trogg, then the boss, then the CC'd trogg."]
+        },
+        {
+          "name": "Taragaman the Hungerer",
+          "optional": false,
+          "where": "Center platform of the lava cavern",
+          "summary": "Demon with Fire Nova and a knock-up.",
+          "tank": ["Pull him away from the platform edges so Uppercut does not throw you into lava.", "Clear nearby patrols first."],
+          "healer": ["Stay at max range to avoid Fire Nova."],
+          "dps": ["Ranged stay at max range. Melee expect some Fire Nova damage."]
+        },
+        {
+          "name": "Bazzalan",
+          "optional": false,
+          "where": "Upper walkway, up the right ramp before Jergosh",
+          "summary": "Satyr rogue with poison and high single-target damage.",
+          "tank": ["Pull the right-hand add on its own first.", "CC the other add, then tank Bazzalan."],
+          "healer": ["Cleanse Deadly Poison. He hits hard with Sinister Strike."],
+          "dps": ["Burn the boss quickly."]
+        },
+        {
+          "name": "Jergosh the Invoker",
+          "optional": false,
+          "where": "Back of the final room",
+          "summary": "Searing Blade warlock with two adds. Last boss.",
+          "tank": ["CC one add and kill the other first.", "Immolate and Curse of Weakness make him harder to hold; build threat before DPS opens."],
+          "healer": ["Dispel Immolate and remove Curse of Weakness if you can. Mana-heavy for a level 13 healer."],
+          "dps": ["Interrupt Immolate. Kill the free add first."]
+        }
+      ],
+      "notable_loot": [
+        "Orgrimmar quest weapons (dagger, mace, two-hand axe, staff) from Hidden Enemies - everyone",
+        "Robe of Evocation (Jergosh) - casters",
+        "Cursed Felblade (Taragaman) - melee",
+        "Bone Knuckles / Trogg Scepter (Oggleflint, new Forever loot) - melee and casters"
+      ],
+      "quests": [
+        "Hidden Enemies chain - Thrall, Orgrimmar (kill Bazzalan and Jergosh; best rewards)",
+        "Slaying the Beast - Neeru Fireblade, Cleft of Shadow (Taragaman's heart)",
+        "Searching for the Lost Satchel - Rahauro, Thunder Bluff (Maur Grimtotem near Oggleflint)",
+        "Testing an Enemy's Strength - Rahauro, Thunder Bluff (Ragefire Troggs and Shamans)",
+        "The Power to Destroy... - Varimathras, Undercity (two tomes from Searing Blade casters)"
+      ],
+      "sources": [
+        "https://www.wowhead.com/forever/guide=34928",
+        "https://www.wowhead.com/forever/guide=34783",
+        "https://www.warcrafttavern.com/forever/guides/ragefire-chasm/",
+        "https://senseos.gg/guides/wow-forever/dungeons-and-raids/"
+      ],
+      "confidence": "high - Wowhead Forever and Warcraft Tavern Forever guides agree on bosses and level range; mechanics are unchanged from Classic, Forever only swapped some boss loot for new items."
+    },
+    {
+      "id": "wailing-caverns",
+      "name": "Wailing Caverns",
+      "kind": "dungeon",
+      "new_in_forever": false,
+      "levels": "15-24",
+      "min_level": 10,
+      "group_size": 5,
+      "zone": "The Barrens",
+      "entrance": "Cave mouth in the cliff above Lushwater Oasis, Northern Barrens (about 46, 36); the path in is full of elites.",
+      "faction_notes": "Quests come mostly from Horde and neutral givers in the Barrens and Thunder Bluff; the Forever guides list no Alliance-only quests.",
+      "theme": "Cave - Druids - Nightmare",
+      "summary": "Big, winding cave of corrupted druids and deviate beasts. Long and easy to get lost in; the danger is Druids of the Fang putting healers to sleep and the Mutanus event at the end.",
+      "length": "long",
+      "keys_attunement": null,
+      "route": [
+        "Clear the elites on the path outside, then enter. Note the Disciple of Naralex near the start; you return to him at the end.",
+        "Kill Lady Anacondra at a ritual circle on the upper ledges.",
+        "Kill Lord Cobrahn and his three non-elite Deviate Pythons.",
+        "Kresh patrols the stream; pull him when he comes to you.",
+        "Kill Lord Pythas and his pack (a Druid of the Fang and a Deviate Shambler).",
+        "Optional: Skum, guarded by two Druids of the Fang that can be pulled separately. A Deviate Faerie Dragon rare can be up past Skum.",
+        "Kill Lord Serpentis (he can be pulled without extra trash), then Verdan the Everliving, which opens the waterfall shortcut.",
+        "With all four Lords of the Fang dead, talk to the Disciple of Naralex and escort him to Naralex. Kill the add waves, then Mutanus the Devourer."
+      ],
+      "tank_quick": [
+        "Druid of the Fang: one at a time. Ask for CC on any second druid; two Sleeps at once can wipe the group.",
+        "The four Lords all cast Sleep or Druid's Slumber on anyone, including you. Have a melee ready to interrupt.",
+        "Lord Pythas is a multi-elite pull: two druids and a Shambler. CC a druid.",
+        "Kresh has very high armor; it is a long fight for melee groups.",
+        "During the Naralex escort, grab every add that goes for the Disciple; if he dies the event fails until reset.",
+        "Mutanus uses Terrify; clear everything around first so nobody runs into more mobs."
+      ],
+      "group_quick": [
+        "Interrupt Sleep and Druid's Slumber first, Healing Touch second.",
+        "Bring someone who removes poison and disease; both are common here.",
+        "Ranged stand more than 10 yards from Verdan to dodge Grasping Vines.",
+        "Mutanus's Thundercrack hits hard near him; melee need extra healing."
+      ],
+      "trash": {
+        "priority": [
+          "Druid of the Fang - Druid's Slumber and Healing Touch; burst them down one at a time"
+        ],
+        "kick": [
+          "Druid's Slumber (Druid of the Fang, Lord Cobrahn) - 15 sec sleep, often on the healer",
+          "Sleep (Lady Anacondra, Lord Pythas, Lord Serpentis) - removes a player from the fight",
+          "Healing Touch (Druid of the Fang and the Lords) - big self or ally heal",
+          "Naralex's Nightmare (Mutanus) - sleep"
+        ],
+        "dispel": [
+          "Poison effects from deviate snakes - poison",
+          "Disease effects from deviate beasts - disease",
+          "Druid's Slumber / Sleep - magic"
+        ],
+        "danger": [
+          "Pulling two Druids of the Fang at once",
+          "Kresh walking into a pull along the stream",
+          "Elite packs on the outdoor path to the entrance"
+        ]
+      },
+      "bosses": [
+        {
+          "name": "Lady Anacondra",
+          "optional": false,
+          "where": "Ritual circle on the upper ledges",
+          "summary": "Druid lord with Sleep, Lightning Bolt and Healing Touch.",
+          "tank": ["CC any extra Druid of the Fang that joins.", "Expect to be slept now and then; DPS must stop when you are."],
+          "healer": ["Watch for Sleep on yourself; ask for interrupts.", "Thorns Aura hurts melee."],
+          "dps": ["Interrupt Sleep, then Healing Touch."]
+        },
+        {
+          "name": "Lord Cobrahn",
+          "optional": false,
+          "where": "With three Deviate Pythons",
+          "summary": "Druid lord who turns into a serpent.",
+          "tank": ["AoE threat on the pythons; they are non-elite.", "He hits much harder in serpent form."],
+          "healer": ["Interrupt or wait out Druid's Slumber on yourself; tank damage spikes after the shift."],
+          "dps": ["AoE the pythons, then the boss. Interrupt Druid's Slumber."]
+        },
+        {
+          "name": "Kresh",
+          "optional": true,
+          "where": "Patrols the stream",
+          "summary": "High-armor turtle, simple tank and spank.",
+          "tank": ["Face him away from the group.", "Dazed is his only ability."],
+          "healer": ["Long fight in melee groups; pace mana."],
+          "dps": ["Casters do best here because of his armor."]
+        },
+        {
+          "name": "Lord Pythas",
+          "optional": false,
+          "where": "With a Druid of the Fang and a Deviate Shambler",
+          "summary": "Druid lord in a four-elite pull.",
+          "tank": ["CC the extra druid. Hold the Shambler and Pythas.", "Keep someone on Pythas to interrupt Sleep."],
+          "healer": ["Heavy tank damage from several elites; hybrids should help."],
+          "dps": ["Shambler first, then Pythas, then the CC'd druid."]
+        },
+        {
+          "name": "Skum",
+          "optional": true,
+          "where": "Underground lake, guarded by two Druids of the Fang",
+          "summary": "Thunder lizard with Chained Bolt; immune to Nature.",
+          "tank": ["Pull the two druids separately first."],
+          "healer": ["Chained Bolt jumps between players standing close."],
+          "dps": ["Spread out around him. Nature damage does nothing."]
+        },
+        {
+          "name": "Lord Serpentis",
+          "optional": false,
+          "where": "Upper ledge, last of the four Lords",
+          "summary": "Druid lord; the easiest of the four.",
+          "tank": ["He can be pulled without trash; do not walk into the nearby Druid of the Fang."],
+          "healer": ["Watch for Sleep on yourself."],
+          "dps": ["Interrupt Sleep."]
+        },
+        {
+          "name": "Verdan the Everliving",
+          "optional": true,
+          "where": "Past Serpentis, before the waterfall",
+          "summary": "Plant giant that roots everyone near it.",
+          "tank": ["Tank and spank. Grasping Vines roots and knocks down everyone within 10 yards."],
+          "healer": ["Stay beyond 10 yards; Grasping Vines also deals damage."],
+          "dps": ["Ranged stay at max range. Killing him opens the waterfall shortcut."]
+        },
+        {
+          "name": "Mutanus the Devourer",
+          "optional": true,
+          "where": "Summoned at Naralex after the escort",
+          "summary": "Murloc boss at the end of the Naralex event; Terrify and Thundercrack.",
+          "tank": ["Pick up add waves fast; they go for the Disciple.", "Mutanus uses Terrify on others and Thundercrack around him."],
+          "healer": ["Stay at max range. Top off melee after Thundercrack.", "Naralex's Nightmare can sleep you; keep the tank topped before it."],
+          "dps": ["Interrupt Naralex's Nightmare. Ranged stay out; melee expect heavy damage."]
+        }
+      ],
+      "notable_loot": [
+        "Embrace of the Viper set (Belt, Leggings, Armor of the Fang from the Lords) - druids and leather users",
+        "Mutant Scale Breastplate (Mutanus) - mail wearers",
+        "Living Root (Verdan) - casters",
+        "Deep Fathom Ring (Mutanus) - casters"
+      ],
+      "quests": [
+        "Leaders of the Fang - Nara Wildmane, Thunder Bluff (Horde)",
+        "Serpentbloom - Apothecary Zamah, Thunder Bluff (Horde)",
+        "Deviate Hides - Nalpak, The Barrens",
+        "Deviate Eradication - Ebru, The Barrens",
+        "Trouble at the Docks - Crane Operator Bigglefuzz, Ratchet",
+        "Smart Drinks - Mebok Mizzyrix, Ratchet"
+      ],
+      "sources": [
+        "https://www.wowhead.com/forever/guide=34961",
+        "https://www.wowhead.com/forever/guide=34783",
+        "https://www.warcrafttavern.com/forever/guides/wailing-caverns/"
+      ],
+      "confidence": "high - Forever guides agree on bosses and mechanics; the fight mechanics come from Classic and no Forever boss changes were found. Exact left/right route turns are not given by the sources, so route steps follow boss order only."
+    },
+    {
+      "id": "the-deadmines",
+      "name": "The Deadmines",
+      "kind": "dungeon",
+      "new_in_forever": false,
+      "levels": "17-26",
+      "min_level": 10,
+      "group_size": 5,
+      "zone": "Westfall",
+      "entrance": "Inside the Defias hideout building in Moonbrook, southern Westfall (about 42, 71); follow the mine tunnels down to the portal.",
+      "faction_notes": "Alliance dungeon: quests come from Stormwind and Sentinel Hill. Horde can run it for loot (zeppelin to Grom'gol, swim north).",
+      "theme": "Mine - Goblins - Pirate Ship",
+      "summary": "Defias mine ending in a pirate ship in a hidden cove. Dense trash; the goblin foundry and the ship deck are where groups wipe.",
+      "length": "medium (20-30 min)",
+      "keys_attunement": null,
+      "route": [
+        "Clear the mine tunnels to Rhahk'Zor. His two Defias Watchmen can be pulled without him.",
+        "Past his door, check for the rare Miner Johnson among non-elite Defias Miners.",
+        "Clear every Goblin Woodcarver in the lumber room, then pull Sneed's Shredder. Sneed jumps out when it dies.",
+        "Work through the Goblin Foundry to Gilnid. Stun or CC Goblin Engineers and Craftsmen before they summon golems.",
+        "Blast the door into Ironclad Cove with the cannon and clear the dock.",
+        "Board the ship: Mr. Smite and two stealthed Blackguards engage at the plank.",
+        "Captain Greenskin and three adds are on the upper deck; pull him on his own, not with VanCleef.",
+        "Kill Edwin VanCleef at the top of the ship. Optional: Cookie, on the left side of the ship after Smite or by dropping to the lower deck near the gangplank."
+      ],
+      "tank_quick": [
+        "Goblin Engineers and Craftsmen cast Summon Remote-Controlled Golem. Stun the cast, or kill the goblin and the golem despawns.",
+        "Clear the whole lumber room before Sneed's Shredder; Terrify sends people into leftover goblins.",
+        "Defias Squallshapers Frost Nova; patrolling ones can catch you out of position on the ship.",
+        "Stealthed Defias Blackguards appear at Mr. Smite and VanCleef.",
+        "Greenskin's pack and VanCleef are close; pulling both is a wipe.",
+        "Patrols catch groups after boss kills. Look around before you eat or loot.",
+        "If a pull goes wrong, jump to the top of the foundry or the ship's second floor so mobs reset."
+      ],
+      "group_quick": [
+        "Kill boss adds first on almost every boss.",
+        "Mr. Smite stuns everyone at 66% and 33%; kill his Blackguards before 66%.",
+        "Stun VanCleef at 50% (Hammer of Justice works) and he does not summon his second pair of adds.",
+        "Interrupt Cookie's Cooking."
+      ],
+      "trash": {
+        "priority": [
+          "Goblin Engineer / Goblin Craftsman - summon golems",
+          "Defias Companion at Greenskin - non-elite, dies fast",
+          "Defias Blackguard at Smite and VanCleef - kill before the boss"
+        ],
+        "kick": [
+          "Summon Remote-Controlled Golem (Goblin Engineer, Goblin Craftsman) - adds a tough golem",
+          "Cookie's Cooking (Cookie) - big self-heal",
+          "Flamestrike (Defias Evoker) - fire damage on the tank's area"
+        ],
+        "dispel": [
+          "Poisoned Harpoon (Captain Greenskin) - poison",
+          "Acid Splash (Cookie) - nature damage over time",
+          "Molten Metal (Gilnid) - slow; Blessing of Freedom removes it"
+        ],
+        "danger": [
+          "Goblin Foundry packs and golem summons",
+          "Patrolling Defias Squallshapers on the ship",
+          "Bottom deck of the ship is packed with elites when going for Cookie"
+        ]
+      },
+      "bosses": [
+        {
+          "name": "Rhahk'Zor",
+          "optional": false,
+          "where": "First big door in the mine",
+          "summary": "Warm-up ogre with a stun.",
+          "tank": ["Pull the two Defias Watchmen first, or CC one.", "Rhahk'Zor Slam stuns you briefly."],
+          "healer": ["Moderate tank damage."],
+          "dps": ["Kill Watchmen first if they come."]
+        },
+        {
+          "name": "Miner Johnson",
+          "optional": true,
+          "where": "Past Rhahk'Zor, rare spawn",
+          "summary": "Rare that lowers the tank's armor.",
+          "tank": ["Pick off the non-elite miners first.", "Pierce Armor raises your damage taken."],
+          "healer": ["Heavy tank healing while Pierce Armor is up."],
+          "dps": ["Kill miners first."]
+        },
+        {
+          "name": "Sneed's Shredder / Sneed",
+          "optional": false,
+          "where": "Lumber room",
+          "summary": "Shredder with fear, then the goblin inside with Disarm.",
+          "tank": ["Clear all Woodcarvers first.", "When Sneed pops out he is a new threat target and casts Disarm."],
+          "healer": ["Terrify fears people; Distracting Pain on a player."],
+          "dps": ["Give the tank time on Sneed after the Shredder dies."]
+        },
+        {
+          "name": "Gilnid",
+          "optional": false,
+          "where": "Goblin Foundry",
+          "summary": "Goblin smelter with a slow and an Engineer add.",
+          "tank": ["Clear one side of the foundry first.", "CC the Goblin Engineer by him before the pull."],
+          "healer": ["Molten Metal slows the target; Blessing of Freedom removes it."],
+          "dps": ["If a golem appears, kill the goblin that summoned it."]
+        },
+        {
+          "name": "Mr. Smite",
+          "optional": false,
+          "where": "Ship plank",
+          "summary": "Tauren pirate who stuns the group twice and swaps weapons.",
+          "tank": ["Two stealthed Blackguards join; hold them.", "Smite Stomp stuns everyone at 66% and 33%; he picks up new weapons and hits harder (Thrash, then Smite Slam)."],
+          "healer": ["Top the tank before 33%."],
+          "dps": ["Kill both Blackguards before he reaches 66%."]
+        },
+        {
+          "name": "Captain Greenskin",
+          "optional": false,
+          "where": "Upper deck",
+          "summary": "Goblin captain with Cleave and three adds.",
+          "tank": ["CC the Defias Squallshaper. Face Greenskin away from the group (Cleave)."],
+          "healer": ["Poisoned Harpoon on the tank."],
+          "dps": ["Defias Companion first, then the Pirate, then Greenskin, then the Squallshaper."]
+        },
+        {
+          "name": "Edwin VanCleef",
+          "optional": false,
+          "where": "Top of the ship",
+          "summary": "Defias leader; hard-hitting with add waves.",
+          "tank": ["Two Blackguards unstealth on pull; CC one, kill the other.", "He does heavy single-target damage (Dual Wield, Thrash)."],
+          "healer": ["Heal-heavy fight; hybrids should help."],
+          "dps": ["Stun him at 51-55% so he skips the second add wave. Loot An Unsent Letter."]
+        },
+        {
+          "name": "Cookie",
+          "optional": true,
+          "where": "Left side of the ship or lower deck near the gangplank",
+          "summary": "Murloc cook with a heal.",
+          "tank": ["Time the jump down so you do not pull the lower-deck elites; drag him toward the exit."],
+          "healer": ["Acid Splash on the tank."],
+          "dps": ["Interrupt Cookie's Cooking."]
+        }
+      ],
+      "notable_loot": [
+        "Cookie's Stirring Rod (Cookie) - casters",
+        "Smite's Mighty Hammer (Mr. Smite) - two-hand melee",
+        "Cruel Barb (VanCleef) - melee",
+        "Blackened Defias set (Greenskin, VanCleef and trash) - leather users",
+        "Lookie's Spyglass (Cookie, new Forever trinket)"
+      ],
+      "quests": [
+        "The Defias Brotherhood - Gryan Stoutmantle, Sentinel Hill (kill VanCleef)",
+        "Destruction in Deadmines - Alba Fairmoon, Sentinel Hill (new in Forever; plant explosives by the goblin forge)",
+        "Red Silk Bandanas - Scout Riell, Sentinel Hill",
+        "Underground Assault - Shoni the Shilent, Stormwind",
+        "Collecting Memories / Oh Brother... - Wilder Thistlenettle, Stormwind",
+        "The Unsent Letter - drop from VanCleef (leads to The Stockade)"
+      ],
+      "sources": [
+        "https://www.wowhead.com/forever/guide=34929",
+        "https://www.method.gg/wow-forever/dungeons/the-deadmines",
+        "https://www.warcrafttavern.com/forever/guides/the-deadmines/",
+        "https://senseos.gg/guides/wow-forever/dungeons-and-raids/"
+      ],
+      "confidence": "high - three Forever guides agree. Mechanics are from Classic; Forever adds one quest (Destruction in Deadmines), new loot, and a 13 Nov fix so Sneed is thrown clear when the Shredder is stunned at 0%."
+    },
+    {
+      "id": "shadowfang-keep",
+      "name": "Shadowfang Keep",
+      "kind": "dungeon",
+      "new_in_forever": false,
+      "levels": "20-30",
+      "min_level": 14,
+      "group_size": 5,
+      "zone": "Silverpine Forest",
+      "entrance": "Castle on the hill above Pyrewood Village, southern Silverpine Forest (about 43, 67).",
+      "faction_notes": "Main quests are Horde (The Sepulcher and Undercity). Alliance has class quests only (Paladin Test of Righteousness).",
+      "theme": "Castle - Worgen - Ghosts",
+      "summary": "Haunted keep of Archmage Arugal and his worgen. Hard-hitting pulls, silencing ghosts and Arugal's Void Bolts make it rough for low gear.",
+      "length": "medium",
+      "keys_attunement": null,
+      "route": [
+        "Kill Rethilgore in the first room; this frees the prisoner who opens the courtyard door. Pull two of his three adds first.",
+        "Clear the courtyard. Shadowfang Moonwalkers go immune to magic for 10 sec.",
+        "In the stables, the Fel Steed and Shadow Chargers all pull together.",
+        "Razorclaw the Butcher is in the kitchen; Baron Silverlaine is in the dining hall. Clear his room and patrols first.",
+        "Go up to Commander Springvale's room. Pull the Haunted Servitors and Wailing Guardsmen in small groups.",
+        "Odo the Blindwatcher and his bats are on the ramparts. The rare Deathsworn Captain can be along this path.",
+        "Kill Fenrus the Devourer. Arugal then summons Voidwalkers that patrol nearby.",
+        "Kill Wolf Master Nandos and his worgs, then go up to Archmage Arugal."
+      ],
+      "tank_quick": [
+        "Fel Steed and Shadow Chargers hit very hard and always pull together; ask for Polymorph and a pet on one.",
+        "Wailing Guardsmen silence everyone within 5 yards (Screams of the Past). Tank them away from casters.",
+        "Moonwalkers go magic-immune; physical damage only during Anti-Magic Shield.",
+        "Clear Silverlaine's room and its patrols before the pull.",
+        "Nandos calls worgs during the fight; pick them up fast.",
+        "Arugal teleports around the room; do not chase him through the healer's line of sight."
+      ],
+      "group_quick": [
+        "Veil of Shadow (Silverlaine) cuts healing taken by 75%; remove it or pre-heal.",
+        "Interrupt Springvale's Holy Light.",
+        "At Arugal, ranged stand on the platform; he teleports and casts Void Bolt.",
+        "Bring extra melee if you can, for Moonwalkers."
+      ],
+      "trash": {
+        "priority": [
+          "Haunted Servitor at Springvale - dies fast",
+          "Vile Bats at Odo - disarm and cleave",
+          "Worgs at Nandos"
+        ],
+        "kick": [
+          "Holy Light (Commander Springvale) - big self-heal"
+        ],
+        "dispel": [
+          "Veil of Shadow (Baron Silverlaine) - curse",
+          "Arugal's Curse (Arugal and Sons of Arugal) - not dispellable per Warcraft Tavern"
+        ],
+        "danger": [
+          "Fel Steed / Shadow Charger stable pull",
+          "Wailing Guardsmen AoE silence on healers",
+          "Voidwalkers summoned after Fenrus dies",
+          "Patrols around Silverlaine's room"
+        ]
+      },
+      "bosses": [
+        {
+          "name": "Rethilgore",
+          "optional": false,
+          "where": "First room (jail)",
+          "summary": "Easy worgen; opens the way into the keep.",
+          "tank": ["Pull two adds away first; Polymorph or burn the Bleak Worg."],
+          "healer": ["Soul Drain is minor."],
+          "dps": ["Kill the worg first."]
+        },
+        {
+          "name": "Razorclaw the Butcher",
+          "optional": false,
+          "where": "Kitchen",
+          "summary": "Tank and spank that drains the tank.",
+          "tank": ["Butcher Drain hits you often; clear his adds first."],
+          "healer": ["Steady tank healing."],
+          "dps": ["Adds first."]
+        },
+        {
+          "name": "Baron Silverlaine",
+          "optional": false,
+          "where": "Dining hall",
+          "summary": "Ghost baron who cuts healing on the tank.",
+          "tank": ["Clear the room and patrols first.", "Use cooldowns while Veil of Shadow is on you."],
+          "healer": ["Veil of Shadow reduces healing by 75%; decurse it or pre-heal."],
+          "dps": ["Decurse if you can (mage, druid)."]
+        },
+        {
+          "name": "Commander Springvale",
+          "optional": false,
+          "where": "Upper floor, room of adds",
+          "summary": "Undead paladin with a heal and bubble.",
+          "tank": ["He pulls with a Haunted Servitor and a Wailing Guardsman; tank the Guardsman away (pet or off-tank).", "Hammer of Justice stuns you."],
+          "healer": ["Stay out of the Guardsman's 5-yard silence."],
+          "dps": ["Servitor first, then Springvale. Interrupt Holy Light."]
+        },
+        {
+          "name": "Odo the Blindwatcher",
+          "optional": false,
+          "where": "Ramparts",
+          "summary": "Worgen that gets stronger as he loses health.",
+          "tank": ["Face the Vile Bats away from the group (cleave, disarm)."],
+          "healer": ["Damage climbs as Howling Rage stacks below 50%."],
+          "dps": ["Bats first; save cooldowns for his low health."]
+        },
+        {
+          "name": "Deathsworn Captain",
+          "optional": true,
+          "where": "Rare, on the path after Odo",
+          "summary": "Rare elite with a big Cleave.",
+          "tank": ["Tank him away from the group and at least 10 yards from any Wailing Guardsman."],
+          "healer": ["Hamstring on the tank; plain fight."],
+          "dps": ["Stay behind him."]
+        },
+        {
+          "name": "Fenrus the Devourer",
+          "optional": false,
+          "where": "Before Arugal's chambers",
+          "summary": "Dire wolf with a damage-over-time; triggers Arugal's Voidwalkers.",
+          "tank": ["Use defensives; he hits hard.", "After he dies, Voidwalkers spawn and patrol. Rest before engaging them."],
+          "healer": ["Toxic Saliva DoT on the tank."],
+          "dps": ["Pure DPS race."]
+        },
+        {
+          "name": "Wolf Master Nandos",
+          "optional": false,
+          "where": "Room before Arugal",
+          "summary": "Worgen who calls worgs and a Lupine Horror.",
+          "tank": ["Kill the four worgs around him first.", "He calls Bleak Worg, Slavering Worg and Lupine Horror during the fight; grab them."],
+          "healer": ["Expect spikes when adds arrive."],
+          "dps": ["Kill adds the moment they appear."]
+        },
+        {
+          "name": "Archmage Arugal",
+          "optional": false,
+          "where": "Top of the tower",
+          "summary": "Hardest boss: teleports, Void Bolt, curse.",
+          "tank": ["Shadow Port moves him around; let him come to the group instead of chasing.", "Clear the worgen in his room first."],
+          "healer": ["Void Bolt is heavy shadow damage and cannot be interrupted.", "Thundershock hits players near him."],
+          "dps": ["Ranged stand on the platform from the start. Arugal's Curse turns players into worgen."]
+        }
+      ],
+      "notable_loot": [
+        "Meteor Shard (Arugal) - rogues",
+        "Robes of Arugal (Arugal) - casters",
+        "Odo's Ley Staff (Odo) - casters",
+        "Blindwatcher's Sight (Odo, new Forever loot)",
+        "Cell Keeper's Claws (Rethilgore, new Forever loot) - melee"
+      ],
+      "quests": [
+        "Arugal Must Die - Dalar Dawnweaver, The Sepulcher (Horde)",
+        "Deathstalkers in Shadowfang - High Executor Hadrec, The Sepulcher (Horde)",
+        "The Book of Ur - Keeper Bel'dugur, Undercity (Horde)",
+        "The Test of Righteousness - Jordan Stillwell, Ironforge (Alliance Paladin)",
+        "The Orb of Soran'ruk - Warlock class quest"
+      ],
+      "sources": [
+        "https://www.wowhead.com/forever/guide=34930",
+        "https://www.warcrafttavern.com/forever/guides/shadowfang-keep/"
+      ],
+      "confidence": "medium - bosses and abilities come from the Forever guides and match Classic; the room-by-room route (stables, kitchen, dining hall, Voidwalkers after Fenrus) is from Classic layout knowledge. Forever changed only loot."
+    },
+    {
+      "id": "blackfathom-deeps",
+      "name": "Blackfathom Deeps",
+      "kind": "dungeon",
+      "new_in_forever": false,
+      "levels": "24-32",
+      "min_level": 15,
+      "group_size": 5,
+      "zone": "Ashenvale",
+      "entrance": "Sunken night elf ruins on the Zoram Strand, northwest Ashenvale (about 14, 14); swim through a pool into a narrow cave of elite naga.",
+      "faction_notes": "Both factions have quests. Baron Aquanis only appears for Horde (Fathom Stone).",
+      "theme": "Sunken Temple - Naga - Hydra",
+      "summary": "Flooded Elune temple taken by naga and the Twilight's Hammer. Long, with underwater stretches; the brazier event before Aku'mai is the hardest part.",
+      "length": "long",
+      "keys_attunement": null,
+      "route": [
+        "Clear the naga in the entrance cave.",
+        "Kill Ghamoo-ra, the turtle, in the first big room.",
+        "Optional: Lady Sarevess, in a hidden cave reached underwater to the right of Ghamoo-ra's room.",
+        "Optional: Gelihast in the murloc cave. Clear the room first; click the altar behind him for Blessing of Blackfathom.",
+        "Lorgus Jett and (Horde only) Baron Aquanis via the Fathom Stone are along the way.",
+        "Kill Twilight Lord Kelris at the Azshara statue. Then light the four braziers one at a time and kill each wave.",
+        "Optional: Old Serra'kis underwater before the last room.",
+        "Kill Aku'mai behind the door the braziers open."
+      ],
+      "tank_quick": [
+        "Fallenroot Hellcallers cast Mana Burn; have it interrupted.",
+        "Gelihast's Net lowers your threat and pins you; clear his room before pulling him.",
+        "Kelris casts Sleep on you; have a backup taunt or threat plan.",
+        "Brazier waves: the turtle wave hurts most. Ask a pet, kiter or off-tank to take one turtle.",
+        "Watch breath underwater at Sarevess's cave and Serra'kis.",
+        "Face Ghamoo-ra away from the group; Trample hits nearby players."
+      ],
+      "group_quick": [
+        "Spread at Sarevess (Forked Lightning).",
+        "Stand out of Aku'mai's Poison Cloud.",
+        "Save stuns for Aku'mai's Frenzied Rage (attack speed up).",
+        "Underwater Breathing from a warlock helps a lot."
+      ],
+      "trash": {
+        "priority": [
+          "Fallenroot Hellcaller - Mana Burn drains the healer",
+          "Murloc packs in Gelihast's cave - clear before the boss"
+        ],
+        "kick": [
+          "Mana Burn (Fallenroot Hellcaller) - empties healer mana",
+          "Forked Lightning (Lady Sarevess) - chains to nearby players"
+        ],
+        "dispel": [
+          "Sleep (Twilight Lord Kelris) - magic",
+          "Slow (Lady Sarevess) - magic"
+        ],
+        "danger": [
+          "Brazier event: four timed waves, the Aku'mai Snapjaw turtles hit hardest",
+          "Elite naga packs in the narrow entrance cave"
+        ]
+      },
+      "bosses": [
+        {
+          "name": "Ghamoo-ra",
+          "optional": false,
+          "where": "First big room",
+          "summary": "Armored turtle with Trample.",
+          "tank": ["Face him away from the group; Trample hits players near him."],
+          "healer": ["Keep everyone topped; long fight due to armor."],
+          "dps": ["Spread out. He can be stunned and feared."]
+        },
+        {
+          "name": "Lady Sarevess",
+          "optional": true,
+          "where": "Hidden underwater cave right of Ghamoo-ra",
+          "summary": "Naga with two guards and Forked Lightning.",
+          "tank": ["Clear the cave first. CC one guard, tank the rest."],
+          "healer": ["Forked Lightning and Frost Nova; she casts Slow on kiters."],
+          "dps": ["Kill the free guard first. Spread out."]
+        },
+        {
+          "name": "Gelihast",
+          "optional": true,
+          "where": "Murloc cave",
+          "summary": "Murloc boss with Net.",
+          "tank": ["Pull room murlocs one group at a time, then Gelihast alone.", "Net drops your threat; taunt after it."],
+          "healer": ["Simple fight."],
+          "dps": ["Watch threat after Net."]
+        },
+        {
+          "name": "Lorgus Jett",
+          "optional": true,
+          "where": "Along the main path (Horde quest target)",
+          "summary": "Tank and spank caster.",
+          "tank": ["Plain fight; he uses Lightning Shield."],
+          "healer": ["Melee take Lightning Shield damage."],
+          "dps": ["Melee watch your health."]
+        },
+        {
+          "name": "Baron Aquanis",
+          "optional": true,
+          "where": "Summoned from the Fathom Stone (Horde only)",
+          "summary": "Water elemental for a Horde quest.",
+          "tank": ["Tank and spank."],
+          "healer": ["Nothing special."],
+          "dps": ["Nothing special."]
+        },
+        {
+          "name": "Twilight Lord Kelris",
+          "optional": false,
+          "where": "Azshara statue room",
+          "summary": "Cult leader with Sleep and Mind Blast; starts the brazier event.",
+          "tank": ["Tank him away from the group. Sleep on you is likely; DPS ease off.", "After he dies, click braziers one at a time."],
+          "healer": ["Dispel Sleep (magic). Keep the tank topped in case you are slept."],
+          "dps": ["Sleep and Mind Blast cannot be interrupted."]
+        },
+        {
+          "name": "Old Serra'kis",
+          "optional": true,
+          "where": "Underwater before Aku'mai",
+          "summary": "Underwater shark; loot pinata.",
+          "tank": ["Hold threat while watching your breath bar."],
+          "healer": ["Watch breath."],
+          "dps": ["Kill fast before breath runs out."]
+        },
+        {
+          "name": "Aku'mai",
+          "optional": false,
+          "where": "Last room",
+          "summary": "Hydra with Poison Cloud and frenzy.",
+          "tank": ["Use a health potion or cooldown during Frenzied Rage."],
+          "healer": ["Big tank damage when Frenzied Rage is up."],
+          "dps": ["Stay out of Poison Cloud. Stun during Frenzied Rage."]
+        }
+      ],
+      "notable_loot": [
+        "Strike of the Hydra (Aku'mai) - two-hand melee",
+        "Rod of the Sleepwalker (Kelris) - casters",
+        "Bite of Serra'kis (Old Serra'kis) - rogues",
+        "Tortoise Armor (Ghamoo-ra) - mail wearers"
+      ],
+      "quests": [
+        "Knowledge in the Deeps - Gerrig Bonegrip, Ironforge (Alliance)",
+        "Researching the Corruption - Gershala Nightwhisper, Auberdine (Alliance)",
+        "In Search of Thaelrid / Twilight Falls - Darnassus (Alliance)",
+        "The Essence of Aku'mai / Allegiance to the Old Gods - Je'neu Sancrea, Zoram'gar (Horde)",
+        "Baron Aquanis - Strange Water Globe in the dungeon (Horde)",
+        "Blackfathom Villainy - Argent Guard Thaelrid, inside (both)"
+      ],
+      "sources": [
+        "https://www.wowhead.com/forever/guide=34933",
+        "https://www.warcrafttavern.com/forever/guides/blackfathom-deeps/",
+        "https://senseos.gg/guides/wow-forever/dungeons-and-raids/"
+      ],
+      "confidence": "high - Forever guides agree and say only loot changed; mechanics from Classic. Forever fixes: a bug that blocked releasing after death (9 Nov) and the Altar of the Deeps usable again 3 sec after each use (25 Nov)."
+    },
+    {
+      "id": "the-stockade",
+      "name": "The Stockade",
+      "kind": "dungeon",
+      "new_in_forever": false,
+      "levels": "24-32",
+      "min_level": 15,
+      "group_size": 5,
+      "zone": "Stormwind City",
+      "entrance": "Prison entrance in the canals of Stormwind next to the Mage Quarter (about 41, 57).",
+      "faction_notes": "Alliance dungeon: all quests are Alliance-only. Horde can enter but has no quests.",
+      "theme": "Prison - Riot - Defias",
+      "summary": "Short prison riot under Stormwind. Every boss comes with Defias adds and Dextren Ward fears; pulls are close together.",
+      "length": "short",
+      "keys_attunement": null,
+      "route": [
+        "Walk straight in to the T-junction. Wings can be done in any order.",
+        "Clear each cell block pack by pack; prisoners in the cells join if you stand in front of open cells.",
+        "Kill Targorr the Dread, Kam Deepfury and Hamhock in their wings; each has Defias with him.",
+        "Kill Bazil Thredd at the end of his wing (quest target).",
+        "Clear the corridors around Dextren Ward before pulling him; his fear sends people into other packs.",
+        "Check for the rare Bruegal Ironknuckle."
+      ],
+      "tank_quick": [
+        "Defias Prisoners cast Disarm; DPS give you time on packs of them.",
+        "Every boss has adds: CC one, kill the other, then the boss.",
+        "Kam Deepfury Shield Slams and stuns you; threat is shaky.",
+        "Clear around Dextren Ward; Intimidating Shout fears the party into nearby packs.",
+        "Bazil Thredd's Smoke Bomb stuns; stay topped."
+      ],
+      "group_quick": [
+        "Interrupt Hamhock's Chain Lightning and purge his Bloodlust.",
+        "Spread out at Hamhock.",
+        "Healers stay in range of everyone at Dextren (fear)."
+      ],
+      "trash": {
+        "priority": [
+          "Defias adds at each boss - kill before the boss"
+        ],
+        "kick": [
+          "Chain Lightning (Hamhock) - big damage to grouped players"
+        ],
+        "dispel": [
+          "Bloodlust (Hamhock) - magic, purge it"
+        ],
+        "danger": [
+          "Defias Prisoner packs with Disarm",
+          "Extra Defias joining Targorr and Dextren pulls"
+        ]
+      },
+      "bosses": [
+        {
+          "name": "Targorr the Dread",
+          "optional": false,
+          "where": "One of the cell wings",
+          "summary": "Orc who enrages; elite Defias nearby join.",
+          "tank": ["CC one Defias, keep the boss away from it.", "Enrage at low health."],
+          "healer": ["Thrash spikes."],
+          "dps": ["Kill the free add, then Targorr."]
+        },
+        {
+          "name": "Kam Deepfury",
+          "optional": false,
+          "where": "One of the cell wings",
+          "summary": "Dark Iron dwarf in Defensive Stance with Shield Slam.",
+          "tank": ["Shield Slam stuns you often; build threat early."],
+          "healer": ["He deals a lot of damage; watch mana."],
+          "dps": ["Kill adds first; wait for threat."]
+        },
+        {
+          "name": "Hamhock",
+          "optional": false,
+          "where": "One of the cell wings",
+          "summary": "Ogre magi with Chain Lightning and Bloodlust.",
+          "tank": ["CC one Defias, kill the other."],
+          "healer": ["Purge Bloodlust."],
+          "dps": ["Spread out; interrupt Chain Lightning."]
+        },
+        {
+          "name": "Bazil Thredd",
+          "optional": false,
+          "where": "End of a wing",
+          "summary": "Riot leader with Smoke Bomb stun.",
+          "tank": ["Clear his room first. Smoke Bomb stuns; stay topped."],
+          "healer": ["High single-target damage; hybrids help."],
+          "dps": ["Do not pull aggro."]
+        },
+        {
+          "name": "Dextren Ward",
+          "optional": false,
+          "where": "One of the cell wings",
+          "summary": "Human fighter with Intimidating Shout.",
+          "tank": ["Clear all nearby corridors first.", "Use defensives; fear can leave you alone with him."],
+          "healer": ["Keep everyone in range after fears."],
+          "dps": ["Burn Dextren first if extra mobs come."]
+        },
+        {
+          "name": "Bruegal Ironknuckle",
+          "optional": true,
+          "where": "Rare spawn",
+          "summary": "Rare tank and spank with the best loot.",
+          "tank": ["Clear adds near him first."],
+          "healer": ["Plain fight."],
+          "dps": ["Plain fight."]
+        }
+      ],
+      "notable_loot": [
+        "Iron Knuckles (Bruegal Ironknuckle) - melee",
+        "Repurposed Rack (Hamhock, new Forever loot) - shield for tanks",
+        "Debt Collector (Bazil Thredd, new Forever loot) - melee",
+        "Blackrock Harness (Targorr, new Forever loot)"
+      ],
+      "quests": [
+        "The Stockade Riots - Warden Thelwater, Stormwind (kill Bazil Thredd)",
+        "Quell The Uprising - Warden Thelwater, Stormwind",
+        "What Comes Around... - Guard Berton, Redridge (Targorr)",
+        "Crime and Punishment - Councilman Millstipe, Darkshire (Dextren Ward)",
+        "The Color of Blood - Nikova Raskol, Stormwind",
+        "The Fury Runs Deep - Motley Garmason, Wetlands (Kam Deepfury)"
+      ],
+      "sources": [
+        "https://www.wowhead.com/forever/guide=34935",
+        "https://www.warcrafttavern.com/forever/guides/the-stockade-dungeon-map-location-bosses/"
+      ],
+      "confidence": "high - Forever guides agree; mechanics from Classic. The main Forever change is loot: the named bosses now drop gear (15 new items on Wowhead), where in Classic only Bruegal did."
+    },
+    {
+      "id": "gnomeregan",
+      "name": "Gnomeregan",
+      "kind": "dungeon",
+      "new_in_forever": false,
+      "levels": "29-38",
+      "min_level": 19,
+      "group_size": 5,
+      "zone": "Dun Morogh",
+      "entrance": "Northwest Dun Morogh (outer entrance about 30, 36; instance portal deeper in, about 24, 40). Back door opened by the Workshop Key.",
+      "faction_notes": "Alliance walks in from Dun Morogh. Horde reaches it through the Chief Engineer Scooty quests, which unlock a Goblin Transponder in Booty Bay.",
+      "theme": "Gnome City - Radiation - Machines",
+      "summary": "Irradiated gnome capital full of troggs, leper gnomes and Dark Iron agents. Long, multi-level, and easy to overpull from upper walkways.",
+      "length": "long",
+      "keys_attunement": "Workshop Key (from Electrocutioner 6000) opens a back-door shortcut; not required.",
+      "route": [
+        "Clear the troggs at the start. Talk to Blastmaster Emi Shortfuse to start the Grubbis event; kill the waves, then Grubbis and Chomper.",
+        "Go to the Hall of Gears. Clear around Viscous Fallout on the irradiated ground floor and pull it alone.",
+        "Push through to the Launch Bay; Electrocutioner 6000 is on the raised pad. It drops the Workshop Key.",
+        "Continue to the Engineering Labs for Crowd Pummeler 9-60 on the upper south ledge.",
+        "In the tunnel to the Tinkers' Court, watch for the rare Dark Iron Ambassador.",
+        "In the final hallway, hug the left wall to Mekgineer Thermaplugg."
+      ],
+      "tank_quick": [
+        "Do not jump down levels unless the group is going there. Mobs below can be pulled from above and run around, pulling more.",
+        "Mobile Alert Systems call more mobs if left alive; kill them fast.",
+        "Final hallway: hug the left. Pulling the whole hall is a wipe; watch hunter pets.",
+        "Dark Iron Agents drop Dark Iron Land Mines; kill or avoid the mines.",
+        "Arcane Nullifier X-21 casts Reflection Field; casters must stop.",
+        "Thermaplugg's Knock Away drops threat; taunt right after."
+      ],
+      "group_quick": [
+        "Bring disease removal; Irradiated Pillagers' Radiation Bolt can leave a disease.",
+        "Spread for Electrocutioner's Chain Bolt.",
+        "At Thermaplugg, ranged kill Walking Bombs; someone presses the dispenser buttons if bombs pile up.",
+        "Kill Holdout Medics first in the gnome areas; they heal."
+      ],
+      "trash": {
+        "priority": [
+          "Mobile Alert System - summons more mobs",
+          "Holdout Medic - heals allies",
+          "Dark Iron Agent - hard hits and land mines"
+        ],
+        "kick": [
+          "Radiation Bolt (Irradiated Pillager) - damage and a disease"
+        ],
+        "dispel": [
+          "Radiation effects from Irradiated Pillagers - disease"
+        ],
+        "danger": [
+          "Caverndeep Ambushers patrol the start and Backstab",
+          "Upper walkways over packed lower floors",
+          "Final hallway before Thermaplugg",
+          "Reflection Field from Arcane Nullifier X-21 bounces spells back"
+        ]
+      },
+      "bosses": [
+        {
+          "name": "Grubbis",
+          "optional": true,
+          "where": "Cave near the entrance (Emi Shortfuse event)",
+          "summary": "Trogg event boss with his pet Chomper.",
+          "tank": ["Hold the event waves, then pick up Chomper and Grubbis."],
+          "healer": ["Event waves come before him; pace mana."],
+          "dps": ["Kill Chomper first. Both can be stunned or feared."]
+        },
+        {
+          "name": "Viscous Fallout",
+          "optional": true,
+          "where": "Hall of Gears ground floor",
+          "summary": "Ooze tank and spank; immune to frost.",
+          "tank": ["Clear trash around it first."],
+          "healer": ["Plain fight."],
+          "dps": ["No frost damage."]
+        },
+        {
+          "name": "Electrocutioner 6000",
+          "optional": false,
+          "where": "Launch Bay raised pad",
+          "summary": "Robot with Chain Bolt and Megavolt; drops the Workshop Key.",
+          "tank": ["Stand at max melee range."],
+          "healer": ["Top everyone after each Chain Bolt."],
+          "dps": ["Spread out; Chain Bolt and Megavolt cannot be interrupted."]
+        },
+        {
+          "name": "Crowd Pummeler 9-60",
+          "optional": false,
+          "where": "Engineering Labs, upper south ledge",
+          "summary": "Robot with Arcing Smash and Crowd Pummel.",
+          "tank": ["Back to a wall; hold him away from the healer."],
+          "healer": ["Stay at range."],
+          "dps": ["Casters at max range; melee expect Arcing Smash."]
+        },
+        {
+          "name": "Dark Iron Ambassador",
+          "optional": true,
+          "where": "Rare, tunnel to the Tinkers' Court",
+          "summary": "Dark Iron caster that summons fire adds.",
+          "tank": ["Tank him away and pick up the Burning Servants."],
+          "healer": ["Fire damage on several players."],
+          "dps": ["Kill servants as they spawn; interrupt Fireball."]
+        },
+        {
+          "name": "Mekgineer Thermaplugg",
+          "optional": false,
+          "where": "Tinkers' Court",
+          "summary": "Final boss; Walking Bombs and Knock Away.",
+          "tank": ["Tank in the middle so bombs take longer to arrive.", "Taunt after every Knock Away."],
+          "healer": ["Bombs spawn faster at 50% and again at 20%."],
+          "dps": ["Ranged kill bombs; one player presses the pillar buttons to stop dispensers."]
+        }
+      ],
+      "notable_loot": [
+        "Electromagnetic Gigaflux Reactivator (Thermaplugg) - casters",
+        "Thermaplugg's Left Arm (Thermaplugg) - two-hand melee",
+        "Manual Crowd Pummeler (Crowd Pummeler 9-60) - melee",
+        "Hydrocane (Viscous Fallout) - casters"
+      ],
+      "quests": [
+        "Save Techbot's Brain! - Tinkmaster Overspark, Ironforge (Alliance)",
+        "Gnogaine / The Only Cure is More Green Glow - Ozzie Togglevolt, Kharanos (Alliance)",
+        "Data Rescue - Master Mechanic Castpipe, Ironforge (Alliance)",
+        "The Grand Betrayal - High Tinker Mekkatorque, Ironforge (Alliance, kill Thermaplugg)",
+        "Rig Wars - Nogg, Orgrimmar (Horde)",
+        "Chief Engineer Scooty - Sovik, Orgrimmar (Horde, unlocks the Transponder)"
+      ],
+      "sources": [
+        "https://www.wowhead.com/forever/guide=34937",
+        "https://www.warcrafttavern.com/forever/guides/gnomeregan/"
+      ],
+      "confidence": "medium - Forever guides agree on bosses and trash; Wowhead's Forever page has placeholder ability lists for Grubbis and Viscous Fallout, so those two are thin. Mechanics from Classic; only loot changed."
+    },
+    {
+      "id": "razorfen-kraul",
+      "name": "Razorfen Kraul",
+      "kind": "dungeon",
+      "new_in_forever": false,
+      "levels": "29-38",
+      "min_level": 25,
+      "group_size": 5,
+      "zone": "The Barrens",
+      "entrance": "Thorn maze at the south end of the Barrens, near the Thousand Needles border (about 43, 89).",
+      "faction_notes": "Both factions have quests; Horde get theirs in Thunder Bluff and Undercity, Alliance in Feralas and Stormwind.",
+      "theme": "Thorns - Quilboar - Boar God",
+      "summary": "Quilboar warren of thorny tunnels. Lots of caster CC on trash and a few very hard-hitting boss packs.",
+      "length": "medium",
+      "keys_attunement": null,
+      "route": [
+        "Optional: free Willix the Importer near the start for his escort quest.",
+        "Roogug and his Death's Head Seer (warrior quest) near the start; optional.",
+        "Kill Aggem Thorncurse.",
+        "Kill Death Speaker Jargba and his two casters.",
+        "Kill Overlord Ramtusk and his two Razorfen Spearhides.",
+        "Rare: Earthcaller Halmgar on a plateau after Ramtusk.",
+        "Break the seal on Agathelos the Raging (kill the Death's Head Seer and two Ward Guardians), then kill him.",
+        "Rare: Blind Hunter in the bat cave at the end of the cave complex.",
+        "Go up to Charlga Razorflank's hut and pull her down to the ramp."
+      ],
+      "tank_quick": [
+        "Razorfen Totemics drop Earthgrab Totem; kill it first or you get rooted into more packs.",
+        "Razorfen Dustweavers stun with Enveloping Winds; pull them one at a time.",
+        "Death's Head Adepts cast Chains of Ice.",
+        "Jargba pull: two casters plus Dominate Mind. Ask for CC on both adds.",
+        "Ramtusk's Spearhides spin (Whirling Barrage); CC them or pull them away from casters.",
+        "Agathelos hits very hard and uses Rushing Charge if you leave melee; use cooldowns.",
+        "Bats near the Blind Hunter are easy to pull by mistake."
+      ],
+      "group_quick": [
+        "Interrupt Mana Burn from Death's Head Acolytes.",
+        "Do not put DoTs or magic debuffs on Charlga; Purity removes them.",
+        "Spread for Charlga's Chain Bolt.",
+        "Dispel Dominate Mind (Priest Dispel Magic, Shaman Purge)."
+      ],
+      "trash": {
+        "priority": [
+          "Earthgrab Totem (Razorfen Totemic) - roots the group",
+          "Death's Head Seer - dangerous add at Roogug and one of Agathelos's wards",
+          "Death's Head Acolyte - Mana Burn"
+        ],
+        "kick": [
+          "Mana Burn (Death's Head Acolyte) - drains healer mana",
+          "Chain Bolt (Charlga Razorflank) - chains between players",
+          "Lightning Bolt (Earthcaller Halmgar) - steady damage"
+        ],
+        "dispel": [
+          "Dominate Mind (Death Speaker Jargba) - magic",
+          "Chains of Ice (Death's Head Adept) - magic"
+        ],
+        "danger": [
+          "Razorfen Groundshaker AoE stun near healers",
+          "Spearhides' Whirling Barrage on melee",
+          "Bat packs by the Blind Hunter"
+        ]
+      },
+      "bosses": [
+        {
+          "name": "Roogug",
+          "optional": true,
+          "where": "Near the start (warrior quest)",
+          "summary": "Quilboar shaman with an Earth Rumbler and a Seer.",
+          "tank": ["Clear the area. Banish the elemental if a warlock is present."],
+          "healer": ["Wait a moment after the pull before healing."],
+          "dps": ["Skull the Death's Head Seer, or CC it."]
+        },
+        {
+          "name": "Aggem Thorncurse",
+          "optional": false,
+          "where": "Early in the kraul",
+          "summary": "Beast master who summons boar spirits.",
+          "tank": ["Keep building threat on Aggem while DPS kill spirits."],
+          "healer": ["Plain fight."],
+          "dps": ["Kill each Boar Spirit fast."]
+        },
+        {
+          "name": "Death Speaker Jargba",
+          "optional": false,
+          "where": "Mid kraul, with two adds",
+          "summary": "Shadow caster with Dominate Mind.",
+          "tank": ["Stay in melee range or he spams Shadow Bolt.", "CC one or both adds."],
+          "healer": ["Stay away from the Groundshaker's AoE stun."],
+          "dps": ["Interrupt the Acolyte's Mana Burn. Kill Acolyte, then Groundshaker, then Jargba (or Jargba first to end the mind control)."]
+        },
+        {
+          "name": "Overlord Ramtusk",
+          "optional": false,
+          "where": "Mid kraul, with two Spearhides",
+          "summary": "Quilboar warrior with Thunderclap and spinning adds.",
+          "tank": ["Mark and CC the Spearhides if you can."],
+          "healer": ["High single-target damage on the tank."],
+          "dps": ["Melee step out when Spearhides spin."]
+        },
+        {
+          "name": "Earthcaller Halmgar",
+          "optional": true,
+          "where": "Rare, plateau after Ramtusk",
+          "summary": "Shaman with totems and an Earth Rumbler.",
+          "tank": ["Banish the Rumbler if possible."],
+          "healer": ["Earthbind Totem slows."],
+          "dps": ["Kill totems fast; interrupt Lightning Bolt."]
+        },
+        {
+          "name": "Agathelos the Raging",
+          "optional": false,
+          "where": "Sealed area; kill the Seer and two Ward Guardians first",
+          "summary": "Boar with very high melee damage.",
+          "tank": ["Use cooldowns. Stay in melee to avoid Rushing Charge."],
+          "healer": ["Big crits on the tank; Enrage at low health."],
+          "dps": ["Keep damaging him through any fake death."]
+        },
+        {
+          "name": "Blind Hunter",
+          "optional": true,
+          "where": "Rare, bat cave at the end of the caves",
+          "summary": "Bat with an AoE silence.",
+          "tank": ["Kill nearby bats first. Taunt him off casters."],
+          "healer": ["Sonic Burst silences; heal before it."],
+          "dps": ["Stop casting when Sonic Burst starts. Tameable by hunters."]
+        },
+        {
+          "name": "Charlga Razorflank",
+          "optional": false,
+          "where": "Hut at the top; tank on the ramp",
+          "summary": "Quilboar priestess with Chain Bolt and Purity.",
+          "tank": ["Pull her down and tank mid-ramp. She sometimes teleports back to the hut."],
+          "healer": ["She casts Renew on herself."],
+          "dps": ["Spread out. No DoTs; interrupt casts."]
+        }
+      ],
+      "notable_loot": [
+        "Corpsemaker (Overlord Ramtusk) - two-hand melee",
+        "Heart of Agamaggan (Charlga) - shield for tanks",
+        "Nightstalker Bow (Blind Hunter) - hunters",
+        "Death Speaker Robes (Jargba) - casters"
+      ],
+      "quests": [
+        "Willix the Importer - Willix, inside RFK (both, escort)",
+        "Blueleaf Tubers - Mebok Mizzyrix, Ratchet (both)",
+        "The Crone of the Kraul - Falfindel Waywarder, Feralas (Alliance)",
+        "Mortality Wanes - Heralath Fallowbrook, inside RFK (Alliance)",
+        "A Vengeful Fate - Auld Stonespire, Thunder Bluff (Horde)",
+        "Going, Going, Guano! - Master Apothecary Faranell, Undercity (Horde)"
+      ],
+      "sources": [
+        "https://www.wowhead.com/forever/guide=34942",
+        "https://www.warcrafttavern.com/forever/guides/razorfen-kraul/"
+      ],
+      "confidence": "high - Forever guides agree; mechanics from Classic and only loot and rewards changed."
+    },
+    {
+      "id": "scarlet-monastery",
+      "name": "Scarlet Monastery",
+      "kind": "dungeon",
+      "new_in_forever": false,
+      "levels": "30-46 (Graveyard 30-38, Library 33-41, Armory 36-44, Cathedral 38-46)",
+      "min_level": 21,
+      "group_size": 5,
+      "zone": "Tirisfal Glades",
+      "entrance": "Monastery in the far northeast of Tirisfal Glades (about 83, 32); the four wing portals are inside the main building.",
+      "faction_notes": "Horde can ride from Undercity. Alliance has a long trip, usually through Silverpine from Hillsbrad or Alterac (or from Dalaran if unlocked).",
+      "theme": "Monastery - Crusaders - Zealots",
+      "summary": "Four separate wings of the Scarlet Crusade's stronghold. Humanoid packs that run at low health and pull more packs; each wing is its own instance and run.",
+      "length": "Graveyard short; Library medium; Armory medium; Cathedral short to medium (packed trash)",
+      "keys_attunement": "The Scarlet Key from the chest behind Arcanist Doan (Library) opens the Armory and Cathedral doors.",
+      "route": [
+        "Graveyard: clear the torture chamber and kill Interrogator Vishas, cross the open graveyard, then go down the crypt to Bloodmage Thalnos.",
+        "Graveyard rares: Azshir the Sleepless, Fallen Champion or Ironspine can spawn at the isolated undead spawn points.",
+        "Library: through the courtyard to Houndmaster Loksey in the smaller south courtyard, then the halls to Arcanist Doan in the round room. Loot the Scarlet Key from the chest behind him.",
+        "Armory (key): training yard, then winding halls with patrols to Herod in a round chamber. Be ready for the Scarlet Trainee rush after he dies.",
+        "Cathedral (key): clear the courtyard one side at a time and watch the outer walkways.",
+        "Cathedral: pull the chapel packs outside before going in; clear every pack, including side rooms by the altar.",
+        "Cathedral: High Inquisitor Fairbanks is in a hidden room on the right. Then pull Scarlet Commander Mograine at the altar; Whitemane follows."
+      ],
+      "tank_quick": [
+        "Mobs run at low health in every wing. Have stuns and slows ready; runners cause most wipes.",
+        "Line-of-sight pull caster packs (Scarlet Scryers, Diviners, Wizards) to bring them to you.",
+        "Clear at a steady pace; trash respawns if you are slow.",
+        "Graveyard: Anguished Dead cast Veil of Shadow (healing reduced). Haunting Phantasms summon copies.",
+        "Library: Loksey and his three hounds Bloodlust; use cooldowns.",
+        "Armory: Herod's Whirlwind - step out, do not tank it. Gather threat on the 20+ Scarlet Trainees after he dies.",
+        "Cathedral: pulling Mograine early pulls every pack left in the chapel."
+      ],
+      "group_quick": [
+        "Doan: when he casts Detonation, everyone runs to the room edges.",
+        "Herod: ranged on the stairs; melee leave the center during Whirlwind.",
+        "Whitemane sleeps the group and resurrects Mograine; then burn Whitemane while the tank holds Mograine.",
+        "Purge Bloodlust at Loksey and on Scarlet trash."
+      ],
+      "trash": {
+        "priority": [
+          "Scarlet Scryer (Graveyard) - Shadow Bolt caster",
+          "Scarlet Chaplain / Scarlet Abbot - heal and shield allies",
+          "Scarlet Conjuror (Armory) - comes with a Fire Elemental",
+          "Haunting Phantasm (Graveyard) - summons Illusionary Phantasms"
+        ],
+        "kick": [
+          "Heal (Scarlet Abbot, High Inquisitor Fairbanks) - long fights",
+          "Holy Light / Lay on Hands (Scarlet Protector, Mograine) - heals",
+          "Fireball (Scarlet Diviner, Scarlet Evoker) - heavy damage",
+          "Soul Siphon (Azshir the Sleepless) - drain"
+        ],
+        "dispel": [
+          "Veil of Shadow (Anguished Dead) - curse",
+          "Curse of Blood (High Inquisitor Fairbanks) - curse",
+          "Bloodlust (Houndmaster Loksey and hounds) - magic, purge",
+          "Polymorph / Silence (Arcanist Doan) - magic"
+        ],
+        "danger": [
+          "Runners in every wing",
+          "Patrols in Armory halls",
+          "Tight packs in the Cathedral courtyard and chapel",
+          "Scarlet Trainee rush after Herod"
+        ]
+      },
+      "bosses": [
+        {
+          "name": "Interrogator Vishas",
+          "optional": false,
+          "where": "Graveyard - torture chamber",
+          "summary": "Interrogator with Immolate; usually pulls with one add.",
+          "tank": ["Hold the add with AoE threat; mark it."],
+          "healer": ["Immolate DoT on the tank."],
+          "dps": ["Add first."]
+        },
+        {
+          "name": "Bloodmage Thalnos",
+          "optional": false,
+          "where": "Graveyard - bottom of the crypt",
+          "summary": "Undead caster with Flame Spike and Shadow Bolt.",
+          "tank": ["Clear the whole crypt to reach him. No adds."],
+          "healer": ["Stand far from Flame Spike."],
+          "dps": ["Melee step out when he casts Flame Spike; it cannot be interrupted."]
+        },
+        {
+          "name": "Azshir the Sleepless",
+          "optional": true,
+          "where": "Graveyard - rare",
+          "summary": "Rare with Terrify and Call of the Grave.",
+          "tank": ["Clear adds first; fear can run people into packs."],
+          "healer": ["Call of the Grave hits when it expires, even after he dies."],
+          "dps": ["Interrupt Soul Siphon."]
+        },
+        {
+          "name": "Fallen Champion",
+          "optional": true,
+          "where": "Graveyard - rare",
+          "summary": "Rare melee with Cleave.",
+          "tank": ["Face him away from the group."],
+          "healer": ["Plain fight."],
+          "dps": ["Stand behind him."]
+        },
+        {
+          "name": "Ironspine",
+          "optional": true,
+          "where": "Graveyard - rare",
+          "summary": "Rare with Poison Cloud and Curse of Weakness.",
+          "tank": ["Move him out of Poison Clouds."],
+          "healer": ["Remove Curse of Weakness; Poison Cloud damage."],
+          "dps": ["Stay out of the clouds."]
+        },
+        {
+          "name": "Houndmaster Loksey",
+          "optional": false,
+          "where": "Library - small south courtyard",
+          "summary": "Houndmaster with three elite hounds and Bloodlust.",
+          "tank": ["Mark the hounds and hold all four. Use defensives and potions."],
+          "healer": ["Long, mana-heavy fight. Purge or Dispel Bloodlust."],
+          "dps": ["CC one hound (Scare Beast, Hibernate), kill the others, then Loksey."]
+        },
+        {
+          "name": "Arcanist Doan",
+          "optional": false,
+          "where": "Library - round room at the end",
+          "summary": "Mage with Arcane Bubble then Detonation.",
+          "tank": ["Tank him in the middle. Some groups drag him to the previous hall and use pillars to block Detonation."],
+          "healer": ["Silence and Arcane Explosion; keep the group high."],
+          "dps": ["Ranged at the edges. Run to the edges on Detonation. Stand 30 yards away to avoid Polymorph."]
+        },
+        {
+          "name": "Herod",
+          "optional": false,
+          "where": "Armory - round chamber at the end",
+          "summary": "Scarlet champion with Whirlwind and Cleave.",
+          "tank": ["Hold him in the center. Step out during Whirlwind; do not tank it.", "After he dies, gather threat on the Scarlet Trainees before DPS AoE."],
+          "healer": ["He enrages at low health; heal the tank hard."],
+          "dps": ["Ranged on the stairs. He is immune to magic while spinning. Group up and AoE the Trainees."]
+        },
+        {
+          "name": "High Inquisitor Fairbanks",
+          "optional": false,
+          "where": "Cathedral - hidden room on the right of the chapel",
+          "summary": "Undead priest who lies on the floor until engaged.",
+          "tank": ["He casts Fear and Sleep on the party; keep him faced and build threat fast."],
+          "healer": ["Dispel Curse of Blood (mage or druid). Power Word: Shield on himself."],
+          "dps": ["Interrupt his Heal."]
+        },
+        {
+          "name": "Scarlet Commander Mograine",
+          "optional": false,
+          "where": "Cathedral - altar",
+          "summary": "Paladin with Hammer of Justice and Divine Shield; Whitemane revives him.",
+          "tank": ["Clear every chapel pack first. Hammer of Justice stuns you.", "When Whitemane revives him, pick him up again quickly."],
+          "healer": ["Two-phase fight; save mana."],
+          "dps": ["Watch threat at the start of phase two."]
+        },
+        {
+          "name": "High Inquisitor Whitemane",
+          "optional": false,
+          "where": "Cathedral - comes out from behind the altar",
+          "summary": "Priest who sleeps the group and resurrects Mograine.",
+          "tank": ["After Deep Sleep and Scarlet Resurrection, tank Mograine and let DPS burn Whitemane."],
+          "healer": ["Holy Smite and Power Word: Shield; she heals herself."],
+          "dps": ["Interrupt Heal. Kill her, then Mograine. Killing her before the revive means Mograine cannot be looted."]
+        }
+      ],
+      "notable_loot": [
+        "Ravager (Herod) - two-hand melee",
+        "Herod's Shoulder (Herod) - mail wearers",
+        "Mograine's Might (Mograine) - two-hand melee",
+        "Raging Berserker's Helm (Herod) - warriors",
+        "Hypnotic Blade (Arcanist Doan) - casters"
+      ],
+      "quests": [
+        "In the Name of the Light - Raleigh the Devout, Southshore (Alliance; kill Loksey, Herod, Mograine, Whitemane)",
+        "Into The Scarlet Monastery - Varimathras, Undercity (Horde)",
+        "Hearts of Zeal - Master Apothecary Faranell, Undercity (Horde)",
+        "Vorrel's Revenge - Vorrel Sengutz, Graveyard (Horde)",
+        "Mythology of the Titans - Librarian Mae Paledust, Ironforge (Alliance, Library)",
+        "Compendium of the Fallen - Sage Truthseeker, Thunder Bluff (Horde, Library)"
+      ],
+      "sources": [
+        "https://www.wowhead.com/forever/guide=34948",
+        "https://www.wowhead.com/forever/guide=34954",
+        "https://www.wowhead.com/forever/guide=34953",
+        "https://www.wowhead.com/forever/guide=34952",
+        "https://www.warcrafttavern.com/forever/guides/scarlet-monastery/",
+        "https://www.warcrafttavern.com/forever/guides/scarlet-monastery-graveyard/",
+        "https://www.warcrafttavern.com/forever/guides/scarlet-monastery-library/",
+        "https://www.warcrafttavern.com/forever/guides/scarlet-monastery-armory/",
+        "https://www.warcrafttavern.com/forever/guides/scarlet-monastery-cathedral/"
+      ],
+      "confidence": "high - Forever guides cover each wing; mechanics from Classic and only loot changed (Wowhead lists a few new Library and Graveyard drops). Wing lengths come from the guides' route descriptions; none give clear times. Forever adds a cosmetic Scarlet Banner camping object from a puzzle inside."
+    },
+    {
+      "id": "razorfen-downs",
+      "name": "Razorfen Downs",
+      "kind": "dungeon",
+      "new_in_forever": false,
+      "levels": "37-46",
+      "min_level": 35,
+      "group_size": 5,
+      "zone": "The Barrens",
+      "entrance": "Thorn mound at the far southeast of the Barrens on the Thousand Needles border (about 50, 92); the approach is a bramble maze of elite quilboar.",
+      "faction_notes": "Both factions have quests (Alliance Bring the Light from Stormwind, Horde from Undercity).",
+      "theme": "Thorns - Scourge - Lich",
+      "summary": "Quilboar capital taken over by the Scourge. Undead casters with roots, freezes and diseases, plus a gong event and an escort.",
+      "length": "medium",
+      "keys_attunement": null,
+      "route": [
+        "Clear the bramble approach and enter.",
+        "Talk to Belnistrasz for Extinguishing the Idol; when ready, run the escort. Hold the adds off him until Plaguemaw the Rotting arrives.",
+        "Ring the gong: two waves of spiders, then Tuten'kash on the third ring.",
+        "Clear the dancing skeletons by the bone pile; the last pack pulls Mordresh Fire Eye.",
+        "Kill Glutton.",
+        "Rare: Ragglesnout may be up.",
+        "Kill Amnennar the Coldbringer at the end."
+      ],
+      "tank_quick": [
+        "Tomb Reavers root with Web and poison; line-of-sight pull them so patrols do not walk in while you are rooted.",
+        "Freezing Spirits Frost Nova; Skeletal Frostweavers spam Frostbolt on you.",
+        "Skeletal Summoners call adds; kill them early.",
+        "Splinterbone Captains Backhand stun you for 3 sec.",
+        "Belnistrasz cannot be healed; pull every add off him.",
+        "Face Tuten'kash and Glutton away from the group."
+      ],
+      "group_quick": [
+        "Bring disease removal (Diseased Shot from Withered Spearhides).",
+        "Interrupt Mordresh's Fireball and Amnennar's Frostbolt.",
+        "At Amnennar, stack on the tank for Frost Nova; ranged kill Frost Spectres.",
+        "Stay out of Glutton's Disease Cloud."
+      ],
+      "trash": {
+        "priority": [
+          "Skeletal Summoner - summons more skeletons",
+          "Death's Head Geomancer - caster that summons Skeletal Servants",
+          "Skeletal Frostweaver - Frostbolt spam on the tank"
+        ],
+        "kick": [
+          "Fireball (Mordresh Fire Eye) - heavy damage",
+          "Heal (Ragglesnout) - long fight",
+          "Frostbolt (Amnennar, Skeletal Frostweaver) - tank damage"
+        ],
+        "dispel": [
+          "Diseased Shot (Withered Spearhide) - disease",
+          "Virulent Poison (Tomb Reaver, Tuten'kash) - poison",
+          "Curse of Tuten'kash (Tuten'kash) - curse",
+          "Dominate Mind (Ragglesnout) - magic"
+        ],
+        "danger": [
+          "Tomb Reaver roots while patrols pass",
+          "Last skeleton pack at Mordresh pulls the boss",
+          "Adds rushing Belnistrasz during the escort"
+        ]
+      },
+      "bosses": [
+        {
+          "name": "Plaguemaw the Rotting",
+          "optional": true,
+          "where": "End of the Belnistrasz escort",
+          "summary": "Easy boss after waves of adds.",
+          "tank": ["Mark and hold adds; an off-tank helps."],
+          "healer": ["Belnistrasz cannot be healed; heal the group."],
+          "dps": ["Kill adds one at a time."]
+        },
+        {
+          "name": "Tuten'kash",
+          "optional": true,
+          "where": "Gong room (third gong ring)",
+          "summary": "Giant spider with Web Spray and a curse.",
+          "tank": ["Face him away from the group for Web Spray."],
+          "healer": ["Druids remove Curse of Tuten'kash; Virulent Poison usually needs no dispel."],
+          "dps": ["Stand behind him."]
+        },
+        {
+          "name": "Mordresh Fire Eye",
+          "optional": false,
+          "where": "Bone pile",
+          "summary": "Skeleton caster with Fireball and Fire Nova.",
+          "tank": ["Clear the dancing skeletons; the last pack pulls him."],
+          "healer": ["Wait for threat before healing; early heals pull adds."],
+          "dps": ["AoE the non-elite adds, then interrupt Fireball."]
+        },
+        {
+          "name": "Glutton",
+          "optional": false,
+          "where": "Along the path to Amnennar",
+          "summary": "Abomination with Disease Cloud and Enrage.",
+          "tank": ["Face him away from the group."],
+          "healer": ["Big tank damage once he enrages."],
+          "dps": ["Stay out of Disease Cloud."]
+        },
+        {
+          "name": "Ragglesnout",
+          "optional": true,
+          "where": "Rare spawn",
+          "summary": "Quilboar priest with Dominate Mind.",
+          "tank": ["If you are mind-controlled, a hybrid fills in."],
+          "healer": ["Dispel Dominate Mind."],
+          "dps": ["Rotate interrupts on Heal and Shadow Bolt."]
+        },
+        {
+          "name": "Amnennar the Coldbringer",
+          "optional": false,
+          "where": "End of the dungeon",
+          "summary": "Lich with Amnennar's Wrath, Frost Nova and Frost Spectres.",
+          "tank": ["Face him toward the tent he stands by.", "Group stacks on you to limit Frost Nova."],
+          "healer": ["Frost damage on the whole group."],
+          "dps": ["Ranged switch to Frost Spectres when they spawn. Interrupt Frostbolt."]
+        }
+      ],
+      "notable_loot": [
+        "Robes of the Lich (Amnennar) - casters",
+        "Icemetal Barbute (Amnennar) - plate wearers",
+        "Glutton's Cleaver (Glutton) - melee",
+        "X'caliboar (Ragglesnout) - two-hand melee"
+      ],
+      "quests": [
+        "Extinguishing the Idol - Belnistrasz, inside (both)",
+        "Scourge of the Downs - Belnistrasz, inside (both)",
+        "A Host of Evil - Myriam Moonsinger, outside RFD in the Barrens",
+        "Bring the Light - Archbishop Benedictus, Stormwind (Alliance)",
+        "Bring the End - Andrew Brownell, Undercity (Horde)",
+        "An Unholy Alliance - Varimathras, Undercity (Horde)"
+      ],
+      "sources": [
+        "https://www.wowhead.com/forever/guide=34945",
+        "https://www.warcrafttavern.com/forever/guides/razorfen-downs/",
+        "https://senseos.gg/guides/wow-forever/dungeons-and-raids/"
+      ],
+      "confidence": "high - Forever guides agree; mechanics from Classic and only loot and rewards changed. 17 Nov Forever fix: the quest Agamaggan's Blood now counts as a normal quest. Room order after the gong is from the guides' listing, not a confirmed walk path."
+    }
+  ],
+  "notes": [
+    "All ten classic dungeons are in WoW Forever at launch with no boss additions or removals and no reworks found. Changes are loot (new items added to boss tables, most in The Stockade), quests (new Destruction in Deadmines), and a few bug fixes.",
+    "Level ranges disagree between sources. 'levels' uses the ranges Warcraft Tavern says come from the in-game LFG tool; Icy Veins and Method.gg match them where checked (WC 15-24, DM 17-26, SFK 20-30). Wowhead's Forever overview differs: WC 15-25, DM 18-23, SFK 22-30, Stockade 22-30, RFK 30-40, SM GY 28-38 / Lib 29-39 / Arm 32-42 / Cath 35-45. Wowhead's own per-dungeon pages contradict its overview too (Stockade 24-30, SM GY 26-36), so those look copied from Classic. GameLeap's 14/17/19/24 numbers are Wowhead's Hard/Medium/At Level/Easy quest-level hints, not entry ranges.",
+    "min_level uses Wowhead Forever's 'Minimum Level' (RFC 10, WC 10, DM 10, SFK 14, Stockade 15, BFD 15, Gnomer 19, SM 21, RFK 25, RFD 35). Zockify gives slightly different minimums (SM 20, RFK 20, RFD 28). Treat them as medium confidence.",
+    "Forever-wide dungeon rules from the guides: one difficulty only; LFG tool instead of a Dungeon Finder; meeting stones cannot summon; dungeon kill XP is low (raised 50% on 9 Nov) and quests give most XP; since 20 Nov you can enter at most 5 dungeons per hour (was 10); Tarnished Undermine Reals currency drops; Mage Improved Blizzard and Paladin Consecration were nerfed to cut boosting.",
+    "Each classic dungeon has a Forever 'Legacy' objective (Novice Spelunker etc.) tied to specific bosses (e.g. Bazzalan in RFC, Mutanus in WC). Only Warcraft Tavern mentions it; details not verified.",
+    "OutputLag says every original dungeon boss drop was upgraded to rare quality. Not confirmed elsewhere, so it is not in the entries.",
+    "Hotfix dates (Sneed, BFD Altar of the Deeps, RFD Agamaggan's Blood) come from the senseos.gg summary of Blizzard hotfix notes; I did not read the Blizzard posts directly.",
+    "mobalytics.gg, wowforever.gameslantern.com and icy-veins.com returned 403 to fetches. Wowhead Forever guides were read from their page markup.",
+    "Warcraft Tavern errors I did not use: it says Gilnid's Molten Metal reduces tank threat (Wowhead: a slow), that the Scarlet Key opens the Library (the Library is open), and it calls both Bazil Thredd and Dextren Ward the last Stockade boss. A search snippet claimed Icy Veins lists Deadmines quests as Horde-only; every other source says Alliance."
+  ]
+}

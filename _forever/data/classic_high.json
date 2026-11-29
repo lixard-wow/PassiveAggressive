@@ -1,0 +1,2218 @@
+{
+  "researched": "2026-11-29",
+  "instances": [
+    {
+      "id": "uldaman",
+      "name": "Uldaman",
+      "kind": "dungeon",
+      "new_in_forever": false,
+      "levels": "41-51",
+      "min_level": null,
+      "group_size": 5,
+      "zone": "Badlands",
+      "entrance": "Main entrance in the excavation tunnels of northern Badlands near Loch Modan (about 44, 12); the back door is in a trogg cave at Dustwind Gulch (about 66, 43).",
+      "faction_notes": "The Lost Dwarves (Baelog, Eric, Olaf) are fought only by Horde groups; Alliance can also enter by the back door cave.",
+      "theme": "Titan Vault - Earthen - Stone",
+      "summary": "A titan vault dug out by Dark Iron dwarves and troggs. Long tunnels, stone constructs that hit hard, and a long final fight against Archaedas and his waves of adds.",
+      "length": "long, one wing; the back door skips the front tunnels",
+      "keys_attunement": "No entry key. To open Ironaya's chamber, combine the Shaft of Tsol (from Revelosh) with the Gni'kiv Medallion (chest behind the Lost Dwarves) into the Staff of Prehistoria and use it in the Map Chamber. Archaedas is woken at the altar in his room.",
+      "route": [
+        "From the front entrance, clear the trogg and Dark Iron tunnels down to the first big cave; Revelosh is in a side area on the way.",
+        "Horde: the Lost Dwarves wait in the cave with the chest that holds the Gni'kiv Medallion. Kill Eric first, then Olaf, then Baelog.",
+        "Go on to the Map Chamber and use the Staff of Prehistoria to open Ironaya's room. Kill Ironaya.",
+        "Past Ironaya, enter the halls of the vault proper. Kill the Obsidian Sentinel in its room.",
+        "Continue to the Ancient Stone Keeper; ranged and healer stand at max range.",
+        "Galgann Firehammer and his two Shadowforge Geologists are in the Dark Iron room; Grimlok and his three adds are in the trogg area beyond.",
+        "Go down the ramps to the Chamber of Khaz'mul. Wake Archaedas at the altar and fight him there; many groups kite him back up the ramp to the pillared room.",
+        "After Archaedas, read the Discs of Norgannon and loot the Khaz'mul vault for quests."
+      ],
+      "tank_quick": [
+        "Stonevault troggs come in big packs; pull back around corners so casters come to you.",
+        "Jadespine Basilisks stun; turn them away from the group.",
+        "Shadowforge casters in the Dark Iron rooms need line-of-sight pulls.",
+        "Obsidian Sentinel and Ironaya are immune to damage over time; plan threat for warlocks and shadow priests.",
+        "Archaedas adds at 20% die with him; hold them off the healer and burn the boss.",
+        "Grimlok's pack has a Geomancer, a Brawler and a basilisk; CC two of them or kill the basilisk first."
+      ],
+      "group_quick": [
+        "Interrupt Revelosh's Chain Lightning.",
+        "Kill the Obsidian Shards the Sentinel spawns at 66% and 33%.",
+        "Stay at range on the Ancient Stone Keeper to avoid Sand Storms.",
+        "Archaedas is a long fight; save cooldowns and potions for it."
+      ],
+      "trash": {
+        "priority": [
+          "Stonevault Oracle - casts heals and lightning",
+          "Shadowforge Darkcaster - shadow damage on the healer",
+          "Jadespine Basilisk - stuns the tank"
+        ],
+        "kick": [
+          "Chain Lightning (Revelosh) - big group damage",
+          "Heals (Stonevault Oracle) - resets the pull"
+        ],
+        "dispel": [
+          "Amplify Flames (Galgann Firehammer) - magic"
+        ],
+        "danger": [
+          "Elite troggs at both entrances",
+          "Earthen and stone construct pulls deep in the vault hit hard and hit through armor"
+        ]
+      },
+      "bosses": [
+        {
+          "name": "The Lost Dwarves",
+          "optional": true,
+          "where": "Cave with the medallion chest (Horde only)",
+          "summary": "Three dwarves: Baelog (ranged), Eric \"The Swift\" and Olaf.",
+          "tank": [
+            "Grab Eric and Olaf together; Baelog needs CC or a ranged pull.",
+            "Olaf uses Shield Slam."
+          ],
+          "healer": [
+            "Eric's Rushing Charge hits whoever he picks; top them off."
+          ],
+          "dps": [
+            "Kill Eric, then Olaf, then Baelog."
+          ]
+        },
+        {
+          "name": "Revelosh",
+          "optional": false,
+          "where": "Trogg cave before the Map Chamber",
+          "summary": "Trogg caster with two non-elite adds.",
+          "tank": [
+            "Pick up the two adds and Revelosh together."
+          ],
+          "healer": [
+            "Chain Lightning hits groups; spread out a little."
+          ],
+          "dps": [
+            "Interrupt Chain Lightning.",
+            "Revelosh drops the Shaft of Tsol."
+          ]
+        },
+        {
+          "name": "Ironaya",
+          "optional": false,
+          "where": "Behind the sealed door in the Map Chamber",
+          "summary": "Stone giant with Arcing Smash and a knockback.",
+          "tank": [
+            "Back against a wall so the knockback does not send you away.",
+            "Knockback lowers threat; DPS wait a moment after it."
+          ],
+          "healer": [
+            "Steady tank damage, not much else."
+          ],
+          "dps": [
+            "Immune to damage over time.",
+            "High armor; casters do the work."
+          ]
+        },
+        {
+          "name": "Obsidian Sentinel",
+          "optional": false,
+          "where": "Hall past Ironaya",
+          "summary": "Golem that splits off Obsidian Shards.",
+          "tank": [
+            "Pick up the shards when they spawn."
+          ],
+          "healer": [
+            "Expect damage spikes when shards join."
+          ],
+          "dps": [
+            "Kill shards at 66% and 33% first.",
+            "Immune to damage over time."
+          ]
+        },
+        {
+          "name": "Ancient Stone Keeper",
+          "optional": false,
+          "where": "Vault halls",
+          "summary": "Construct that casts Sand Storms, an AoE slow and silence.",
+          "tank": [
+            "Tank it away from ranged."
+          ],
+          "healer": [
+            "Stand at max range to keep casting."
+          ],
+          "dps": [
+            "Ranged at max range; melee accept the storms."
+          ]
+        },
+        {
+          "name": "Galgann Firehammer",
+          "optional": false,
+          "where": "Dark Iron room",
+          "summary": "Fire-casting dwarf with two Shadowforge Geologists.",
+          "tank": [
+            "Line-of-sight pull to bring the casters in."
+          ],
+          "healer": [
+            "Dispel Amplify Flames."
+          ],
+          "dps": [
+            "Kill or CC the Geologists first."
+          ]
+        },
+        {
+          "name": "Grimlok",
+          "optional": false,
+          "where": "Trogg area before the Khaz'mul ramps",
+          "summary": "Trogg chief with a Geomancer, a Brawler and a Jadespine Basilisk.",
+          "tank": [
+            "Hold Grimlok and any adds not in CC."
+          ],
+          "healer": [
+            "Basilisk stuns can catch you; stay out of its reach."
+          ],
+          "dps": [
+            "CC adds, or kill the basilisk first."
+          ]
+        },
+        {
+          "name": "Archaedas",
+          "optional": false,
+          "where": "Chamber of Khaz'mul, end of the vault",
+          "summary": "Stone watcher who wakes Earthen Guardians and Vault Warders during the fight; Ground Tremor stuns.",
+          "tank": [
+            "Pick up each add wave fast.",
+            "Some groups kite him up the ramp to the pillared room."
+          ],
+          "healer": [
+            "Long fight; manage mana and expect Ground Tremor stuns."
+          ],
+          "dps": [
+            "At 20% four elite adds spawn but die with him; burn Archaedas.",
+            "Use cooldowns here."
+          ]
+        }
+      ],
+      "notable_loot": [
+        "The Rockpounder - two-handed mace, warriors and paladins (Archaedas)",
+        "Stoneslayer - two-handed sword (Archaedas)",
+        "Galgann's Fireblaster - caster gun or ranged (Galgann)",
+        "Ironshod Bludgeon - one-handed mace (Ironaya)"
+      ],
+      "quests": [
+        "The Lost Dwarves (Prospector Stormpike, Ironforge) - Alliance",
+        "The Platinum Discs (Discs of Norgannon, inside Uldaman)",
+        "Uldaman Reagent Run (Ghak Healtoe, Thelsamar / Jarkal Mossmeld, Kargath)",
+        "The Shattered Necklace (Talvash del Kissel, Ironforge)",
+        "Agmond's Fate (Prospector Ironband, Loch Modan) - Alliance",
+        "Necklace Recovery (Dran Droffers, Orgrimmar) - Horde"
+      ],
+      "sources": [
+        "https://www.warcrafttavern.com/forever/guides/uldaman/",
+        "https://www.warcrafttavern.com/forever/guides/dungeons/",
+        "https://senseos.gg/guides/wow-forever/dungeons-and-raids/",
+        "https://us.forums.blizzard.com/en/wow/t/2403040/1"
+      ],
+      "confidence": "medium - layout and bosses are unchanged per Warcraft Tavern's Forever guide, mechanics come from Classic; Forever change found: Obsidian Sentinel loot fix (23 Nov), Blizzard's beta post listed Uldaman as 30+, the client shows 35, guides list 41-51."
+    },
+    {
+      "id": "zulfarrak",
+      "name": "Zul'Farrak",
+      "kind": "dungeon",
+      "new_in_forever": false,
+      "levels": "44-54",
+      "min_level": null,
+      "group_size": 5,
+      "zone": "Tanaris",
+      "entrance": "Northwest Tanaris (about 39, 20); fly to Gadgetzan and ride northwest through the canyon.",
+      "faction_notes": null,
+      "theme": "Sandfury Trolls - Desert - Pyramid",
+      "summary": "An open-air Sandfury troll city. Mostly easy pulls until the stair event, where waves of trolls come down the pyramid at once.",
+      "length": "medium, one open area",
+      "keys_attunement": "No entry key. Gahz'rilla needs the Mallet of Zul'Farrak: loot the Sacred Mallet from Qiaga the Keeper at the Altar of Zul in The Hinterlands, then use it at the altar on top of Jintha'Alor.",
+      "route": [
+        "Enter and go left toward the graveyard; Zerillis (rare) patrols near the Shadowpriests before the first left turn.",
+        "Theka the Martyr patrols the graves. Antu'sul is in the basilisk cave through the cracked wall in Theka's area; clear the cave first.",
+        "Optional: Hydromancer Velratha guards the sacred pool; ring the gong with the Mallet to summon Gahz'rilla.",
+        "Go to Witch Doctor Zum'rah's hut at the graveyard. Pulling him raises the graveyard zombies, so clear the edge first.",
+        "Head to the pyramid and climb to the cages. Open the cages (Sergeant Bly and friends) to start the stair event.",
+        "Hold at the top of the stairs through the troll waves; Shadowpriest Sezz'ziz and Nekrum Gutchewer come last.",
+        "Kill Sergeant Bly and his crew when they turn hostile (kill Murta first), after talking to Weegli Blastfuse so he blows the door.",
+        "Go through the blasted door to Chief Ukorz Sandscalp and Ruuzlu. Sandarr Dunereaver (rare) may be on the way out."
+      ],
+      "tank_quick": [
+        "Stair event: stand at the top edge with the group behind you; waves come from several sides of the pyramid.",
+        "Use AoE threat on the stairs and let Bly's crew take some hits.",
+        "Zum'rah raises zombies from the graves; pull him away from the graveyard.",
+        "Velratha's courtyard is easy to body-pull early; watch your path near the pool.",
+        "Gahz'rilla Slam knocks players into the air; tank him in the pool to cut fall damage.",
+        "Ukorz cleaves; face him away. Kill Ruuzlu first."
+      ],
+      "group_quick": [
+        "Kill Nekrum before Sezz'ziz; Sezz'ziz uses Psychic Scream.",
+        "Stun Theka near 30% before Theka Transform.",
+        "Bly's order: Murta Grimgut (healer), Oro Eyegouge, Raven, then Bly.",
+        "Talk to Weegli first, or the door to Ukorz stays shut."
+      ],
+      "trash": {
+        "priority": [
+          "Sandfury Shadowcaster - shadow bolts on the healer",
+          "Sandfury Witch Doctor - heals and totems"
+        ],
+        "kick": [
+          "Shadow Bolt (Witch Doctor Zum'rah) - heavy damage",
+          "Heals (Murta Grimgut) - drags out the Bly fight"
+        ],
+        "dispel": [
+          "Fevered Plague (Theka the Martyr) - disease"
+        ],
+        "danger": [
+          "Stair event waves",
+          "Graveyard zombies when Zum'rah is pulled",
+          "Basilisk adds in Antu'sul's cave"
+        ]
+      },
+      "bosses": [
+        {
+          "name": "Antu'sul",
+          "optional": true,
+          "where": "Basilisk cave off Theka's area",
+          "summary": "Troll caster who summons basilisks and heals.",
+          "tank": [
+            "Clear the cave first, then grab adds as they come."
+          ],
+          "healer": [
+            "Add waves raise damage; be ready."
+          ],
+          "dps": [
+            "Kill adds fast; interrupt his heals."
+          ]
+        },
+        {
+          "name": "Theka the Martyr",
+          "optional": true,
+          "where": "Graveyard patrol",
+          "summary": "Troll with Fevered Plague who transforms at low health.",
+          "tank": [
+            "Tank and spank."
+          ],
+          "healer": [
+            "Cure Fevered Plague."
+          ],
+          "dps": [
+            "Stun before 30% to stop Theka Transform."
+          ]
+        },
+        {
+          "name": "Witch Doctor Zum'rah",
+          "optional": false,
+          "where": "Graveyard hut",
+          "summary": "Necromancer who raises zombies and drops totems.",
+          "tank": [
+            "Pick up zombies as they climb out."
+          ],
+          "healer": [
+            "Expect add damage."
+          ],
+          "dps": [
+            "Interrupt Shadow Bolt; kill totems."
+          ]
+        },
+        {
+          "name": "Hydromancer Velratha",
+          "optional": true,
+          "where": "Sacred pool courtyard",
+          "summary": "Naga caster with totems, guards the Gahz'rilla gong.",
+          "tank": [
+            "Pull clean; adds join easily."
+          ],
+          "healer": [
+            "Watch for caster spikes."
+          ],
+          "dps": [
+            "Kill totems."
+          ]
+        },
+        {
+          "name": "Gahz'rilla",
+          "optional": true,
+          "where": "Summoned at the pool gong with the Mallet",
+          "summary": "Hydra with Gahz'rilla Slam knock-ups.",
+          "tank": [
+            "Tank in the water to cut fall damage."
+          ],
+          "healer": [
+            "Heal through the fall damage."
+          ],
+          "dps": [
+            "Stay close to the tank so you land in water."
+          ]
+        },
+        {
+          "name": "Shadowpriest Sezz'ziz and Nekrum Gutchewer",
+          "optional": false,
+          "where": "Last wave of the stair event",
+          "summary": "Priest pair at the end of the stair event.",
+          "tank": [
+            "Hold both; Psychic Scream can break your position."
+          ],
+          "healer": [
+            "Stand at max range from Sezz'ziz."
+          ],
+          "dps": [
+            "Kill Nekrum first, then Sezz'ziz."
+          ]
+        },
+        {
+          "name": "Sergeant Bly",
+          "optional": false,
+          "where": "Top of the pyramid after the event",
+          "summary": "Bly and three allies turn hostile.",
+          "tank": [
+            "Grab Bly and Raven; let casters come to you."
+          ],
+          "healer": [
+            "Four mobs at once; use cooldowns."
+          ],
+          "dps": [
+            "Murta, Oro, Raven, then Bly."
+          ]
+        },
+        {
+          "name": "Chief Ukorz Sandscalp",
+          "optional": false,
+          "where": "Behind the door Weegli blasts open",
+          "summary": "Troll chief with Cleave and his bodyguard Ruuzlu.",
+          "tank": [
+            "Face both away from the group."
+          ],
+          "healer": [
+            "Two hitters on the tank at first."
+          ],
+          "dps": [
+            "Kill Ruuzlu first."
+          ]
+        }
+      ],
+      "notable_loot": [
+        "Jang'thraze the Protector - half of Sul'thraze (Chief Ukorz Sandscalp)",
+        "Sang'thraze the Deflector - other half of Sul'thraze (Antu'sul)",
+        "Sul'thraze the Lasher - two-handed sword made from both halves, warriors and paladins",
+        "Gahz'rilla Fang - dagger (Gahz'rilla)"
+      ],
+      "quests": [
+        "Divino-matic Rod (Chief Engineer Bilgewhizzle, Gadgetzan)",
+        "Gahz'rilla (Wizzle Brassbolts, Thousand Needles)",
+        "Troll Temper (Trenton Lighthammer, Gadgetzan)",
+        "Scarab Shells (Tran'rek, Gadgetzan)",
+        "Tiara of the Deep (Tabetha, Dustwallow Marsh)",
+        "The Prophecy of Mosh'aru (Yeh'kinya, Steamwheedle Port)"
+      ],
+      "sources": [
+        "https://www.warcrafttavern.com/forever/guides/zulfarrak/",
+        "https://www.warcrafttavern.com/forever/guides/dungeons/",
+        "https://us.forums.blizzard.com/en/wow/t/2403040/1"
+      ],
+      "confidence": "medium - mechanics come from Classic (Warcraft Tavern says ZF was not open in the Forever beta); only Forever change found is a rogue quest fix for The Talisman of Kazdor, which hints at new Forever quests."
+    },
+    {
+      "id": "maraudon",
+      "name": "Maraudon",
+      "kind": "dungeon",
+      "new_in_forever": false,
+      "levels": "46-55",
+      "min_level": null,
+      "group_size": 5,
+      "zone": "Desolace",
+      "entrance": "West side of the Valley of Spears in Desolace (about 38, 58); go through the stone door into the outer caves, then pick the orange or purple portal.",
+      "faction_notes": "Quest givers differ (Talendria/Keeper Marandis for Alliance, Vark Battlescar/Selendra for Horde).",
+      "theme": "Earth Caverns - Centaur - Crystals",
+      "summary": "A huge cave system split into orange, purple and inner (Earth Song Falls) parts. Long, with big knockback golems inside and a fear on the last boss.",
+      "length": "long; three parts: Purple (Vyletongue), Orange (Noxxion, Razorlash), Inner (Poison Falls and Earth Song Falls)",
+      "keys_attunement": "No entry key. The Scepter of Celebras (quest reward after Celebras the Cursed) teleports the group from the outer caves straight to Earth Song Falls on later runs.",
+      "route": [
+        "Inside the outer caves, take the purple path (left, upper level) for Lord Vyletongue or the orange path (right) for Noxxion and Razorlash. Full runs do both.",
+        "Purple: clear the satyr caves to Lord Vyletongue and his two adds.",
+        "Orange: Noxxion is in the slime area, then Razorlash in the vine cave.",
+        "Both sides lead to Poison Falls. Meshlok the Harvester (rare) may patrol here.",
+        "Celebras the Cursed is in the grotto at the back of Poison Falls. Kill him, then talk to his spirit for the Scepter quest.",
+        "Drop into Earth Song Falls. Landslide is up the spiral ramp to the right.",
+        "Tinkerer Gizlock is at the bottom of the ramp before Theradras.",
+        "Rotgrip lives in the water under Theradras' platform; clear the hydras first.",
+        "Princess Theradras is the last boss on the central island. Short runs use the Scepter and do only Inner bosses."
+      ],
+      "tank_quick": [
+        "Theradrim Guardians in Earth Song Falls hit hard and knock back; pull one at a time with your back to a wall.",
+        "Stay on the upper level on the purple side; drops lead to extra pulls.",
+        "Satyr Shadowstalkers are stealthed and ambush casters.",
+        "Vyletongue uses Smoke Bomb and Blink; expect to lose him for a moment.",
+        "Rotgrip is in water; get the hydras out first.",
+        "Theradras fears (Repulsive Gaze); Fear Ward, Tremor Totem or Berserker Rage help."
+      ],
+      "group_quick": [
+        "Noxxion splits into spawns; kill the spawns.",
+        "Interrupt Celebras.",
+        "Fear and knockback on Theradras; do not get knocked into extra packs.",
+        "Water-breathing buffs help on Rotgrip."
+      ],
+      "trash": {
+        "priority": [
+          "Satyr Hellcaller - caster",
+          "Celebrian Dryad - caster in Poison Falls"
+        ],
+        "kick": [
+          "Twisted Tranquility (Celebras the Cursed) - heals him"
+        ],
+        "dispel": [
+          "Poison from Creeping Sludges and Noxxion - poison"
+        ],
+        "danger": [
+          "Theradrim Guardian packs in Earth Song Falls",
+          "Elites in the outer caves before the portals",
+          "Hydras around Rotgrip's pool"
+        ]
+      },
+      "bosses": [
+        {
+          "name": "Lord Vyletongue",
+          "optional": true,
+          "where": "End of the purple side",
+          "summary": "Satyr with Smoke Bomb, Blink and Multi-Shot, plus two elite adds.",
+          "tank": [
+            "Grab the adds first, then re-find Vyletongue after Blink."
+          ],
+          "healer": [
+            "Multi-Shot hits the group."
+          ],
+          "dps": [
+            "Kill adds, then the boss."
+          ]
+        },
+        {
+          "name": "Noxxion",
+          "optional": true,
+          "where": "Orange side",
+          "summary": "Slime elemental that becomes immune and spawns copies.",
+          "tank": [
+            "Pick up the spawns when they appear."
+          ],
+          "healer": [
+            "Cure poison."
+          ],
+          "dps": [
+            "Switch to spawns at once."
+          ]
+        },
+        {
+          "name": "Razorlash",
+          "optional": true,
+          "where": "Orange side vine cave",
+          "summary": "Tank-and-spank with Puncture and Cleave.",
+          "tank": [
+            "Face away from the group."
+          ],
+          "healer": [
+            "Puncture raises tank damage."
+          ],
+          "dps": [
+            "Stay behind."
+          ]
+        },
+        {
+          "name": "Celebras the Cursed",
+          "optional": false,
+          "where": "Grotto at the back of Poison Falls",
+          "summary": "Corrupted keeper with Entangling Roots and Twisted Tranquility.",
+          "tank": [
+            "Pick up his adds."
+          ],
+          "healer": [
+            "Roots pin players; heal through."
+          ],
+          "dps": [
+            "Interrupt Twisted Tranquility."
+          ]
+        },
+        {
+          "name": "Landslide",
+          "optional": true,
+          "where": "Top of the spiral ramp in Earth Song Falls",
+          "summary": "Rock giant that knocks back and summons Theradrim Shardlings.",
+          "tank": [
+            "Back to a wall; pick up shardlings."
+          ],
+          "healer": [
+            "Knockback drops threat; watch DPS."
+          ],
+          "dps": [
+            "AoE the shardlings."
+          ]
+        },
+        {
+          "name": "Tinkerer Gizlock",
+          "optional": true,
+          "where": "Bottom of the ramp before Theradras",
+          "summary": "Goblin with Goblin Dragon Gun, Bomb and Shoot.",
+          "tank": [
+            "Close the gap fast; he shoots at range."
+          ],
+          "healer": [
+            "Fire cone damage on melee."
+          ],
+          "dps": [
+            "Stay out of the Dragon Gun cone."
+          ]
+        },
+        {
+          "name": "Rotgrip",
+          "optional": true,
+          "where": "Water under Theradras' platform",
+          "summary": "Albino crocolisk with Fatal Bite.",
+          "tank": [
+            "Clear hydras first."
+          ],
+          "healer": [
+            "Bleed damage on the tank."
+          ],
+          "dps": [
+            "Use breathing buffs."
+          ]
+        },
+        {
+          "name": "Princess Theradras",
+          "optional": false,
+          "where": "Central island, Earth Song Falls",
+          "summary": "Earth elemental princess with Dust Field, Boulder and Repulsive Gaze (fear).",
+          "tank": [
+            "Tank in the middle so fear does not send you into packs.",
+            "Use fear breakers."
+          ],
+          "healer": [
+            "Boulder hits ranged; Tremor Totem or Fear Ward the tank."
+          ],
+          "dps": [
+            "Dust Field pushes melee back; step back in."
+          ]
+        }
+      ],
+      "notable_loot": [
+        "Blade of Eternal Darkness - caster dagger (Theradras)",
+        "Heart of Noxxion - trinket (Noxxion)",
+        "Princess Theradras' Scepter - two-handed mace (Theradras)",
+        "Rod of Celebras / Scepter of Celebras - quest reward (Celebras the Redeemed)"
+      ],
+      "quests": [
+        "Legends of Maraudon (Cavindra, outer Maraudon)",
+        "Corruption of Earth and Seed (Keeper Marandis / Selendra, Desolace)",
+        "Vyletongue Corruption (Talendria / Vark Battlescar, Desolace)",
+        "Shadowshard Fragments (Archmage Tervosh / Uthel'nay)",
+        "Twisted Evils (Willow, Desolace)",
+        "The Pariah's Instructions (Centaur Pariah, Desolace)"
+      ],
+      "sources": [
+        "https://www.warcrafttavern.com/forever/guides/maraudon/",
+        "https://www.warcrafttavern.com/forever/guides/dungeons/",
+        "https://us.forums.blizzard.com/en/wow/t/2403040/1"
+      ],
+      "confidence": "medium - mechanics come from Classic; Forever change found: fix for Zaetar's Spirit not spawning after Theradras (6 Nov)."
+    },
+    {
+      "id": "sunken-temple",
+      "name": "Sunken Temple (Temple of Atal'Hakkar)",
+      "kind": "dungeon",
+      "new_in_forever": false,
+      "levels": "50-60",
+      "min_level": null,
+      "group_size": 5,
+      "zone": "Swamp of Sorrows",
+      "entrance": "Swim to the sunken temple in the middle of the lake in Swamp of Sorrows; Stonard is the nearest flight point for Horde, Alliance fly to Nethergarde Keep or Darkshire.",
+      "faction_notes": null,
+      "theme": "Troll Temple - Green Dragons - Sunken",
+      "summary": "A sunken troll temple where the Atal'ai serve Hakkar, guarded by green dragonkin. Confusing layout, six troll minibosses that open the path, and a hard last boss.",
+      "length": "long; balcony ring, central pit and lower dragon area",
+      "keys_attunement": "No entry key. Atal'alarion is summoned by clicking six statues in the Pit of Refuse in the order South, North, Southwest, Southeast, Northwest, Northeast. The Avatar of Hakkar needs the Egg of Hakkar from The God Hakkar quest (Yeh'kinya, Tanaris).",
+      "route": [
+        "From the portal go up to the balcony ring. Six troll minibosses stand on the balconies: Gasher, Loro, Hukku, Zolo, Mijan and Zul'lor. Kill all six; order does not matter.",
+        "Optional: Atal'alarion in the Pit of Refuse on the entrance level; click the statues in the right order. Do not jump into the pit from above.",
+        "Once all six trolls are dead the barrier drops. Drop down to Jammal'an the Prophet and Ogom the Wretched.",
+        "Go down to the lower level. Weaver and Dreamscythe spawn; fight them one at a time.",
+        "Morphaz and Hazzas patrol together after that.",
+        "Clear the remaining dragonkin, then kill the Shade of Eranikus.",
+        "Optional: Avatar of Hakkar in the side room off the Pit of Sacrifice, using the Egg of Hakkar."
+      ],
+      "tank_quick": [
+        "Atal'ai Deathwalker spirits respawn the dead trolls' allies; kill packs cleanly.",
+        "Clear the dragonkin around Eranikus first or they join the fight.",
+        "Eranikus casts Deep Slumber on the top threat target; have a second tank or plan a swap.",
+        "Face drakes away; they have frontal cones and knockbacks.",
+        "Hukku summons a demon; Zolo raises skeletons from totems.",
+        "Atal'alarion has Sweeping Slam; tank against a wall."
+      ],
+      "group_quick": [
+        "Kill Ogom before Jammal'an.",
+        "Do not stack for Jammal'an's Flamestrike; watch for Hex of Jammal'an.",
+        "Grounding Totem eats Deep Slumber.",
+        "On the Avatar, stun or CC players under Cause Insanity."
+      ],
+      "trash": {
+        "priority": [
+          "Atal'ai Witch Doctor - Hex and heals",
+          "Nightmare Wyrmkin - sleeps"
+        ],
+        "kick": [
+          "Healing Ward (Mijan) - kill the totem",
+          "Shadow Bolt (Hukku) - heavy damage"
+        ],
+        "dispel": [
+          "Hex of Jammal'an (Jammal'an) - magic",
+          "Curse of Weakness (Jammal'an) - curse",
+          "Curse of Tongues (Avatar of Hakkar) - curse"
+        ],
+        "danger": [
+          "Dragonkin near Eranikus",
+          "Pulling a troll balcony together with the pack below",
+          "Falling into the Pit of Refuse from above"
+        ]
+      },
+      "bosses": [
+        {
+          "name": "Troll minibosses (Gasher, Loro, Hukku, Zolo, Mijan, Zul'lor)",
+          "optional": false,
+          "where": "Six balconies on the upper ring",
+          "summary": "Six troll elites; killing all six opens Jammal'an.",
+          "tank": [
+            "Clear each balcony's pack first.",
+            "Gasher is a dual-wield melee; Loro uses Shield Spike."
+          ],
+          "healer": [
+            "Zul'lor's Frailty lowers stats."
+          ],
+          "dps": [
+            "Kill Mijan's Healing Ward and Zolo's totems."
+          ]
+        },
+        {
+          "name": "Atal'alarion",
+          "optional": true,
+          "where": "Pit of Refuse, entrance level",
+          "summary": "Stone guardian with Sweeping Slam and a knock-up.",
+          "tank": [
+            "Back to a wall."
+          ],
+          "healer": [
+            "Fall damage after knock-ups."
+          ],
+          "dps": [
+            "Stay behind him."
+          ]
+        },
+        {
+          "name": "Jammal'an the Prophet and Ogom the Wretched",
+          "optional": false,
+          "where": "Lair of the Chosen in the center",
+          "summary": "Troll prophet with Flamestrike and Hex, plus Ogom.",
+          "tank": [
+            "An off-tank or strong DPS holds Ogom."
+          ],
+          "healer": [
+            "Dispel Hex and curses."
+          ],
+          "dps": [
+            "Ogom first; move out of Flamestrike."
+          ]
+        },
+        {
+          "name": "Weaver, Dreamscythe, Morphaz and Hazzas",
+          "optional": false,
+          "where": "Lower level",
+          "summary": "Green drakes in two pairs with frontal attacks and knockbacks.",
+          "tank": [
+            "Face them away; separate Weaver and Dreamscythe."
+          ],
+          "healer": [
+            "Stand to the side, not in front."
+          ],
+          "dps": [
+            "Stay out of the front."
+          ]
+        },
+        {
+          "name": "Shade of Eranikus",
+          "optional": false,
+          "where": "Lower level, end of the dungeon",
+          "summary": "Green dragon with Corrosive Acid Breath, Deep Slumber and War Stomp.",
+          "tank": [
+            "Face the breath away; swap tanks after Deep Slumber."
+          ],
+          "healer": [
+            "Expect a tank swap or heavy damage on the second target."
+          ],
+          "dps": [
+            "Watch threat after Deep Slumber; Grounding Totem helps."
+          ]
+        },
+        {
+          "name": "Avatar of Hakkar",
+          "optional": true,
+          "where": "Side room off the Pit of Sacrifice",
+          "summary": "Summoning event: kill Hakkari Bloodkeepers, use their blood on four braziers, then fight the Avatar.",
+          "tank": [
+            "Hold adds during the brazier phase."
+          ],
+          "healer": [
+            "Cause Insanity mind controls; Curse of Tongues slows casts."
+          ],
+          "dps": [
+            "Stun or CC controlled players."
+          ]
+        }
+      ],
+      "notable_loot": [
+        "Essence of Eranikus - quest item, starts trinket quest (Shade of Eranikus)",
+        "Embrace of the Wind Serpent - cloth chest (Avatar of Hakkar)",
+        "Atal'ai class set pieces - zone drops",
+        "Class quest rewards from Sunken Temple quests"
+      ],
+      "quests": [
+        "The God Hakkar (Yeh'kinya, Tanaris)",
+        "Into the Depths / The Stone Circle (Marvon Rivetseeker, Tanaris)",
+        "Jammal'an the Prophet (Atal'ai Exile, The Hinterlands)",
+        "The Temple of Atal'Hakkar (Fel'zerul, Stonard) - Horde",
+        "Into the Temple of Atal'Hakkar (Brohann Caskbelly, Stormwind) - Alliance",
+        "Class quests (one per class)"
+      ],
+      "sources": [
+        "https://www.warcrafttavern.com/forever/guides/sunken-temple/",
+        "https://www.warcrafttavern.com/forever/guides/dungeons/",
+        "https://us.forums.blizzard.com/en/wow/t/2403040/1",
+        "https://senseos.gg/guides/wow-forever/dungeons-and-raids/"
+      ],
+      "confidence": "medium - mechanics come from Classic; Forever changes found: Atal'alarion serpent statue fix (16 Nov) and the Avatar of Hakkar no longer failing to spawn (25 Nov)."
+    },
+    {
+      "id": "blackrock-depths",
+      "name": "Blackrock Depths",
+      "kind": "dungeon",
+      "new_in_forever": false,
+      "levels": "52-60",
+      "min_level": null,
+      "group_size": 5,
+      "zone": "Blackrock Mountain (Searing Gorge / Burning Steppes)",
+      "entrance": "Enter Blackrock Mountain from Searing Gorge or Burning Steppes, go down the chains through the Grinding Quarry to the Masonry; the portal is in the far corner.",
+      "faction_notes": "Quest chains differ by faction (Alliance: Kharan Mighthammer and Marshal Windsor in the Detention Block; Horde: Thrall's chain), and both involve Princess Moira; check your quest text before killing her.",
+      "theme": "Dark Iron Dwarves - Fire - Forge City",
+      "summary": "The Dark Iron capital and the largest dungeon in the game. Many routes, many neutral areas, and dangerous fire packs; a full clear takes hours.",
+      "length": "long; several separate runs (prison/quest run, arena, Emperor run, Lyceum, Manufactory)",
+      "keys_attunement": "Shadowforge Key (quest Dark Iron Legacy: take Ironfel from Fineous Darkvire to the Shrine of Thaurissan) opens the East Garrison door and Shadowforge Gates; the gates also open with Lockpicking. Prison Cell Key from High Interrogator Gerstahn. In Forever, BRD is part of the Drakefire Amulet chains for Onyxia (Alliance from Helendis Riverhorn, Burning Steppes; Horde from Warlord Goretooth, Kargath).",
+      "route": [
+        "From the portal, follow the path down to the Detention Block for High Interrogator Gerstahn (prison quests, Prison Cell Key, Jailbreak). Lord Roccor and Houndmaster Grebmar are in the Halls of the Law on the way.",
+        "Go to the Ring of Law. Step into the arena to start the event; a random boss (or Theldren with the Banner of Provocation) comes after waves. The far gate opens after.",
+        "Quest run: go through the Shadowforge Gate toward the Shrine of Thaurissan (Pyromancer Loregrain), the West Garrison (General Angerforge) and the Manufactory (Golem Lord Argelmach).",
+        "Quest run, west side: Dark Iron Highway to Bael'Gar, then Shadowforge City to Lord Incendius on the Black Anvil and Fineous Darkvire; the Black Vault (Warder Stilgiss, Watchman Doomgrip) is nearby. The Core Fragment for Attunement to the Core is past the Molten Bridge.",
+        "Emperor run: from the arena go up to the Grim Guzzler. Get Dark Iron Ale Mugs to Private Rocknot or kill Plugger Spazzring to open the back door; Phalanx guards it. Hurley Blackbreath and Ribbly Screwspigot are optional.",
+        "From the bar go to the Chamber of Enchantment for Ambassador Flamelash; Panzor the Invincible (rare) may be in the Mold Foundry.",
+        "The Summoners' Tomb: talk to Doom'rel to start The Seven, fought one at a time.",
+        "Lyceum: kill the Twilight mobs and Flame Keepers, light both Shadowforge Braziers to open the door to the Iron Hall.",
+        "Magmus guards the Iron Hall; flame jets fire from the walls during the fight.",
+        "Imperial Seat: Emperor Dagran Thaurissan and Princess Moira Bronzebeard. Kill the Emperor; some quests want the princess alive."
+      ],
+      "tank_quick": [
+        "Anvilrage Officers bubble and heal; Medics heal the pack. Interrupt or kill healers first.",
+        "Ring of Law spectators aggro if you get close; stay near the inner railing.",
+        "Grim Guzzler patrons are neutral; no AoE near them. Attacking Plugger turns the whole bar hostile.",
+        "Lord Incendius' Mighty Blow knocks you off the platform with no way back; tank him back to the anvil.",
+        "Bael'Gar's Highway packs come 4-5 at a time; pull them back.",
+        "Lyceum packs chain together; pull slowly and watch patrols.",
+        "Emperor: Hand of Thaurissan stuns; keep the princess off the healer or CC her."
+      ],
+      "group_quick": [
+        "Kill adds before Angerforge and Argelmach finish summoning or repairing.",
+        "Interrupt Anvilrage Medics.",
+        "Seven: one dwarf at a time; Doom'rel summons demons.",
+        "Check quest text before killing Moira; some quests need her alive."
+      ],
+      "trash": {
+        "priority": [
+          "Anvilrage Medic - heals",
+          "Anvilrage Officer - Divine Shield and Holy Light",
+          "Twilight Emissary - caster in the Lyceum"
+        ],
+        "kick": [
+          "Holy Light (Anvilrage Officer, Fineous Darkvire) - heals",
+          "Heals (Princess Moira Bronzebeard) - heals the Emperor",
+          "Fireball Volley (Phalanx) - group damage"
+        ],
+        "dispel": [
+          "Curse of the Elemental Lord (Lord Incendius) - curse",
+          "Curse of Tongues (Anub'shiah, Plugger Spazzring) - curse",
+          "Baneful Poison (Hedrum the Creeper) - poison"
+        ],
+        "danger": [
+          "Dark Iron Highway packs near Bael'Gar",
+          "Lyceum Twilight packs",
+          "Mold Foundry adds pulled with Panzor",
+          "Neutral bar patrons if you AoE",
+          "Ring of Law spectators"
+        ]
+      },
+      "bosses": [
+        {
+          "name": "High Interrogator Gerstahn",
+          "optional": false,
+          "where": "Detention Block, south room",
+          "summary": "Priest-type boss with Mana Burn and Psychic Scream.",
+          "tank": [
+            "Tank with your back to a wall; fear may run you into cells."
+          ],
+          "healer": [
+            "Watch your mana for Mana Burn."
+          ],
+          "dps": [
+            "Fast kill; drops the Prison Cell Key."
+          ]
+        },
+        {
+          "name": "Lord Roccor",
+          "optional": true,
+          "where": "Halls of the Law",
+          "summary": "Fire elemental with Ground Tremor.",
+          "tank": [
+            "Tank and spank."
+          ],
+          "healer": [
+            "Short stuns."
+          ],
+          "dps": [
+            "Fire resist helps."
+          ]
+        },
+        {
+          "name": "Ring of Law",
+          "optional": false,
+          "where": "Arena",
+          "summary": "Waves of beasts, then a random boss (Anub'shiah, Eviscerator, Gorosh, Grizzle, Hedrum, Ok'thor) or Theldren with a banner.",
+          "tank": [
+            "Hold waves in the middle away from the stands."
+          ],
+          "healer": [
+            "Gorosh's Whirlwind hits melee hard; Ok'thor polymorphs."
+          ],
+          "dps": [
+            "Theldren's group: kill healers first."
+          ]
+        },
+        {
+          "name": "Pyromancer Loregrain",
+          "optional": true,
+          "where": "Shrine of Thaurissan",
+          "summary": "Fire caster with Scorching Totem and Fire Ward.",
+          "tank": [
+            "Pull him away from his totem."
+          ],
+          "healer": [
+            "Fire damage over time."
+          ],
+          "dps": [
+            "Kill the totem."
+          ]
+        },
+        {
+          "name": "General Angerforge",
+          "optional": true,
+          "where": "West Garrison",
+          "summary": "Warrior with Sunder Armor; calls Anvilrage Reservists at low health.",
+          "tank": [
+            "Clear the garrison first; pick up reservists."
+          ],
+          "healer": [
+            "Sunder stacks raise tank damage."
+          ],
+          "dps": [
+            "Burn him when adds come."
+          ]
+        },
+        {
+          "name": "Golem Lord Argelmach",
+          "optional": true,
+          "where": "The Manufactory",
+          "summary": "Golem master with Lightning Shield; wakes nearby constructs.",
+          "tank": [
+            "Kill the two constructs first."
+          ],
+          "healer": [
+            "Lightning Shield hurts melee."
+          ],
+          "dps": [
+            "Stop melee if Lightning Shield damage is too high."
+          ]
+        },
+        {
+          "name": "Bael'Gar",
+          "optional": true,
+          "where": "West end of the Dark Iron Highway",
+          "summary": "Giant fire elemental with Magma Splash who summons adds.",
+          "tank": [
+            "Clear the Highway packs first."
+          ],
+          "healer": [
+            "Fire damage on the group."
+          ],
+          "dps": [
+            "Kill adds; fire resist helps."
+          ]
+        },
+        {
+          "name": "Lord Incendius",
+          "optional": true,
+          "where": "Black Anvil platform, Shadowforge City",
+          "summary": "Fire lord with Mighty Blow knockback and Curse of the Elemental Lord.",
+          "tank": [
+            "Put your back to the anvil so knockbacks do not send you off."
+          ],
+          "healer": [
+            "Decurse."
+          ],
+          "dps": [
+            "Stay on the platform."
+          ]
+        },
+        {
+          "name": "Fineous Darkvire",
+          "optional": true,
+          "where": "Hall of Crafting ramp",
+          "summary": "Paladin-type dwarf with Holy Light; drops Ironfel.",
+          "tank": [
+            "Clear adds first."
+          ],
+          "healer": [
+            "Easy."
+          ],
+          "dps": [
+            "Interrupt Holy Light."
+          ]
+        },
+        {
+          "name": "Phalanx",
+          "optional": false,
+          "where": "Grim Guzzler back door",
+          "summary": "Fire golem with Mighty Blow, Thunderclap and Fireball Volley.",
+          "tank": [
+            "Tank him away from the bar patrons."
+          ],
+          "healer": [
+            "Fireball Volley hits everyone."
+          ],
+          "dps": [
+            "Do not AoE neutrals."
+          ]
+        },
+        {
+          "name": "Ambassador Flamelash",
+          "optional": false,
+          "where": "Chamber of Enchantment",
+          "summary": "Fire elemental; spirits spawn at the corners and buff him if they reach him.",
+          "tank": [
+            "Hold Flamelash in the middle."
+          ],
+          "healer": [
+            "Damage rises if spirits reach him."
+          ],
+          "dps": [
+            "Kill spirits before they reach him."
+          ]
+        },
+        {
+          "name": "The Seven",
+          "optional": false,
+          "where": "Summoners' Tomb",
+          "summary": "Seven dwarf spirits fought one after another; talk to Doom'rel to start.",
+          "tank": [
+            "Pick up each new dwarf quickly."
+          ],
+          "healer": [
+            "Long fight; drink between dwarves if you can."
+          ],
+          "dps": [
+            "Kill the active dwarf; Doom'rel summons demons last."
+          ]
+        },
+        {
+          "name": "Magmus",
+          "optional": false,
+          "where": "End of the Iron Hall",
+          "summary": "Giant with War Stomp; flame jets sweep the room.",
+          "tank": [
+            "Tank him away from the flame lines."
+          ],
+          "healer": [
+            "Group fire damage."
+          ],
+          "dps": [
+            "Stay out of the fire."
+          ]
+        },
+        {
+          "name": "Emperor Dagran Thaurissan",
+          "optional": false,
+          "where": "Imperial Seat",
+          "summary": "Final boss with Hand of Thaurissan and Avatar of Flame; Princess Moira heals him.",
+          "tank": [
+            "Tank him in front of the throne; hold or CC Moira."
+          ],
+          "healer": [
+            "Stun on the tank; heavy fire damage."
+          ],
+          "dps": [
+            "Interrupt or CC Moira's heals; kill the Emperor."
+          ]
+        }
+      ],
+      "notable_loot": [
+        "Hand of Justice - trinket for melee (General Angerforge)",
+        "Ironfoe - one-handed mace (Emperor Dagran Thaurissan)",
+        "Savage Gladiator Chain - hunters and melee (Gorosh / Ring of Law)",
+        "Hammer of Grace - healer mace (Chest of the Seven)",
+        "Burst of Knowledge - healer trinket (Ambassador Flamelash)"
+      ],
+      "quests": [
+        "Dark Iron Legacy (Franclorn Forgewright, Blackrock Mountain)",
+        "Attunement to the Core (Lothos Riftwaker, Blackrock Mountain)",
+        "Kharan's Tale / The Princess Saved? (Kharan Mighthammer, Detention Block) - Alliance",
+        "Jail Break! (Marshal Windsor, Detention Block) - Alliance",
+        "Lost Thunderbrew Recipe (Shadowmage Vivian Lagrave / Ragnar Thunderbrew)",
+        "Drakefire Amulet chain steps (Helendis Riverhorn / Warlord Goretooth)"
+      ],
+      "sources": [
+        "https://www.warcrafttavern.com/forever/guides/blackrock-depths/",
+        "https://warcraft.wiki.gg/wiki/Blackrock_Depths",
+        "https://us.forums.blizzard.com/en/wow/t/2403040/1",
+        "https://gamingcy.com/blog/wow-forever-raids-and-dungeons",
+        "https://senseos.gg/guides/wow-forever/dungeons-and-raids/",
+        "https://conquestcapped.com/guides/wow-forever/wow-forever-attunements/"
+      ],
+      "confidence": "medium - mechanics come from Classic; Forever changes found: throne room doors now reopen after a wipe on Thaurissan and Heart of the Mountain can be looted more than once (9 Nov); BRD is part of the Forever Drakefire Amulet chains."
+    },
+    {
+      "id": "lower-blackrock-spire",
+      "name": "Lower Blackrock Spire",
+      "kind": "dungeon",
+      "new_in_forever": false,
+      "levels": "55-60",
+      "min_level": null,
+      "group_size": 5,
+      "zone": "Blackrock Mountain",
+      "entrance": "In Blackrock Mountain, take the path up past the meeting stone to the Blackrock Spire portal at the top of the mountain.",
+      "faction_notes": "Warcraft Tavern's Forever article says a Horde Drakefire Amulet quest is in LBRS.",
+      "theme": "Orcs and Ogres - Spiders - Spire",
+      "summary": "The lower half of the Blackrock orc fortress, full of ogres, trolls and orcs. Long, with big packs, a spider nest, and many quest bosses; also where the Seal of Ascension parts drop.",
+      "length": "long; one wing with optional side areas",
+      "keys_attunement": "None to enter. The Seal of Ascension chain (start: Vaelan near the LBRS entrance) needs gemstones from War Master Voone, Highlord Omokk and Overlord Wyrmthalak.",
+      "route": [
+        "Enter and clear the orc tunnels; take the ramp down to the Hordemar City area.",
+        "Highlord Omokk is on the ogre platform; take his head for Urok later.",
+        "Shadow Hunter Vosh'gajin is in the troll area; War Master Voone is in the Smolderthorn troll hall.",
+        "Mother Smolderweb is at the bottom of the spider nest (Hall of Blackhand side); skip if not needed.",
+        "Optional: Urok Doomhowl event using Omokk's head at Urok's Tribute Pile.",
+        "Quartermaster Zigris and the Halycon/Gizrul worg pens are on the way to the bridge.",
+        "Cross the bridge to Overlord Wyrmthalak, the last boss."
+      ],
+      "tank_quick": [
+        "Ogre packs (Spirestone) pull together and hit very hard; use CC.",
+        "Smolderthorn troll casters and witch doctors heal and hex; pull them around corners.",
+        "Spider nest has egg sacs that spawn spiderlings; keep moving through.",
+        "Wyrmthalak calls two Bloodaxe Veterans at about 50%; save a CC or off-tank them.",
+        "Halycon and Gizrul come one after the other; do not fight them low on mana.",
+        "Bridge and Wyrmthalak area have patrols; clear before pulling the boss."
+      ],
+      "group_quick": [
+        "Decurse Vosh'gajin's Curse of Blood.",
+        "Smolderweb stuns with Crystallize.",
+        "Gizrul enrages; save burst for him.",
+        "Everyone with Seal of Ascension quests: loot gemstones from Voone, Omokk, Wyrmthalak."
+      ],
+      "trash": {
+        "priority": [
+          "Smolderthorn Witch Doctor / Mystic - heals and hexes",
+          "Spirestone Ogre Magus - casters and bloodlust"
+        ],
+        "kick": [
+          "Heals (Smolderthorn Mystic) - resets fights"
+        ],
+        "dispel": [
+          "Hex (Shadow Hunter Vosh'gajin) - magic",
+          "Curse of Blood (Shadow Hunter Vosh'gajin) - curse",
+          "Spider venom (Spire Spider) - poison"
+        ],
+        "danger": [
+          "Spirestone ogre packs",
+          "Spiderling swarms in the nest",
+          "Urok waves if you start the event unready"
+        ]
+      },
+      "bosses": [
+        {
+          "name": "Highlord Omokk",
+          "optional": false,
+          "where": "Ogre platform",
+          "summary": "Big ogre with heavy melee and a threat-dropping knockback.",
+          "tank": [
+            "Back against a wall or ledge so you do not fly off."
+          ],
+          "healer": [
+            "Heavy tank damage."
+          ],
+          "dps": [
+            "Watch threat after knockbacks."
+          ]
+        },
+        {
+          "name": "Shadow Hunter Vosh'gajin",
+          "optional": false,
+          "where": "Troll area",
+          "summary": "Troll with Hex, Curse of Blood and Cleave.",
+          "tank": [
+            "Face away; she hexes."
+          ],
+          "healer": [
+            "Dispel Hex and Curse of Blood."
+          ],
+          "dps": [
+            "Stay behind."
+          ]
+        },
+        {
+          "name": "War Master Voone",
+          "optional": false,
+          "where": "Smolderthorn hall",
+          "summary": "Troll warrior who throws axes and uses Mortal Strike.",
+          "tank": [
+            "Hold him in melee range; he throws axes otherwise."
+          ],
+          "healer": [
+            "Mortal Strike cuts healing."
+          ],
+          "dps": [
+            "Clear his adds first."
+          ]
+        },
+        {
+          "name": "Mother Smolderweb",
+          "optional": true,
+          "where": "Bottom of the spider nest",
+          "summary": "Spider with Crystallize stun and spiderling adds.",
+          "tank": [
+            "Hold her and pick up spiderlings."
+          ],
+          "healer": [
+            "Stuns on the group."
+          ],
+          "dps": [
+            "AoE spiderlings."
+          ]
+        },
+        {
+          "name": "Urok Doomhowl",
+          "optional": true,
+          "where": "Summoned at Urok's Tribute Pile",
+          "summary": "Event: ogre waves, then Urok.",
+          "tank": [
+            "Hold each wave; ogre magi first."
+          ],
+          "healer": [
+            "Long fight."
+          ],
+          "dps": [
+            "Kill casters in each wave."
+          ]
+        },
+        {
+          "name": "Quartermaster Zigris",
+          "optional": true,
+          "where": "Storeroom",
+          "summary": "Ranged orc who drinks healing potions.",
+          "tank": [
+            "LoS pull him in."
+          ],
+          "healer": [
+            "Ranged damage."
+          ],
+          "dps": [
+            "Burst him through potions."
+          ]
+        },
+        {
+          "name": "Halycon and Gizrul the Slavener",
+          "optional": true,
+          "where": "Worg pen",
+          "summary": "Halycon first, then Gizrul runs in; Gizrul enrages.",
+          "tank": [
+            "Be ready for Gizrul right after Halycon."
+          ],
+          "healer": [
+            "Two fights back to back."
+          ],
+          "dps": [
+            "Save burst for Gizrul."
+          ]
+        },
+        {
+          "name": "Overlord Wyrmthalak",
+          "optional": false,
+          "where": "Past the bridge, end of LBRS",
+          "summary": "Orc warlord with Demoralizing Shout, Cleave and Blast Wave; calls two Bloodaxe Veterans.",
+          "tank": [
+            "Face away; plan for the veteran adds."
+          ],
+          "healer": [
+            "Damage spikes when adds come."
+          ],
+          "dps": [
+            "CC or kill the veterans."
+          ]
+        }
+      ],
+      "notable_loot": [
+        "Dungeon Set 1 pieces (Highlord Omokk, War Master Voone, Overlord Wyrmthalak and others)",
+        "Gemstones for the Seal of Ascension (Voone, Omokk, Wyrmthalak)",
+        "Unadorned Seal of Ascension (LBRS trash drop)"
+      ],
+      "quests": [
+        "Seal of Ascension (Vaelan, LBRS entrance)",
+        "Urok Doomhowl (Warosh, Blackrock Mountain)",
+        "Spider's Silk / Mother's Milk (Ragged John, Burning Steppes)",
+        "Kibler's Exotic Pets (Kibler, Flame Crest)",
+        "Bijou's Belongings (Bijou, LBRS)",
+        "Drakefire Amulet chain step (Horde)"
+      ],
+      "sources": [
+        "https://www.warcrafttavern.com/forever/guides/blackrock-spire/",
+        "https://www.warcrafttavern.com/forever/guides/dungeons/",
+        "https://conquestcapped.com/guides/wow-forever/wow-forever-ubrs-key/",
+        "https://gamingcy.com/blog/wow-forever-raids-and-dungeons"
+      ],
+      "confidence": "medium - Warcraft Tavern says the Spire was not open in the Forever beta, so mechanics come from Classic; ability names for LBRS bosses are from Classic memory checks, not a Forever source."
+    },
+    {
+      "id": "upper-blackrock-spire",
+      "name": "Upper Blackrock Spire",
+      "kind": "dungeon",
+      "new_in_forever": false,
+      "levels": "59-60",
+      "min_level": null,
+      "group_size": 10,
+      "zone": "Blackrock Mountain",
+      "entrance": "Through Lower Blackrock Spire: the sealed door near the start opens with a group member who has the Seal of Ascension.",
+      "faction_notes": "Drakefire Amulet chain ends here for both factions (Blood of the Black Dragon Champion from General Drakkisath).",
+      "theme": "Black Dragonflight - Orcs - Fortress",
+      "summary": "The upper half of the Spire, home of Rend Blackhand and General Drakkisath. Built for a full group; Blizzard fixed enemy health and damage in November to make it hard again.",
+      "length": "long; one wing",
+      "keys_attunement": "Seal of Ascension: one group member needs it to open the UBRS door. Chain: Unadorned Seal (LBRS drop), three gemstones (Voone, Omokk, Wyrmthalak), forge it at Emberstrife in Dustwallow Marsh, return to Vaelan. ConquestCapped notes the item may be missing from Forever data and Blizzard has not confirmed the door still needs it.",
+      "route": [
+        "Open the Seal door and clear the Hall of Blackhand to Pyroguard Emberseer's room. Kill the Blackhand Incarcerators; Emberseer breaks free.",
+        "Solakar Flamewreath: clear the Rookery; walking on eggs or starting the Father Flame event brings hatchling and guardian waves before Solakar.",
+        "Goraluk Anvilcrack (optional) is in a side room.",
+        "Blackrock Stadium: talk to Rend's herald to start waves of orcs and dragonkin; then Gyth enters with Warchief Rend Blackhand on his back.",
+        "Go through the Spire halls to the Beast's room; clear the packs before it.",
+        "General Drakkisath with his two Chromatic Elite Guards is at the top. Lord Valthalak (brazier summon) is optional."
+      ],
+      "tank_quick": [
+        "Blackhand Dragon Handlers with whelps and Rage Talon dragonspawn hit hard; mark and CC.",
+        "Stadium event: hold the arena center; waves overlap.",
+        "Gyth uses Corrosive Acid, Freeze and Flame Breath; Rend drops off and fights separately.",
+        "The Beast uses Terrifying Roar; fear breakers or a wall to stand against.",
+        "Drakkisath and two Chromatic Elite Guards: off-tank or CC the guards.",
+        "Avoid the Rookery eggs unless you want the Solakar event."
+      ],
+      "group_quick": [
+        "Kill Emberseer's Incarcerators before he wakes.",
+        "Fire resistance helps on the Beast and Drakkisath.",
+        "Spread for Drakkisath's Flamestrike and Conflagration.",
+        "Rend: stay out of Whirlwind."
+      ],
+      "trash": {
+        "priority": [
+          "Blackhand Summoner - casters",
+          "Rage Talon Flamescale - fire casters near the Beast"
+        ],
+        "kick": [
+          "Fireball (The Beast's area casters) - heavy damage"
+        ],
+        "dispel": [
+          "Conflagration (General Drakkisath) - magic"
+        ],
+        "danger": [
+          "Dragonspawn packs before the Beast",
+          "Stadium waves",
+          "Rookery eggs"
+        ]
+      },
+      "bosses": [
+        {
+          "name": "Pyroguard Emberseer",
+          "optional": false,
+          "where": "Hall of Blackhand",
+          "summary": "Fire elemental with Fire Nova and Flamebuffet.",
+          "tank": [
+            "Stack Flamebuffet; swap tanks if needed."
+          ],
+          "healer": [
+            "Group fire damage from Fire Nova."
+          ],
+          "dps": [
+            "Fire resist helps."
+          ]
+        },
+        {
+          "name": "Solakar Flamewreath",
+          "optional": true,
+          "where": "Rookery",
+          "summary": "Event with hatchling and guardian waves, then Solakar.",
+          "tank": [
+            "Hold waves; pick up Solakar."
+          ],
+          "healer": [
+            "Long event."
+          ],
+          "dps": [
+            "AoE hatchlings."
+          ]
+        },
+        {
+          "name": "Warchief Rend Blackhand and Gyth",
+          "optional": false,
+          "where": "Blackrock Stadium",
+          "summary": "Wave event, then Gyth with Rend; Rend dismounts and fights.",
+          "tank": [
+            "Tank Gyth and face him away; pick up Rend when he drops."
+          ],
+          "healer": [
+            "Freeze and acid damage on the group."
+          ],
+          "dps": [
+            "Stay out of Rend's Whirlwind."
+          ]
+        },
+        {
+          "name": "The Beast",
+          "optional": false,
+          "where": "Beast's room, upper halls",
+          "summary": "Core hound with Flamebreak, Fireball, Immolate and Terrifying Roar.",
+          "tank": [
+            "Tank against a wall; break fear."
+          ],
+          "healer": [
+            "Fire damage and fear."
+          ],
+          "dps": [
+            "Kill fast; fire resist helps."
+          ]
+        },
+        {
+          "name": "General Drakkisath",
+          "optional": false,
+          "where": "Top of the Spire",
+          "summary": "Dragonkin general with Flamestrike, Cleave and Conflagration, plus two Chromatic Elite Guards.",
+          "tank": [
+            "Off-tank the guards; face Drakkisath away."
+          ],
+          "healer": [
+            "Conflagration disorients."
+          ],
+          "dps": [
+            "Kill or CC guards first, then Drakkisath."
+          ]
+        }
+      ],
+      "notable_loot": [
+        "Blackhand's Breadth - trinket (General Drakkisath)",
+        "Draconic Infused Emblem - caster trinket (General Drakkisath)",
+        "Dal'Rend's Sacred Charge / Tribal Guardian - swords (Rend Blackhand)",
+        "Dungeon Set 1 chest pieces (General Drakkisath)",
+        "Blood of the Black Dragon Champion - Onyxia attunement (General Drakkisath)"
+      ],
+      "quests": [
+        "Seal of Ascension (Vaelan, LBRS entrance)",
+        "Drakefire Amulet chain (Helendis Riverhorn, Burning Steppes / Warlord Goretooth, Kargath)",
+        "For the Horde! / Warlord's Command (Thrall) - Horde",
+        "General Drakkisath's Demise (Alliance)",
+        "The Darkstone Tablet (Shadowmage Vivian Lagrave, Kargath)"
+      ],
+      "sources": [
+        "https://www.warcrafttavern.com/forever/guides/blackrock-spire/",
+        "https://us.forums.blizzard.com/en/wow/t/2403040/12",
+        "https://us.forums.blizzard.com/en/wow/t/2403040/1",
+        "https://www.gamerfuzion.com/world-of-warcraft-forever-november-17-hotfixes-ubrs-blackmaw-hold-gold-removed-suspensions/",
+        "https://conquestcapped.com/guides/wow-forever/wow-forever-ubrs-key/",
+        "https://senseos.gg/guides/wow-forever/dungeons-and-raids/"
+      ],
+      "confidence": "medium - group size 10 comes from Classic-based guides; Blizzard has not stated it, and only said the 17 Nov fix restores difficulty needing 'a full complement'. A 20 Nov fix stops a stone pillar trapping players. Mechanics are Classic."
+    },
+    {
+      "id": "dire-maul",
+      "name": "Dire Maul",
+      "kind": "dungeon",
+      "new_in_forever": false,
+      "levels": "54-60 (East 54-60, West 56-60, North 56-60)",
+      "min_level": null,
+      "group_size": 5,
+      "zone": "Feralas",
+      "entrance": "Ruined city in central Feralas; walk through Eldreth Row to the central courtyard, where each wing portal sits on a different side (ogre elites guard the outside).",
+      "faction_notes": null,
+      "theme": "Highborne Ruins - Ogres - Satyrs",
+      "summary": "A ruined elf city split into three wings: satyr and treant East, haunted Highborne West, and the Gordok ogres of North. North can be run as a tribute run for a better chest and world buffs.",
+      "length": "medium per wing; East, West and North are separate instances run separately",
+      "keys_attunement": "Crescent Key opens West and North; it drops from Pusillin in East after a chase. One player with the key (or Lockpicking) opens a door, then the torch inside opens it for others. Tribute run needs a Gordok Ogre Suit and a repaired Broken Trap from Knot Thimblejack in North.",
+      "route": [
+        "East: enter by the main portal; talk to Pusillin and chase him through the wing to the end, where he fights with imps and drops the Crescent Key.",
+        "East: Zevrim Thornhoof, then Hydrospawn, then Lethtendris and Pimgib. Talk to Old Ironbark to open the door to Alzzin the Wildshaper.",
+        "West: open the door with the Crescent Key. Tendris Warpwood is guarded by Ironbark Protectors near the start.",
+        "West: in the Highborne halls, Illyanna Ravenoak (with Ferra) and Magister Kalendris; Tsu'zee (rare) may patrol.",
+        "West: shut down the five pylons by killing their arcane guardians; that drops the barrier on Immol'thar. Kill Immol'thar, then Prince Tortheldrin in the library. (Short run: skip Immol'thar and go straight to Tortheldrin.)",
+        "North, full clear: Guard Mol'dar, Stomper Kreeg, Guard Fengus, Guard Slip'kik, Captain Kromcrush, then King Gordok and Cho'Rush.",
+        "North, tribute run: kill only trash and King Gordok (and Cho'Rush). Free Knot Thimblejack with a Gordok Shackle Key for the Ogre Suit and trap. Sneak past Mol'dar, take Fengus' key from the chest while he patrols away, freeze Slip'kik with the repaired trap, and have the suit wearer tell Kromcrush about a commotion so he leaves.",
+        "After the tribute: talk to the surviving guards for Mol'dar's Moxie, Fengus' Ferocity and Slip'kik's Savvy, then loot the tribute chest."
+      ],
+      "tank_quick": [
+        "East: Whip Lashers and Warpwood treants come in packs; satyrs stealth.",
+        "West: arcane Mana Remnants and Arcane Aberrations near pylons swarm; AoE threat.",
+        "West: Immol'thar teleports players around (Portal of Immol'thar) and spawns Eyes; keep him facing away.",
+        "North: Gordok ogres hit hard and come with dogs; Mol'dar calls dogs at about 40%.",
+        "North: Fengus charges a random player and knocks you back into packs.",
+        "Kromcrush summons two Gordok Reavers at 75%; fear, sheep or kill them fast.",
+        "King Gordok: pick him up immediately; Cho'Rush heals him."
+      ],
+      "group_quick": [
+        "Tribute: leave the guard bosses alive; fewer kills means a better chest.",
+        "Kill Cho'Rush before Gordok on a full clear.",
+        "Tortheldrin uses Whirlwind and summons players back to him.",
+        "Pusillin chase: follow him; do not pull extra packs."
+      ],
+      "trash": {
+        "priority": [
+          "Highborne Summoner - caster in West",
+          "Gordok Mage-Lord - caster in North",
+          "Warpwood treant groups in East"
+        ],
+        "kick": [
+          "Chain Lightning and heals (Cho'Rush the Observer) - heals Gordok",
+          "Arcane Blast (Prince Tortheldrin) - big damage"
+        ],
+        "dispel": [
+          "Shadow Word: Pain (Magister Kalendris) - magic",
+          "Curse effects from satyrs (East) - curse"
+        ],
+        "danger": [
+          "Pylon arcane swarms in West",
+          "Ogre packs with dogs in North",
+          "Stomper Kreeg's drunken patrol in North"
+        ]
+      },
+      "bosses": [
+        {
+          "name": "Pusillin",
+          "optional": false,
+          "where": "East, chase ends at the far end of the wing",
+          "summary": "Imp that runs away when talked to; fights with imp adds at the end.",
+          "tank": [
+            "Pick up the imps."
+          ],
+          "healer": [
+            "Fire damage from Pusillin."
+          ],
+          "dps": [
+            "Drops the Crescent Key."
+          ]
+        },
+        {
+          "name": "Zevrim Thornhoof",
+          "optional": false,
+          "where": "East, satyr shrine",
+          "summary": "Satyr who sacrifices a player at his altar.",
+          "tank": [
+            "Tank and spank."
+          ],
+          "healer": [
+            "Heal through Intense Pain."
+          ],
+          "dps": [
+            "Fast kill."
+          ]
+        },
+        {
+          "name": "Hydrospawn",
+          "optional": false,
+          "where": "East, pool",
+          "summary": "Water elemental with Riptide and Massive Geyser.",
+          "tank": [
+            "Hold him in place."
+          ],
+          "healer": [
+            "Group knock-ups."
+          ],
+          "dps": [
+            "Spread a little."
+          ]
+        },
+        {
+          "name": "Lethtendris",
+          "optional": false,
+          "where": "East",
+          "summary": "Shadow caster with her imp Pimgib.",
+          "tank": [
+            "LoS pull."
+          ],
+          "healer": [
+            "Shadow damage."
+          ],
+          "dps": [
+            "Interrupt Void Bolt."
+          ]
+        },
+        {
+          "name": "Alzzin the Wildshaper",
+          "optional": false,
+          "where": "East, behind Old Ironbark's door",
+          "summary": "Satyr lord who shifts form and hits hard; East's last boss.",
+          "tank": [
+            "Long tank fight."
+          ],
+          "healer": [
+            "Heavy tank damage."
+          ],
+          "dps": [
+            "Felvine Shard for the quest after."
+          ]
+        },
+        {
+          "name": "Tendris Warpwood",
+          "optional": false,
+          "where": "West, near the start",
+          "summary": "Treant with Trample and Entangle, guarded by Ironbark Protectors.",
+          "tank": [
+            "Clear protectors first."
+          ],
+          "healer": [
+            "Trample damage on melee."
+          ],
+          "dps": [
+            "Stay behind."
+          ]
+        },
+        {
+          "name": "Illyanna Ravenoak",
+          "optional": true,
+          "where": "West",
+          "summary": "Hunter with Volley, Immolation Trap and her bear Ferra.",
+          "tank": [
+            "Hold Ferra and Illyanna."
+          ],
+          "healer": [
+            "Volley damage on the group."
+          ],
+          "dps": [
+            "Kill Ferra or Illyanna first, not both."
+          ]
+        },
+        {
+          "name": "Magister Kalendris",
+          "optional": true,
+          "where": "West",
+          "summary": "Shadow priest with Mind Flay and Shadow Word: Pain.",
+          "tank": [
+            "Pull out of LoS."
+          ],
+          "healer": [
+            "Dispel SW: Pain."
+          ],
+          "dps": [
+            "Interrupt Mind Flay."
+          ]
+        },
+        {
+          "name": "Immol'thar",
+          "optional": true,
+          "where": "West, inside the pylon barrier",
+          "summary": "Demon that teleports players and summons Eyes of Immol'thar.",
+          "tank": [
+            "Get him back fast after teleports."
+          ],
+          "healer": [
+            "Teleports scatter the group."
+          ],
+          "dps": [
+            "Kill Eyes."
+          ]
+        },
+        {
+          "name": "Prince Tortheldrin",
+          "optional": false,
+          "where": "West, library",
+          "summary": "Highborne prince with Whirlwind and Arcane Blast.",
+          "tank": [
+            "Hold him against a wall."
+          ],
+          "healer": [
+            "Whirlwind hits melee."
+          ],
+          "dps": [
+            "Interrupt Arcane Blast."
+          ]
+        },
+        {
+          "name": "Guard Mol'dar",
+          "optional": true,
+          "where": "North",
+          "summary": "Ogre guard with knockbacks who calls dogs.",
+          "tank": [
+            "Clear dogs first."
+          ],
+          "healer": [
+            "Knockbacks drop threat."
+          ],
+          "dps": [
+            "Leave him alive on a tribute run."
+          ]
+        },
+        {
+          "name": "Stomper Kreeg",
+          "optional": true,
+          "where": "North, patrols",
+          "summary": "Drunk ogre with Whirlwind; sells brews after a tribute.",
+          "tank": [
+            "Leave him alive on a tribute run."
+          ],
+          "healer": [
+            "Whirlwind and stun."
+          ],
+          "dps": [
+            "Stay out of Whirlwind."
+          ]
+        },
+        {
+          "name": "Guard Fengus",
+          "optional": true,
+          "where": "North",
+          "summary": "Ogre with a knockback and random charges.",
+          "tank": [
+            "Back to a wall."
+          ],
+          "healer": [
+            "Charge hits random players."
+          ],
+          "dps": [
+            "Leave alive on a tribute run."
+          ]
+        },
+        {
+          "name": "Guard Slip'kik",
+          "optional": true,
+          "where": "North",
+          "summary": "Ogre with knockbacks; frozen by the repaired Broken Trap on a tribute run.",
+          "tank": [
+            "Clear nearby mobs before pulling."
+          ],
+          "healer": [
+            "Knockback damage."
+          ],
+          "dps": [
+            "Leave alive on a tribute run."
+          ]
+        },
+        {
+          "name": "Captain Kromcrush",
+          "optional": true,
+          "where": "North",
+          "summary": "Ogre with fear, Mortal Strike and Retaliation; summons Gordok Reavers at 75%.",
+          "tank": [
+            "Pick up the Reavers or have them CC'd."
+          ],
+          "healer": [
+            "Mortal Strike cuts healing."
+          ],
+          "dps": [
+            "Stop hitting during Retaliation."
+          ]
+        },
+        {
+          "name": "King Gordok and Cho'Rush the Observer",
+          "optional": false,
+          "where": "North, throne room",
+          "summary": "Ogre king (warrior) with Cho'Rush, a shaman who heals and casts Chain Lightning.",
+          "tank": [
+            "Grab Gordok at once."
+          ],
+          "healer": [
+            "Chain Lightning on the group."
+          ],
+          "dps": [
+            "Interrupt or kill Cho'Rush first on a full clear."
+          ]
+        }
+      ],
+      "notable_loot": [
+        "Tribute chest items (North tribute run)",
+        "Quel'Serrar - tank sword from the Foror's Compendium quest (book drop)",
+        "Librams for Arcanum head and leg enchants (all wings, Lorekeeper Lydros)",
+        "Class books for trinkets (Dusty Tomes)"
+      ],
+      "quests": [
+        "Elven Legends (Scholar Runethorn / Sage Korolusk, Feralas)",
+        "The Madness Within (Shen'dralar Ancient, West)",
+        "Unfinished Gordok Business (Captain Kromcrush, North, after tribute)",
+        "Lethtendris's Web (Latronicus Moonspear / Talo Thornhoof)",
+        "Pusillin and the Elder Azj'Tordin (Azj'Tordin, Feralas)",
+        "The Gordok Ogre Suit / The Broken Trap (Knot Thimblejack, North)"
+      ],
+      "sources": [
+        "https://www.warcrafttavern.com/forever/guides/dire-maul/",
+        "https://warcraft.wiki.gg/wiki/Dire_Maul",
+        "https://almarsguides.com/WoW/Instances/Classic/DiremaulNorth",
+        "https://www.warcrafttavern.com/forever/guides/dungeons/",
+        "https://senseos.gg/guides/wow-forever/dungeons-and-raids/"
+      ],
+      "confidence": "medium - no Forever-specific changes found; mechanics and the tribute route come from Classic guides; East/West boss ability names are partly from Classic memory and lighter than BRD."
+    },
+    {
+      "id": "stratholme",
+      "name": "Stratholme",
+      "kind": "dungeon",
+      "new_in_forever": false,
+      "levels": "58-60",
+      "min_level": null,
+      "group_size": 5,
+      "zone": "Eastern Plaguelands",
+      "entrance": "Main Gate across the long bridge in northwest Eastern Plaguelands (Live side); the Service Entrance in a cave a bit east leads to the Undead side and needs the Key to the City.",
+      "faction_notes": null,
+      "theme": "Plagued City - Scarlet Crusade - Scourge",
+      "summary": "The burned city of Stratholme, split into the Scarlet Crusade (Live) side and the Scourge (Undead) side under Baron Rivendare. Big undead packs and Scarlet casters.",
+      "length": "long; two sides run separately: Live (Main Gate) and Undead (Service Entrance)",
+      "keys_attunement": "Key to the City drops from Magistrate Barthilas and opens the Service Entrance. The Scarlet Key opens the Scarlet Hold on the Live side. No mounting inside Stratholme in Forever.",
+      "route": [
+        "Live: enter by the Main Gate. Clear the square; The Unforgiven and Timmy the Cruel spawn as you clear.",
+        "Live: Hearthsinger Forresten and Skul are rare spawns on the streets; mailboxes summon Postmaster Malown after the letters.",
+        "Live: go to the Scarlet Bastion. Cannon Master Willey is in a side courtyard; Archivist Galford is in the library.",
+        "Live: finish at Grand Crusader Dathrohan, who becomes Balnazzar.",
+        "Undead: enter by the Service Entrance (or from Live past Barthilas' gate). Magistrate Barthilas runs to the gate.",
+        "Undead: clear the three ziggurats: Baroness Anastari, Nerub'enkan and Maleki the Pallid, each with Acolytes and a crystal.",
+        "Undead: when all three are down, the Slaughter Square gate opens. Ramstein the Gorger comes out; after him Black Guard Sentries and waves of Mindless Undead.",
+        "Undead: Baron Rivendare in the Slaughterhouse. Baron run: kill him within 45 minutes of the announcement to save Ysida Harmon."
+      ],
+      "tank_quick": [
+        "Plague rats and skeletal mobs on the streets come in big groups; AoE threat.",
+        "Bile Spewers spawn slimes when they die; Venom Belchers spit poison.",
+        "Crimson Sorcerers and Conjurors cast Frost Nova and summon water elementals.",
+        "Ziggurat Acolytes come in groups with casters; CC or kill casters first.",
+        "Ramstein knocks out and tramples; then a big wave of Mindless Undead follows.",
+        "Baron Rivendare raises skeletons; tank him facing away."
+      ],
+      "group_quick": [
+        "Cure poison and disease on the Undead side.",
+        "Balnazzar uses Domination (mind control) and Psychic Scream.",
+        "Anastari possesses players; stun or CC.",
+        "Baron run: move fast and skip optional pulls."
+      ],
+      "trash": {
+        "priority": [
+          "Crimson Priest - heals",
+          "Thuzadin Necromancer / Shadowcaster - casters",
+          "Crimson Battle Mage - big casts"
+        ],
+        "kick": [
+          "Heals (Crimson Priest) - resets pulls",
+          "Shadow Bolt (Thuzadin) - heavy damage"
+        ],
+        "dispel": [
+          "Venom Spit (Venom Belcher) - poison",
+          "Plague effects (ghouls) - disease",
+          "Domination (Balnazzar) - magic"
+        ],
+        "danger": [
+          "Street rat swarms",
+          "Mindless Undead waves after Ramstein",
+          "Scarlet Bastion packs with casters",
+          "Black Guard Sentries"
+        ]
+      },
+      "bosses": [
+        {
+          "name": "The Unforgiven",
+          "optional": false,
+          "where": "Live side",
+          "summary": "Spectral boss with shadow and frost damage.",
+          "tank": [
+            "Hold him and his adds."
+          ],
+          "healer": [
+            "AoE damage."
+          ],
+          "dps": [
+            "Kill adds first."
+          ]
+        },
+        {
+          "name": "Timmy the Cruel",
+          "optional": false,
+          "where": "Live side square",
+          "summary": "Ghoul that spawns after the square is cleared.",
+          "tank": [
+            "Tank and spank."
+          ],
+          "healer": [
+            "Heavy tank damage."
+          ],
+          "dps": [
+            "Fast kill."
+          ]
+        },
+        {
+          "name": "Cannon Master Willey",
+          "optional": true,
+          "where": "Live side",
+          "summary": "Summons Crimson Riflemen.",
+          "tank": [
+            "Pick up riflemen."
+          ],
+          "healer": [
+            "Ranged damage."
+          ],
+          "dps": [
+            "Kill riflemen."
+          ]
+        },
+        {
+          "name": "Archivist Galford",
+          "optional": true,
+          "where": "Live side library",
+          "summary": "Scarlet archivist with Fire Nova.",
+          "tank": [
+            "Tank him in the library."
+          ],
+          "healer": [
+            "Fire damage."
+          ],
+          "dps": [
+            "Burn him."
+          ]
+        },
+        {
+          "name": "Balnazzar (Grand Crusader Dathrohan)",
+          "optional": false,
+          "where": "Live side, end",
+          "summary": "Dathrohan transforms into Balnazzar; mind control, fear and shadow damage.",
+          "tank": [
+            "Hold him against a wall; fear and MC break threat."
+          ],
+          "healer": [
+            "Psychic Scream fear."
+          ],
+          "dps": [
+            "CC mind controlled players."
+          ]
+        },
+        {
+          "name": "Magistrate Barthilas",
+          "optional": false,
+          "where": "Undead side gate",
+          "summary": "Runs to the gate; drops the Key to the City.",
+          "tank": [
+            "Catch him before he runs."
+          ],
+          "healer": [
+            "Heavy tank damage."
+          ],
+          "dps": [
+            "Burn him."
+          ]
+        },
+        {
+          "name": "Baroness Anastari",
+          "optional": false,
+          "where": "Ziggurat",
+          "summary": "Banshee with Possess, Banshee Wail and Silence.",
+          "tank": [
+            "Hold her; Possess hits players."
+          ],
+          "healer": [
+            "Silence."
+          ],
+          "dps": [
+            "CC possessed players."
+          ]
+        },
+        {
+          "name": "Nerub'enkan",
+          "optional": false,
+          "where": "Ziggurat",
+          "summary": "Nerubian with Encasing Webs and Crypt Scarabs.",
+          "tank": [
+            "Pick up scarabs."
+          ],
+          "healer": [
+            "Webs root."
+          ],
+          "dps": [
+            "AoE scarabs."
+          ]
+        },
+        {
+          "name": "Maleki the Pallid",
+          "optional": false,
+          "where": "Ziggurat",
+          "summary": "Frost caster with Frostbolt and Drain Life.",
+          "tank": [
+            "LoS pull."
+          ],
+          "healer": [
+            "Frost damage."
+          ],
+          "dps": [
+            "Interrupt."
+          ]
+        },
+        {
+          "name": "Ramstein the Gorger",
+          "optional": false,
+          "where": "Slaughter Square",
+          "summary": "Abomination with Knockout and Trample; waves of undead follow.",
+          "tank": [
+            "Hold him and prepare for undead waves."
+          ],
+          "healer": [
+            "Heavy tank damage."
+          ],
+          "dps": [
+            "AoE undead waves."
+          ]
+        },
+        {
+          "name": "Baron Rivendare",
+          "optional": false,
+          "where": "Slaughterhouse",
+          "summary": "Death knight with Unholy Aura, Cleave, Mortal Strike and Raise Dead skeletons.",
+          "tank": [
+            "Face him away; skeletons spawn."
+          ],
+          "healer": [
+            "Unholy Aura damage on everyone."
+          ],
+          "dps": [
+            "Kill skeletons or burn Baron."
+          ]
+        }
+      ],
+      "notable_loot": [
+        "Deathcharger's Reins - mount (Baron Rivendare)",
+        "Dungeon Set 1 pieces (various bosses)",
+        "Runeblade of Baron Rivendare - two-handed sword (Baron Rivendare)",
+        "Plans: Serenity (Crimson Hammersmith)"
+      ],
+      "quests": [
+        "The Baron's Ultimatum / Dead Man's Plea (Anthion Harmon, Eastern Plaguelands)",
+        "The Medallion of Faith (Aurius, Stratholme) - paladin",
+        "Houses of the Holy (Leonid Barthalomew, Light's Hope)",
+        "Of Love and Family (Tirion Fordring)",
+        "The Archivist (Duke Nicholas Zverenhoff, Light's Hope)",
+        "Ramstein (Nathanos Blightcaller) - Horde"
+      ],
+      "sources": [
+        "https://www.warcrafttavern.com/forever/guides/stratholme/",
+        "https://warcraft.wiki.gg/wiki/Stratholme",
+        "https://us.forums.blizzard.com/en/wow/t/2403040/1",
+        "https://gamingcy.com/blog/wow-forever-raids-and-dungeons",
+        "https://www.gameleap.com/articles/wow-forever-dungeon-list-by-level"
+      ],
+      "confidence": "medium - mechanics come from Classic; Forever changes: no mounting inside (9 Nov fix), Balnazzar counts for Master Spelunker and an unexpected aggro fix (13 Nov); Dungeon Set 1 still drops."
+    },
+    {
+      "id": "scholomance",
+      "name": "Scholomance",
+      "kind": "dungeon",
+      "new_in_forever": false,
+      "levels": "58-60",
+      "min_level": null,
+      "group_size": 5,
+      "zone": "Western Plaguelands",
+      "entrance": "On the island of Caer Darrow in southeastern Western Plaguelands; Alliance ride east from Chillwind Camp, Horde run from Tirisfal Glades or the Bulwark.",
+      "faction_notes": "The Key to Scholomance chain starts at Chillwind Camp (Alchemist Arbington) for Alliance and the Bulwark (Apothecary Dithers) for Horde.",
+      "theme": "Necromancy - Barov Family - Crypt",
+      "summary": "The Cult of the Damned's necromancy school under Caer Darrow. Many rooms, Rattlegore holds the key deeper in, and Darkmaster Gandling waits after six room bosses.",
+      "length": "long; one wing",
+      "keys_attunement": "Skeleton Key from the Key to Scholomance chain (final quest level 55) opens the front door. Viewing Room Key from Rattlegore opens the way deeper in.",
+      "route": [
+        "Open the front door with the Skeleton Key and clear the entry hall.",
+        "Optional: summon Kirtonos the Herald at the patio with the Blood of Innocents.",
+        "Jandice Barov is below the Plagued Whelpling room; a torch on the wall opens her room.",
+        "Go to the Great Ossuary basement for Rattlegore; he drops the Viewing Room Key.",
+        "Viewing Room: Vectus and Marduk Blackpool.",
+        "Ras Frostwhisper is in the Alchemy Lab.",
+        "Clear the six side rooms: Lady Illucia Barov, Lord Alexei Barov, The Ravenian, Lorekeeper Polkelt, Doctor Theolen Krastinov and Instructor Malicia.",
+        "Darkmaster Gandling spawns in the Barov Family Vault after all six die."
+      ],
+      "tank_quick": [
+        "Scholomance Necromancers cast Bone Shield and raise skeletons; kill or interrupt.",
+        "Risen Constructs and Necrofiends hit hard; Necrofiends web.",
+        "Viewing Room students come in big packs.",
+        "Polkelt's room pulls multiple adds; corpses explode.",
+        "Krastinov enrages at 50% and hits very hard.",
+        "Gandling teleports players (including you) into side rooms; they must kill the mobs there."
+      ],
+      "group_quick": [
+        "Interrupt Instructor Malicia and Ras Frostwhisper.",
+        "Decurse Alexei Barov's Veil of Shadow.",
+        "Burn Krastinov before his enrage gets out of hand.",
+        "On Gandling, teleported players fight back fast."
+      ],
+      "trash": {
+        "priority": [
+          "Scholomance Necromancer - raises skeletons",
+          "Scholomance Dark Summoner - caster"
+        ],
+        "kick": [
+          "Shadow Bolt (Scholomance Necromancer) - big damage",
+          "Spells (Instructor Malicia) - damage"
+        ],
+        "dispel": [
+          "Curse of Blood (Jandice Barov) - curse",
+          "Veil of Shadow (Lord Alexei Barov) - curse",
+          "Plague (Plagued Hatchlings) - disease"
+        ],
+        "danger": [
+          "Viewing Room student packs",
+          "Polkelt's room adds",
+          "Gandling teleports"
+        ]
+      },
+      "bosses": [
+        {
+          "name": "Kirtonos the Herald",
+          "optional": true,
+          "where": "Patio, summoned",
+          "summary": "Gargoyle with Wing Flap and Swoop; switches to human form with curses.",
+          "tank": [
+            "Hold him when he swaps forms."
+          ],
+          "healer": [
+            "Decurse in human form."
+          ],
+          "dps": [
+            "Avoid his front in gargoyle form."
+          ]
+        },
+        {
+          "name": "Jandice Barov",
+          "optional": true,
+          "where": "Below the Plagued Whelpling room",
+          "summary": "Summons illusions of herself.",
+          "tank": [
+            "Find the real one."
+          ],
+          "healer": [
+            "Decurse."
+          ],
+          "dps": [
+            "Mark the real boss."
+          ]
+        },
+        {
+          "name": "Rattlegore",
+          "optional": false,
+          "where": "Great Ossuary basement",
+          "summary": "Bone golem with Knock Away and War Stomp; drops the Viewing Room Key.",
+          "tank": [
+            "Back to a wall."
+          ],
+          "healer": [
+            "Hits hard."
+          ],
+          "dps": [
+            "Kill his add."
+          ]
+        },
+        {
+          "name": "Ras Frostwhisper",
+          "optional": false,
+          "where": "Alchemy Lab",
+          "summary": "Lich with Fear and Chill Nova.",
+          "tank": [
+            "Clear adds first."
+          ],
+          "healer": [
+            "Dispel fear."
+          ],
+          "dps": [
+            "Interrupt."
+          ]
+        },
+        {
+          "name": "Lord Alexei Barov",
+          "optional": false,
+          "where": "Side room",
+          "summary": "Unholy Aura, Veil of Shadow, two linked adds.",
+          "tank": [
+            "Hold Barov; CC adds if possible."
+          ],
+          "healer": [
+            "Decurse."
+          ],
+          "dps": [
+            "Burn Barov first."
+          ]
+        },
+        {
+          "name": "Doctor Theolen Krastinov",
+          "optional": false,
+          "where": "Side room",
+          "summary": "Enrages at 50% and can one-shot low-armor players.",
+          "tank": [
+            "Hold threat hard."
+          ],
+          "healer": [
+            "Stay at range."
+          ],
+          "dps": [
+            "Burn fast."
+          ]
+        },
+        {
+          "name": "Darkmaster Gandling",
+          "optional": false,
+          "where": "Barov Family Vault",
+          "summary": "Teleports players to side rooms.",
+          "tank": [
+            "Plan for being teleported."
+          ],
+          "healer": [
+            "Heal teleported players."
+          ],
+          "dps": [
+            "Kill teleport mobs."
+          ]
+        }
+      ],
+      "notable_loot": [
+        "Headmaster's Charge - caster staff (Darkmaster Gandling)",
+        "Dungeon Set 1 helmets (Darkmaster Gandling)",
+        "Spellbound Tome - caster offhand (Ras Frostwhisper)",
+        "Necropile set pieces - cloth (zone drops)"
+      ],
+      "quests": [
+        "The Key to Scholomance (Alchemist Arbington / Apothecary Dithers)",
+        "Barov Family Fortune (Weldon Barov / Alexi Barov)",
+        "Plagued Hatchlings (Betina Bigglezink, Eastern Plaguelands)",
+        "Dawn's Gambit (Betina Bigglezink, Eastern Plaguelands)",
+        "Doctor Theolen Krastinov, the Butcher (Eva Sarkhoff)",
+        "The Lich, Ras Frostwhisper (Magistrate Marduke)"
+      ],
+      "sources": [
+        "https://www.warcrafttavern.com/forever/guides/scholomance/",
+        "https://warcraft.wiki.gg/wiki/Scholomance",
+        "https://conquestcapped.com/guides/wow-forever/wow-forever-attunements/",
+        "https://gamingcy.com/blog/wow-forever-raids-and-dungeons"
+      ],
+      "confidence": "medium - no Forever-specific changes found; mechanics come from Classic guides; Dungeon Set 1 still drops."
+    }
+  ],
+  "notes": [
+    "Level ranges conflict between sources. I used Warcraft Tavern's Forever dungeon list (same as Classic ranges). Senseos lists single 'client' levels instead: Uldaman 35, ZF 42, Maraudon 42, Sunken Temple 45, BRD 48, LBRS 53, DM 54, Strat 55, Scholo 57, UBRS not listed. Gamingcy gives Uldaman 44-50, ZF 45-51, Maraudon 48-54, ST 52-58. Blizzard's beta posts listed Uldaman as 30+. min_level is null everywhere because no source gives a clear entry requirement.",
+    "UBRS group size: Blizzard has not stated it. Classic-based guides (Warcraft Tavern, ConquestCapped) say 10; Blizzard's 17 Nov hotfix says it again needs 'a full complement'. I set 10.",
+    "Seal of Ascension: ConquestCapped says the chain exists but also that the item may be missing from Forever data and Blizzard has not confirmed the door still needs it.",
+    "Keys and attunement work as in Classic as far as any source says. The Forever-only gate found is the Drakefire Amulet (Onyxia) chain through BRD and UBRS.",
+    "General Forever changes: one difficulty only, 5 dungeon resets per hour (since 20 Nov, was 10), no level scaling, reworked loot and new quests in classic dungeons, enemy XP +50% (9 Nov) but zero XP for trivial kills (13 Nov).",
+    "Warcraft Tavern's Forever guides for ZF, Maraudon, ST, BRD, LBRS/UBRS, DM, Strat and Scholo say they are based on Classic because these were not open in the beta.",
+    "Wowhead Classic guides, mobalytics, gameslantern and icy-veins blocked fetches or rendered no text, so mechanics come from Warcraft Tavern, warcraft.wiki.gg, almarsguides and Classic knowledge. Some boss ability lists (LBRS, UBRS, DM East/West, Strat) are checked against Classic memory, not a fetched page."
+  ]
+}

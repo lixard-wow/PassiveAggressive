@@ -1,0 +1,1316 @@
+{
+  "researched": "2026-11-29",
+  "instances": [
+    {
+      "id": "hall-of-thanes",
+      "name": "Hall of Thanes",
+      "kind": "dungeon",
+      "new_in_forever": true,
+      "levels": "13-18",
+      "min_level": 13,
+      "group_size": 5,
+      "zone": "Dun Morogh (Old Ironforge, beneath Ironforge)",
+      "entrance": "In Ironforge, face Magni at the High Seat, turn left and take the spiderweb-covered passage at 43.5, 52.0 down to the entrance; falling off the path is lethal.",
+      "faction_notes": "Alliance-leaning: most quests are Alliance-only and Horde must travel through Alliance land (Undercity, Silverpine, Hillsbrad, Arathi, Wetlands, Loch Modan, Dun Morogh). Horde get 2 quests, Alliance 5.",
+      "theme": "Dwarf - Tombs - Dark Iron",
+      "summary": "The sealed tomb of the dwarven kings under Ironforge, invaded by Dark Iron dwarves and haunted by restless spirits. Short and linear, but most trash are level 15-16 elites, so fresh level 13 groups feel it.",
+      "length": "short, linear, 4 bosses",
+      "keys_attunement": null,
+      "route": [
+        "Enter past Tormented Souls and Enraged Apparitions (weak ghosts), then take the corridor west.",
+        "Grab the quest from the Ghostly Attendant in the next chamber.",
+        "Anvilmar's Rest: clear the ghosts around the tomb so his patrol can't drag extra packs, then kill Faldrim Anvilmar.",
+        "Leave through the south-east corridor into the Dark Iron area and clear Engineers, Looters and Summoners.",
+        "Natural cavern: kill the patrolling Dark Iron Summoner first, then pull Magmatus away from the group.",
+        "Back in the main hall a pack of four Dark Iron Dwarves stands next to two Seaforium kegs; have ranged shoot the kegs before the pull.",
+        "Hallway: clear enough trash, then pull Plunder into a corner with his back to a wall.",
+        "Cross the bridge guarded by Lesser Stone Golems to the Reliquary of Kings and clear all Dark Iron Looters before pulling Durgen Dirgehammer.",
+        "Open the correct vault for the Treaty of Understanding tablet, then leave and turn in."
+      ],
+      "tank_quick": [
+        "Pull Dark Iron Summoners around corners to break line of sight; they hit hard with Fireball.",
+        "Lesser Stone Golems hit hard and fast and can't be outrun; never pull two packs with golems.",
+        "Dark Iron Engineer bombs land where you stood when the cast started; step out.",
+        "Plunder: back to a wall so Knock Away doesn't send you into other packs.",
+        "Durgen plus two golems is the hardest pull; clear the room first and use cooldowns.",
+        "Durgen's Rend ticks on you for about 44 every 3 seconds; expect a lot of incoming damage."
+      ],
+      "group_quick": [
+        "Kick Dark Iron Summoners (Fireball, Summon Fiery Assistant).",
+        "Ranged: shoot the Seaforium kegs before pulls near them.",
+        "Bloodhound Runts apply Infected Wounds (disease); cleanse, use poultices or Stoneform.",
+        "Durgen fears everyone for 8 seconds; Tremor Totem helps.",
+        "Melee and healer watch Magmatus fire pulses in melee range."
+      ],
+      "trash": {
+        "priority": [
+          "Dark Iron Summoner - big Fireballs and summons a fire elemental",
+          "Lesser Stone Golem - fast, heavy melee, can't be kited"
+        ],
+        "kick": [
+          "Summon Fiery Assistant (Dark Iron Summoner) - adds a fire elemental to the pull",
+          "Fireball (Dark Iron Summoner) - large damage on the target"
+        ],
+        "dispel": [
+          "Infected Wounds (Bloodhound Runt) - disease",
+          "Anvilmar's Curse (Faldrim Anvilmar) - curse; -20% attack and cast speed for 10 minutes"
+        ],
+        "danger": [
+          "Last pack before the final boss: Lesser Stone Golem + Dark Iron Looter + Dark Iron Summoner. Sheep the Summoner, kill Looter and Golem.",
+          "Faldrim's patrol can pull ghost packs around his tomb.",
+          "Plunder patrols the hallway; don't let him walk into a pull."
+        ]
+      },
+      "bosses": [
+        {
+          "name": "Faldrim Anvilmar",
+          "optional": false,
+          "where": "Anvilmar's Rest, first tomb chamber",
+          "summary": "Undead dwarf caster who patrols his tomb with undead dwarves.",
+          "tank": ["Clear the trash around the tomb before pulling.", "Pick up his escorts."],
+          "healer": ["Dispel Anvilmar's Curse if you can (curse, 10 minutes, -20% attack and cast speed)."],
+          "dps": ["Mind Blast is interruptible; kicking it is optional."]
+        },
+        {
+          "name": "Magmatus",
+          "optional": false,
+          "where": "Natural cavern off the Dark Iron area",
+          "summary": "Fire elemental with pulsing fire damage around itself.",
+          "tank": ["Kill or hold off the patrolling Dark Iron Summoner first.", "Pull Magmatus away from the group."],
+          "healer": ["Fire Nova and pulses hit everyone in melee, not just the tank.", "Combust hits a random target."],
+          "dps": ["Ranged stay back.", "Kill the Summoner first."]
+        },
+        {
+          "name": "Plunder",
+          "optional": false,
+          "where": "Main hallway, patrols",
+          "summary": "Guardian construct whose only ability is Knock Away.",
+          "tank": ["Tank him with his back to a wall or in a corner away from trash."],
+          "healer": ["Stand where a knockback can't push you into another pack."],
+          "dps": ["Easy tank-and-spank; mind your position."]
+        },
+        {
+          "name": "Durgen Dirgehammer",
+          "optional": false,
+          "where": "Reliquary of Kings, central platform past the golem bridge",
+          "summary": "Last boss: fear plus a tank bleed, with two Lesser Stone Golems.",
+          "tank": ["Clear every Dark Iron Looter in the room first.", "Rend ticks on you for about 44 physical every 3 seconds.", "Use cooldowns; boss and golems all hit you."],
+          "healer": ["Fear lasts 8 seconds; Tremor Totem or Fear Ward the tank/healer if available.", "Big sustained tank damage."],
+          "dps": ["Sources disagree on kill order: Method says burn Durgen then golems, Warcraft Tavern says golems first. Pick one before the pull."]
+        }
+      ],
+      "notable_loot": [
+        "Fang of Magmatus (dagger) - rogues",
+        "Golemheart Stave (staff) - casters, druids",
+        "Durgen's Crescent Axe (1H axe) - melee",
+        "Robes of the Disgraced Thane (cloth chest) - casters"
+      ],
+      "quests": [
+        "Old Ironforge Incursion - Earthseer Farsen, Dun Morogh (Alliance; needs the Underground Map from a Dark Iron Map)",
+        "Important Heirlooms - Thom Filch, Old Ironforge (Alliance)",
+        "The Restless Dead - Afadra Dunwall, Old Ironforge (both factions)",
+        "An Ancient Grudge - inside Hall of Thanes (both factions)",
+        "The Treaty of Understanding - inside Hall of Thanes (Alliance)"
+      ],
+      "sources": [
+        "https://www.method.gg/wow-forever/dungeons/hall-of-thanes",
+        "https://www.warcrafttavern.com/forever/guides/hall-of-thanes/",
+        "https://space4games.com/en/games-en/wow-forever-dungeons/",
+        "https://senseos.gg/guides/wow-forever/dungeons-and-raids/",
+        "https://www.wowhead.com/forever/blue-tracker/news/us/explore-the-new-dungeons-of-world-of-warcraft-forever-world-of-warcraft-blizzard-24301455"
+      ],
+      "confidence": "high - two full guides (Method 17 Nov, Warcraft Tavern) agree on route and abilities; only the Durgen kill order and the boss name spelling (Method also writes 'Dirgen Durgehammer') differ."
+    },
+    {
+      "id": "ruins-of-lordaeron",
+      "name": "Ruins of Lordaeron",
+      "kind": "dungeon",
+      "new_in_forever": true,
+      "levels": "15-20",
+      "min_level": 15,
+      "group_size": 5,
+      "zone": "Tirisfal Glades",
+      "entrance": "The ruined capital above the Undercity in Tirisfal Glades; Undercity is the closest hub.",
+      "faction_notes": "Horde-leaning: Alliance must travel into Horde land (boat to Menethil, on to Southshore, then north; Skyborne can portal Stormwind to Dalaran). Quests are split by faction; Crest of Lordaeron is shared.",
+      "theme": "Undead - Ruined City - Scourge",
+      "summary": "The Forsaken are retaking the ruined city above Undercity from the Scourge and a necromancer. Open layout with close-set ghoul packs and patrols makes overpulls the main risk.",
+      "length": "medium, 6 bosses (one optional event boss)",
+      "keys_attunement": null,
+      "route": [
+        "Start in Kings Alley; spider packs (Broodwidows, Venom Lurkers, Tarantulas) patrol fast, so pull back to the entrance.",
+        "Clear Witherfang's patrol path in Kings Alley, then pull Witherfang when the path is empty.",
+        "Push past Shrieking Banshee patrols to The Baron, guarded by packs of three Skeletal Soldiers and Mages.",
+        "Go to Lordamere Overlook; watch the patrolling Flesh Golem so its knockback doesn't push you into packs.",
+        "Optional: click the chimney in the house south-west of the Overlook to start Viktor the Vile (5 add waves, Viktor on wave 6). Skippable.",
+        "From the Overlook enter Market Square; the statue quakes to start The Abandoned (3 add waves, boss on wave 4).",
+        "Clear the ghoul packs in the center one at a time, then pull Bjork away from them.",
+        "Finish at Rath'mael; loot the Blood-stained Letter near him for the Alliance quest.",
+        "Crest of Lordaeron spawns: behind a door near The Baron, in a room near Bjork's patrol, and at the ends of the gargoyle rooftop paths."
+      ],
+      "tank_quick": [
+        "Ghoul packs (3-4) sit close together; pull slowly and back off. Kill Ragged Ghoul first.",
+        "Living Monstrosity hits hard; never pull it with other trash.",
+        "Flesh Golem patrols the Overlook and knocks back; keep your back to a wall.",
+        "The Baron's Knockout does almost half your health and stuns; go in topped off.",
+        "Wave events (Viktor, The Abandoned) give little time between waves; let the healer drink when you can.",
+        "Bjork patrols the center near ghouls; pull him clean."
+      ],
+      "group_quick": [
+        "Stun The Abandoned when Life Drain starts.",
+        "Move out of Rath'mael's Flamestrike.",
+        "Healers: conserve mana in the wave events.",
+        "Melee: hitting The Abandoned gives Chilled."
+      ],
+      "trash": {
+        "priority": [
+          "Ragged Ghoul - kill before the other Ghouls",
+          "Living Monstrosity - heavy hitter, kill fast"
+        ],
+        "kick": [],
+        "dispel": [
+          "Leech Poison (Witherfang, Viktor the Vile) - poison"
+        ],
+        "danger": [
+          "Fast spider patrols in Kings Alley",
+          "Shrieking Banshees patrolling Kings Alley past Witherfang",
+          "Flesh Golem patrol on Lordamere Overlook (knockback)",
+          "Tightly packed Ghoul groups in the center"
+        ]
+      },
+      "bosses": [
+        {
+          "name": "Witherfang",
+          "optional": false,
+          "where": "Kings Alley, patrols",
+          "summary": "Spider with two adds and Leech Poison on the tank.",
+          "tank": ["Clear his patrol path first.", "Hold him and both adds."],
+          "healer": ["Leech Poison ticks on the tank; dispel poison if you can."],
+          "dps": ["Kill Witherfang first, then the adds."]
+        },
+        {
+          "name": "The Baron",
+          "optional": false,
+          "where": "Guarded by skeleton packs",
+          "summary": "Hard-hitting melee with a big stun hit.",
+          "tank": ["Knockout hits for close to half your health and stuns; stay topped."],
+          "healer": ["Keep the tank near full at all times."],
+          "dps": ["He can be stunned."]
+        },
+        {
+          "name": "Viktor the Vile",
+          "optional": true,
+          "where": "Started by clicking the chimney in the house south-west of Lordamere Overlook",
+          "summary": "Five add waves, then Viktor on wave 6.",
+          "tank": ["Hold threat on Viktor; he hits hard.", "Leech Poison on the tank."],
+          "healer": ["Very little downtime between waves; manage mana."],
+          "dps": ["Kill waves fast. Easy and skippable."]
+        },
+        {
+          "name": "The Abandoned",
+          "optional": false,
+          "where": "Market Square, started when the statue quakes",
+          "summary": "Three add waves, then a frost caster boss.",
+          "tank": ["Life Drain targets you; ask for a stun when it starts."],
+          "healer": ["Frost Nova roots the group."],
+          "dps": ["Melee who hit him get Chilled.", "Stun at the start of Life Drain."]
+        },
+        {
+          "name": "Bjork",
+          "optional": false,
+          "where": "Center area, patrols",
+          "summary": "Simple fight; a short Anti-Magic Shield (about 3 seconds).",
+          "tank": ["Don't pull him with the nearby ghouls."],
+          "healer": ["Low pressure."],
+          "dps": ["Casters pause during Anti-Magic Shield."]
+        },
+        {
+          "name": "Rath'mael",
+          "optional": false,
+          "where": "Final boss",
+          "summary": "Caster whose only ability is Flamestrike.",
+          "tank": ["Easy; reposition if Flamestrike lands on you."],
+          "healer": ["Move out of Flamestrike."],
+          "dps": ["Stuns stop his casts. Move out of Flamestrike."]
+        }
+      ],
+      "notable_loot": [
+        "Segmented Spider Leg (staff) - Witherfang",
+        "Corpse Chopper (2H axe) - Bjork",
+        "Mirror of Rath'mael (shield) - Rath'mael",
+        "Coldspire Staff (staff) - Rath'mael"
+      ],
+      "quests": [
+        "Crest of Lordaeron - crests inside the dungeon (both factions)",
+        "The Wrath of Rath'mael - Deathguard Kristof, Tirisfal Glades (Horde; starts with Rear Guard Patrol)",
+        "The New Plague - Theodore Griffs, Undercity (Horde; starts with A Recipe For Death)",
+        "Light's Justice - Morbin Lightbane, Undercity (Horde)",
+        "Abominable Creatures - Captain Truman, Ruins of Lordaeron (Alliance)",
+        "Bloodied Insignia - drops from skeletons (Alliance)"
+      ],
+      "sources": [
+        "https://www.method.gg/wow-forever/dungeons/ruins-of-lordaeron",
+        "https://space4games.com/en/games-en/wow-forever-dungeons/",
+        "https://senseos.gg/guides/wow-forever/dungeons-and-raids/",
+        "https://www.wowhead.com/forever/blue-tracker/news/us/explore-the-new-dungeons-of-world-of-warcraft-forever-world-of-warcraft-blizzard-24301455"
+      ],
+      "confidence": "medium - one full guide (Method, 17 Nov) covers bosses and trash but no kicks; boss order beyond the first two is inferred from map areas. space4games also lists a 'Lordaeron Captain' boss that Method does not have."
+    },
+    {
+      "id": "excavation-site",
+      "name": "Excavation Site: Wetlands",
+      "kind": "dungeon",
+      "new_in_forever": true,
+      "levels": "26-31",
+      "min_level": 26,
+      "group_size": 5,
+      "zone": "Wetlands",
+      "entrance": "In the mountains above Whelgar's Excavation near Dun Algaz and Thelgen Rock, at the base of the mountain path with the Meeting Stone; look for the falling mist. Alliance from Thelsamar or Menethil, Horde from Hammerfall (Arathi).",
+      "faction_notes": "Alliance quests start in Lakeshire and Menethil; Horde quests start in Orgrimmar and with a Deathstalker Agent in the Wetlands (breadcrumb from Zaruk, Hammerfall).",
+      "theme": "Titan - Dig Site - Wildlife",
+      "summary": "An open dig site frozen in time, overrun by crocolisks, raptors, Dragonmaw orcs and spiders, guarded by a titan construct. Hidden raptors in the tall grass and lots of poison and disease are the threat.",
+      "length": "short, single map, 4 bosses (3 drop loot), 20-35 minutes",
+      "keys_attunement": null,
+      "route": [
+        "Crocolisk lake: clear Marsh Skulkers and Elder Crocolisks along the edge.",
+        "Pull Saltspine on its lake-edge patrol only when no other packs are near.",
+        "Raptor pathway: this is the most dangerous stretch. Clear Thicket Lurkers and Stalkers hiding in the tall grass before engaging Shadetooth.",
+        "Pull Shadetooth and his two Thicket Hunters; without fear protection, the grass must already be clear.",
+        "Dragonmaw section: kill Thaumaturgists' fire elementals first, dodge Saboteur bombs.",
+        "Alliance only: kill Highland Horror for its quest item; avoid the slimes around it.",
+        "Spider area: cleanse poison and Highland Venom as you go.",
+        "Activate the Titan Control Panel next to Relic Guardian to start the last fight."
+      ],
+      "tank_quick": [
+        "Lurkers and Stalkers are invisible in the tall grass until aggroed; walk slowly and pull back.",
+        "Young Riptooth come in threes with Fatal Bite; kill one at a time, no full AoE.",
+        "Saltspine's Dust Storm greatly lowers your threat; let DPS ease off.",
+        "Shadetooth's Terrifying Roar fears you into the grass packs; Tremor Totem or Fear Ward, or clear the grass first.",
+        "Relic Guardian jumps to level 31: more misses and dodges, so threat is shaky.",
+        "Face Relic Guardian away from the group (Arcing Smash); Knockaway drops your threat.",
+        "Dragonmaw Warder nets you for 10 seconds; Blessing of Freedom breaks it."
+      ],
+      "group_quick": [
+        "Lots of poison and disease: bring cleansers.",
+        "Ranged stay away from Relic Guardian to avoid War Stomp.",
+        "Dodge Dragonmaw Saboteur bomb zones.",
+        "Shadetooth enrages at 20%; save cooldowns."
+      ],
+      "trash": {
+        "priority": [
+          "Fire elemental (with Dragonmaw Thaumaturgist) - kill first",
+          "Young Riptooth - one at a time, Fatal Bite"
+        ],
+        "kick": [],
+        "dispel": [
+          "Infected Wound (Thicket Hunter) - disease, more physical damage taken",
+          "Highland Venom (Highland Lurker) - disease",
+          "Poison (Highland Lurker, Highland Spider) - poison",
+          "Curse of Weakness (Dragonmaw Thaumaturgist) - curse",
+          "Immolate (Dragonmaw Thaumaturgist) - magic"
+        ],
+        "danger": [
+          "Hidden Thicket Lurker/Stalker packs of three in the tall grass",
+          "Raptor area as a whole: highest raw damage in the dungeon",
+          "Dragonmaw Warder Mortal Strike (-50% healing) plus Net on the tank",
+          "Thicket Matriarch Rend Flesh (heavy bleed)"
+        ]
+      },
+      "bosses": [
+        {
+          "name": "Saltspine",
+          "optional": false,
+          "where": "Crocolisk lake edge, patrols",
+          "summary": "Crocolisk with a threat-drop and a slow.",
+          "tank": ["Dust Storm greatly reduces your threat; build a lead first.", "Don't pull it with other mobs."],
+          "healer": ["Fatal Bite and Tendon Rip on the tank."],
+          "dps": ["Hold damage after Dust Storm until the tank catches up."]
+        },
+        {
+          "name": "Shadetooth",
+          "optional": false,
+          "where": "Raptor pathway, patrols with two Thicket Hunters",
+          "summary": "Raptor with fear, a tank bleed and a 20% enrage.",
+          "tank": ["Terrifying Roar fears you into hidden grass packs; Tremor Totem, Fear Ward, or clear the grass first.", "Rend ticks about 77 every 3 seconds."],
+          "healer": ["Enrage at 20%: +30% attack speed; be ready."],
+          "dps": ["Kill the two Thicket Hunters (Infected Wound) quickly.", "Burn through the enrage."]
+        },
+        {
+          "name": "Highland Horror",
+          "optional": true,
+          "where": "Among slimes; Alliance quest boss",
+          "summary": "Quest-only boss with Entangling Roots and Wild Regeneration; no loot.",
+          "tank": ["Don't pull the slimes around it."],
+          "healer": ["Roots; low pressure."],
+          "dps": ["Kill it fast to beat Wild Regeneration and grab Horrible Rootcore."]
+        },
+        {
+          "name": "Relic Guardian",
+          "optional": false,
+          "where": "Final room, started from the Titan Control Panel beside him",
+          "summary": "Level 31 titan construct with cleave, threat drop and AoE stun.",
+          "tank": ["Face him away from the group (Arcing Smash).", "Knockaway lowers your threat; taunt back.", "Thunderclap slows attack speed."],
+          "healer": ["Stay at range to avoid War Stomp (knockback and stun)."],
+          "dps": ["Ranged stay out of War Stomp.", "He can be stunned and slowed; Concussive Shot or Earthbind Totem if it goes wrong."]
+        }
+      ],
+      "notable_loot": [
+        "Golemsight Long Gun (gun) - hunters",
+        "Ring of Power Regulation (ring) - Relic Guardian",
+        "Raptor's Gaze (off-hand) - casters"
+      ],
+      "quests": [
+        "Songblade Search - Dorin Songblade, Lakeshire (Alliance)",
+        "Horrors in the Highland - The Greenwarden, Wetlands (Alliance; needs the Greenwarden chain)",
+        "Lost in the Thicket Things - Caitlin Grassman, Menethil Harbor (Alliance)",
+        "Changing Tastes - Borstan, Orgrimmar (Horde)",
+        "Open the Maw - Deathstalker Agent, Wetlands (Horde; breadcrumb Dragonmaw Rumors from Zaruk, Hammerfall)",
+        "Lost Relic Carry / Elder Knowledge - Relic Guardian, inside the dungeon"
+      ],
+      "sources": [
+        "https://www.method.gg/wow-forever/dungeons/excavation-site-wetlands",
+        "https://space4games.com/en/games-en/wow-forever-dungeons/",
+        "https://senseos.gg/guides/wow-forever/dungeons-and-raids/",
+        "https://www.wowhead.com/forever/blue-tracker/news/us/explore-the-new-dungeons-of-world-of-warcraft-forever-world-of-warcraft-blizzard-24301455"
+      ],
+      "confidence": "medium - one detailed guide (Method, 14 Nov) for abilities; level range conflicts (see notes) and the route order is from Method's boss order, not a written route."
+    },
+    {
+      "id": "city-of-dalaran",
+      "name": "City of Dalaran",
+      "kind": "dungeon",
+      "new_in_forever": true,
+      "levels": "28-33",
+      "min_level": 28,
+      "group_size": 5,
+      "zone": "Alterac Mountains",
+      "entrance": "A sewer gate outside the north-west side of Dalaran in Alterac Mountains; needs the Dalaran Sewers Key.",
+      "faction_notes": "Attunement starts in Southshore Town Hall for Alliance (An Alarming Request) and with Magus Wordeen Voidglare in Tarren Mill for Horde (Key to the City).",
+      "theme": "Kirin Tor - Arcane - Violet City",
+      "summary": "Dalaran's barrier has fallen and the city is in arcane chaos, with backfiring magic and runaway constructs. Most damage is Arcane (even melee), so block does little, and mana drains punish groups without interrupts.",
+      "length": "long, sewers then city, 7 bosses plus optional secret boss, 30-40 minutes",
+      "keys_attunement": "Dalaran Sewers Key from a faction quest chain. Alliance: An Alarming Request (Southshore Town Hall) -> Heart of Disruption. Horde: Key to the City (Magus Wordeen Voidglare, Tarren Mill) -> Dalaran Patrols -> Blood in the Streets -> Heart of Disruption. Secret boss needs the Tome of Dalaran (see route).",
+      "route": [
+        "Optional prep for the secret boss: in a full or cleared Shadowfang Keep, loot the Black Tome from the table near Arugal, then use it on the Ley Line structure in Ambermill town hall (Silverpine) to make the Tome of Dalaran.",
+        "Start in the sewers on the Cantrips and Crows side; pull Fallen Mages around corners.",
+        "Atrexis the Grave Knight patrols with three Kirin Tor Necromancers; kill a couple of Necromancers before pulling him.",
+        "With the Tome of Dalaran, summon Lyn the Ignored (optional).",
+        "Up into the city: Arcane Anomaly at Krasus' Landing.",
+        "Arcanic Enigma in the garden on the southern bank; kill its two Mana Phantoms at once.",
+        "Unstable Sentinel in the trade area.",
+        "Talk to Grindle Firespark to drop the barriers, then Fel Ancient in the center of the city.",
+        "Mana Devourer near the Violet Hold: clear the whole room first, anything left alive joins.",
+        "Speak to Archmage Modera near the keep to open the portal to the Purple Parlor and the Shade of the Archmage."
+      ],
+      "tank_quick": [
+        "Most hits are Arcane: Warrior and Paladin block does little here.",
+        "LoS-pull Fallen Mages (Frostbolt).",
+        "Kill Kirin Tor Necromancers fast; they keep raising skeletons and Unholy Frenzy gives +75% attack speed.",
+        "Face Fragmented Sentries and Unstable Sentinel away from the group (Arcing Smash).",
+        "Phantasm's Reflection Field reflects magic; drag mobs out of it.",
+        "Shade of the Archmage: move him off the spot where Bounding Mana was cast."
+      ],
+      "group_quick": [
+        "Interrupt and stun Mana Phantom's Mana Burn every time.",
+        "Bring extra water; several mobs drain mana.",
+        "Dispel Manamorph (polymorph) on Arcanic Enigma.",
+        "Get out of Fel Timbers pools; Blessing of Freedom removes Entangle.",
+        "Seeking Remnants see stealth; rogues plan around them."
+      ],
+      "trash": {
+        "priority": [
+          "Kirin Tor Necromancer - endless skeletons, Unholy Frenzy",
+          "Mana Phantom - Mana Burn"
+        ],
+        "kick": [
+          "Mana Burn (Mana Phantom) - drains a healer or caster dry",
+          "Raise Dead (Kirin Tor Necromancer) - more skeleton adds"
+        ],
+        "dispel": [
+          "Manamorph (Arcanic Enigma) - polymorph, dispellable",
+          "Curse of Thorns (Lyn the Ignored) - curse"
+        ],
+        "danger": [
+          "Saturated Remnant - Arcane melee that can't be blocked",
+          "Phantasm - Reflection Field reflects spells for the whole pack",
+          "Atrexis patrol with three Necromancers"
+        ]
+      },
+      "bosses": [
+        {
+          "name": "Atrexis the Grave Knight",
+          "optional": false,
+          "where": "Sewers, patrols with three Kirin Tor Necromancers",
+          "summary": "Death knight style melee boss who raises skeletons.",
+          "tank": ["Disarm, Thrash and Strike make this heavy tank damage.", "Kill a couple of the Necromancers before pulling."],
+          "healer": ["Big tank damage, especially during Unholy Frenzy."],
+          "dps": ["Kill the first few skeletons, then the boss."]
+        },
+        {
+          "name": "Lyn the Ignored",
+          "optional": true,
+          "where": "Secret boss, needs the Tome of Dalaran",
+          "summary": "Necromancer with endless adds and a group-wide volley.",
+          "tank": ["Curse of Thorns reflects your damage onto you; get it decursed."],
+          "healer": ["Shadow Bolt Volley hits everyone.", "Decurse Curse of Thorns."],
+          "dps": ["Control adds, then burn the boss."]
+        },
+        {
+          "name": "Arcane Anomaly",
+          "optional": false,
+          "where": "Krasus' Landing",
+          "summary": "Arcane caster with a rotating beam.",
+          "tank": ["Arcane Bolt hits you for about 500."],
+          "healer": ["Heal through Arcane Bolt and Focal Blast."],
+          "dps": ["Focal Blast is a 3-second beam that sweeps clockwise or counterclockwise; move with it."]
+        },
+        {
+          "name": "Arcanic Enigma",
+          "optional": false,
+          "where": "Garden on the southern bank",
+          "summary": "Mana Elemental (quest name 'Arcanic Enigma') with Mana Phantoms, polymorph and silence.",
+          "tank": ["Hold the boss while DPS kill the Phantoms."],
+          "healer": ["Dispel Manamorph.", "AoE Silence: stay at range to avoid it."],
+          "dps": ["Kill both Mana Phantoms immediately; interrupt and stun every Mana Burn.", "Split damage between Manalings and boss."]
+        },
+        {
+          "name": "Unstable Sentinel",
+          "optional": false,
+          "where": "Trade area",
+          "summary": "Construct with frontal cleave and a pulsing 25-yard AoE.",
+          "tank": ["Face it away from the group (Arcing Smash)."],
+          "healer": ["Tank takes a lot of damage."],
+          "dps": ["Ranged stay over 25 yards out of Malfunction.", "Stun it before Malfunction to stop it."]
+        },
+        {
+          "name": "Fel Ancient",
+          "optional": false,
+          "where": "Center of the city, after talking to Grindle Firespark",
+          "summary": "Treant with roots and green ground pools.",
+          "tank": ["Move out of Fel Timbers pools."],
+          "healer": ["Entangle roots for 10 seconds with damage over time; heal rooted players."],
+          "dps": ["Leave pools at once.", "Blessing of Freedom removes Entangle."]
+        },
+        {
+          "name": "Mana Devourer",
+          "optional": false,
+          "where": "Near the Violet Hold",
+          "summary": "Arcane DoT on the tank and a group mana drain.",
+          "tank": ["Clear the whole room first.", "Drain Vitality is an Arcane DoT on you."],
+          "healer": ["Debilitate hits everyone and drains 200 mana each time; ration mana."],
+          "dps": ["Kill it before mana runs out."]
+        },
+        {
+          "name": "Shade of the Archmage",
+          "optional": false,
+          "where": "Purple Parlor, portal opened by Archmage Modera near the keep",
+          "summary": "Final boss: Arcane Bolt, Bounding Mana and Mass Polymorph at zero mana.",
+          "tank": ["Arcane Bolt hits you hard.", "Move him away from where Bounding Mana was cast; the sphere goes out, then comes back."],
+          "healer": ["Arcane Explosion hits everyone within 20 yards after the sphere returns."],
+          "dps": ["At 0 mana he Mass Polymorphs and Evocates; when the polymorph ends the fight resets its cycle.", "Stay out of Arcane Explosion range."]
+        }
+      ],
+      "notable_loot": [
+        "Gravespike Repeater (crossbow) - hunters",
+        "Wand of Mana Concentration (wand) - casters",
+        "Spine of the Devourer (staff) - casters",
+        "Archmagister's Faceted Pendant (neck) - casters",
+        "Blueprint: Arcane Salvager (enchanting) - enchanters"
+      ],
+      "quests": [
+        "Heart of Disruption - Archmage Modera, Silverpine Forest (both factions)",
+        "Starving Arcane - Archmage Modera, Silverpine Forest (Alliance)",
+        "Power Overwhelming - High Sorcerer Andromath, Stormwind (Alliance)",
+        "The Grave Knight - Melisara, Tarren Mill (Horde)",
+        "Source of Power - Doctor Martin Felben, Undercity (Horde)",
+        "Opportunistic Education - Rexxie Copperclutch, inside the dungeon (Horde)"
+      ],
+      "sources": [
+        "https://www.method.gg/wow-forever/dungeons/city-of-dalaran",
+        "https://space4games.com/en/games-en/wow-forever-dungeons/",
+        "https://senseos.gg/guides/wow-forever/dungeons-and-raids/",
+        "https://www.wowhead.com/forever/blue-tracker/news/us/explore-the-new-dungeons-of-world-of-warcraft-forever-world-of-warcraft-blizzard-24301455"
+      ],
+      "confidence": "medium - one detailed guide (Method, 19 Nov) but parts were written in beta (Sunreaver's Sanctuary was closed); a 19 Nov hotfix changed the Shade of the Archmage's opening, and the details were not found. space4games also lists a Mana Wraith boss that Method does not."
+    },
+    {
+      "id": "the-drowned-city",
+      "name": "The Drowned City",
+      "kind": "dungeon",
+      "new_in_forever": true,
+      "levels": "35-40",
+      "min_level": 35,
+      "group_size": 5,
+      "zone": "Stranglethorn Vale",
+      "entrance": "Underwater portal off the west coast of Stranglethorn, west of Grom'gol and south of the Haunted Isle, around 21, 28. Horde from Grom'gol; Alliance swim down from Sentinel Hill or go via Booty Bay.",
+      "faction_notes": "Horde quests at Grom'gol (Kin'weelay, Commander Aggro'gosh); Alliance quests from Loremaster Dibbs (Southshore) and Archmage Timear (Dalaran). Krazek in Booty Bay gives quests to both.",
+      "theme": "Troll - Sunken Ruins - Naga",
+      "summary": "Open-air sunken troll ruins full of undead trolls, naga and pirates, with an underwater section and a storm before the last boss. Long run with many casters, curses and diseases.",
+      "length": "long, 6 bosses plus 2 rare spawns, 30-40 minutes",
+      "keys_attunement": null,
+      "route": [
+        "Bring water breathing (Shaman, Warlock) for the underwater parts.",
+        "Zul'Alai: short, heavy fight; stand clear of Monstrous Slam.",
+        "Var'Taka with two Brinescale Priestesses; use the pillars by the staircase to LoS the priestesses. Click the Glowing Pearl after.",
+        "Rare Gill may be on the right side of the center area on the way to the Deep Archives.",
+        "Deep Archives: rare Umbra with 5-6 Saltscale Muckdwellers. Below it, dive in to the Primeval Elemental room and kill all Undying Offerings to summon it.",
+        "Captain Dreadrise patrols near the crashed ship; don't pull him with packs. Click the Glowing Pearl after.",
+        "With both pearls used, the barrier opens: Deathless Marrow with endless adds.",
+        "Final boss Min'loth the Serpent; then go to the ship wreck for the treasure chest."
+      ],
+      "tank_quick": [
+        "Makrura Snapper stacks Sunder Armor; don't add Chasm Crawlers on top of high stacks.",
+        "Risen Sentry packs Shield Charge anyone 8+ yards away; keep everyone stacked.",
+        "Var'Taka: Cleave, face away; LoS the priestesses behind the pillars.",
+        "Zul'Alai hits hard; use a cooldown at 30% (Undying Oath, +30% attack speed and self-heal). Thunder Clap helps.",
+        "Captain Dreadrise can now be stunned (16 Nov hotfix).",
+        "Deathless Guardians stun with Shield Slam; grab them first.",
+        "Min'loth Phase 1 Drench hits you very hard."
+      ],
+      "group_quick": [
+        "Kick Profane Necromancer (Conjure Spirit), Brinescale Sorceress (Fear), Saltseer Coroner (Healing Wave, Chain Lightning).",
+        "Interrupt Dreadrise's Waterbolt Volley and break players out of Abyssal Bubble before they drown.",
+        "Min'loth Phase 2: dispel Poison Bolt Volley at once; Tremor Totem for the fear.",
+        "Watch your breath bar at Primeval Elemental; swim up if low.",
+        "Var'Taka's Harpoon pulls a random player to the boss."
+      ],
+      "trash": {
+        "priority": [
+          "Saltseer Coroner - heals and chain lightning",
+          "Profane Necromancer - Conjure Spirit",
+          "Brinescale Sorceress - Fear into other packs"
+        ],
+        "kick": [
+          "Conjure Spirit (Profane Necromancer) - adds a spirit; kick and stun",
+          "Fear (Brinescale Sorceress) - players run into other packs",
+          "Healing Wave (Saltseer Coroner) - heals itself and allies",
+          "Chain Lightning (Saltseer Coroner) - group damage"
+        ],
+        "dispel": [
+          "Poisonous Stab (Brinescale Explorer) - poison; DoT and attack/move slow",
+          "Curse of Tongues (Profane Necromancer) - curse",
+          "Rotted Strike slow (Zul'Alai) - Priest can dispel, or Blessing of Freedom",
+          "Poison Bolt Volley (Min'loth) - poison"
+        ],
+        "danger": [
+          "Chasm Crawler packs (2-3): heavy melee and Muscle Tear on the tank",
+          "Risen Sentry packs (3-4): Shield Charge knockback into other packs",
+          "Packs left and right of Var'Taka's stairs pull easily",
+          "Captain Dreadrise patrol near the ship"
+        ]
+      },
+      "bosses": [
+        {
+          "name": "Zul'Alai",
+          "optional": false,
+          "where": "First boss",
+          "summary": "Short melee burn with a stun slam and a 30% enrage-heal.",
+          "tank": ["Expect heavy damage; cooldown at 30% for Undying Oath.", "Thunder Clap or other attack-speed slows help."],
+          "healer": ["Stay out of melee range (Rotted Strike hits nearby players).", "Dispel the Rotted Strike slow if you can."],
+          "dps": ["He stands still while casting Monstrous Slam (3-second stun); step out."]
+        },
+        {
+          "name": "Var'Taka",
+          "optional": false,
+          "where": "Top of the staircase",
+          "summary": "Naga with two healing Brinescale Priestesses, Harpoon and Cleave.",
+          "tank": ["Face Cleave away from the group.", "Pull back behind the stair pillars to LoS the priestesses."],
+          "healer": ["Harpoon yanks a random player to the boss for damage."],
+          "dps": ["CC or kill the priestesses first.", "Click the Glowing Pearl after the kill."]
+        },
+        {
+          "name": "Primeval Elemental",
+          "optional": false,
+          "where": "Underwater room below the Deep Archives",
+          "summary": "Summoned by killing all Undying Offerings; underwater fight.",
+          "tank": ["Waterbolt hits you."],
+          "healer": ["Freeze Water damages everyone and slows attack, cast and movement."],
+          "dps": ["Watch your breath; swim up to the opening if low. Water breathing buffs remove the problem."]
+        },
+        {
+          "name": "Captain Dreadrise",
+          "optional": false,
+          "where": "Near the crashed pirate ship, patrols",
+          "summary": "Pirate captain who traps players in bubbles.",
+          "tank": ["Don't pull him early or with trash.", "He can be stunned since the 16 Nov hotfix."],
+          "healer": ["Waterbolt Volley hits everyone if not kicked."],
+          "dps": ["Break players out of Abyssal Bubble before they drown (bubble can no longer block, dodge or parry).", "Kick Waterbolt Volley. Click the Glowing Pearl after."]
+        },
+        {
+          "name": "Deathless Marrow",
+          "optional": false,
+          "where": "Behind the pearl barrier",
+          "summary": "Bloodbolt caster with endless Guardian and Sorcerer adds.",
+          "tank": ["Grab Deathless Guardians first; they stun with Shield Slam."],
+          "healer": ["Adds keep coming; long fight if DPS split."],
+          "dps": ["Kill the first wave, then focus the boss and ignore new adds.", "AoE fear or Polymorph if adds pile up."]
+        },
+        {
+          "name": "Min'loth the Serpent",
+          "optional": false,
+          "where": "Final boss",
+          "summary": "Troll phase into serpent phase at 1%.",
+          "tank": ["Phase 1 Drench hits very hard.", "Phase 2 restarts at 100% health."],
+          "healer": ["Top the tank between Drench casts.", "Deluge (channeled AoE at low health): spread heals, pots, healthstones.", "Phase 2: dispel Poison Bolt Volley at once."],
+          "dps": ["Phase 2 Fear hits a random player; Tremor Totem negates it.", "Loot the chest at the ship wreck after."]
+        },
+        {
+          "name": "Umbra",
+          "optional": true,
+          "where": "Deep Archives, rare, with 5-6 Saltscale Muckdwellers",
+          "summary": "Rare with Rend on the tank and its adds.",
+          "tank": ["Make sure no other packs are near before pulling."],
+          "healer": ["Rend on the tank."],
+          "dps": ["AoE the adds, then the boss."]
+        },
+        {
+          "name": "Gill",
+          "optional": true,
+          "where": "Right side of the center area, rare",
+          "summary": "Rare whose only mechanic is Throw Dynamite.",
+          "tank": ["Easy."],
+          "healer": ["Heal through the dynamite."],
+          "dps": ["Move off the dynamite spot."]
+        }
+      ],
+      "notable_loot": [
+        "Harpoon of Command (polearm) - Var'Taka",
+        "Frosty Blunderbuss (gun) - hunters",
+        "Heart of the Primeval (trinket) - Primeval Elemental",
+        "Maw of Min'loth (shield) - tanks, healers",
+        "Gill's Gills (trinket) - rare Gill"
+      ],
+      "quests": [
+        "The Drowned City - Kin'weelay, Grom'gol (Horde; starts with The Vile Reef)",
+        "The Only Good Brinescale... - Commander Aggro'gosh, Grom'gol (Horde)",
+        "Magics of the Drowned City / Take Two With Water - Loremaster Dibbs, Southshore (Alliance)",
+        "Ancient Gurubashi Secrets - Archmage Timear, Dalaran (Alliance)",
+        "Shady Saltseers - Krazek, Booty Bay (both)",
+        "The Saltseer Captain - Krazek, Booty Bay (both)"
+      ],
+      "sources": [
+        "https://www.method.gg/wow-forever/dungeons/the-drowned-city",
+        "https://space4games.com/en/games-en/wow-forever-dungeons/",
+        "https://senseos.gg/guides/wow-forever/dungeons-and-raids/",
+        "https://patchbot.io/games/world-of-warcraft-forever/articles/2259-hotfixes-november-16-2026",
+        "https://www.wowhead.com/forever/blue-tracker/news/us/explore-the-new-dungeons-of-world-of-warcraft-forever-world-of-warcraft-blizzard-24301455"
+      ],
+      "confidence": "medium - detailed Method guide (19 Nov) plus Blizzard hotfix notes; boss order beyond the first two is inferred from the pearl/barrier logic, and a third rare ('Pyromancer' Braxton, per the 16 Nov hotfix) is not in any guide."
+    },
+    {
+      "id": "kroldok-stronghold",
+      "name": "Krol'dok Stronghold",
+      "kind": "dungeon",
+      "new_in_forever": true,
+      "levels": "40-45",
+      "min_level": 40,
+      "group_size": 5,
+      "zone": "Riverglades",
+      "entrance": "A small cave in the hills north of Sunnyglade, west of the closed fortress gates, at about 37.5, 37.2. Reach Riverglades by ship from Tanaris to Powderfuse Port; Alliance base Farholde Keep, Horde base Rom'gar.",
+      "faction_notes": "Alliance chain from Ashe Amberhall and Demar Brant (Farholde Keep); Horde chain from Krom'rosh (Rom'gar).",
+      "theme": "Ogre - Fortress - Twilight's Hammer",
+      "summary": "The Krol'dok ogre capital, allied with the Twilight's Hammer, holding kidnapped prisoners. Hard-hitting ogres, mounted patrols and runners that pull extra packs.",
+      "length": "long, 6 bosses, 40-50 minutes",
+      "keys_attunement": "No entry key. Overlord Mugg drops the Krol'dok Ogre Key, which opens a shortcut on later runs. A Krol'dok Moulding found inside starts the Compound Key chain (bring 12 Iron Bar and 4 Thick Leather).",
+      "route": [
+        "Enter through the cave west of the main gates, not the front.",
+        "Clear prisoners near Slavecrusher Grox before pulling him; he calls them in.",
+        "Watch Twilight Commander Zarmok's patrol and time trash pulls around it.",
+        "Scout roads ahead: Twilight Outriders ride in threes, and Twilight Peons run for help.",
+        "War Handler Ashka with Snarlfang and Terrorhowl.",
+        "Nar'gurk with Shadowhide Gnolls and Twilight's Hammer adds; kill adds first if you can.",
+        "Bridge: pull the two Krol'dok Centurions at the start, keep the group together; Brutes spawn while crossing to Bossman Toof.",
+        "Final room: Overlord Mugg with two Centurions; loot the Ogre Key and Eye of Mugg."
+      ],
+      "tank_quick": [
+        "Pull packs one at a time and uphill, back to cleared ground.",
+        "Twilight Peons are fast non-elites that alert packs; stun or slow them.",
+        "Twilight Outriders: close into their dead zone; Hooked Net roots you (Blessing of Freedom).",
+        "Krol'dok Shaman: LoS-pull them; Bloodlust gives +30% attack speed.",
+        "Centurions use Mortal Strike (-50% healing), Thunderclap and Demoralizing Shout.",
+        "Grox's Knockdown stuns you for 2 seconds.",
+        "Mugg swaps to maces then mauls (Mugg's Fury); Demoralizing Shout/Roar and Thunder Clap from the start."
+      ],
+      "group_quick": [
+        "Kill Krol'dok Shamans first on Bossman Toof.",
+        "Nar'gurk's Convert mind-controls a player until they drop to 50%; CC, don't burst them.",
+        "Ashka's pets fixate random players; stun them, Blessing of Protection drops the fixate.",
+        "Mugg's Crushing Slam leaps on a ranged player with a knockback.",
+        "Bring 12 Iron Bar and 4 Thick Leather for the in-dungeon quest."
+      ],
+      "trash": {
+        "priority": [
+          "Twilight Grunt - Bladestorm, dangerous in pairs",
+          "Krol'dok Shaman - Lightning Bolt spam and Bloodlust",
+          "Twilight Peon - runner, alerts packs"
+        ],
+        "kick": [
+          "Lightning Bolt (Krol'dok Shaman) - spams the tank (guide lists no kicks; Shaman casts are the obvious targets)"
+        ],
+        "dispel": [],
+        "danger": [
+          "Mounted Twilight Outrider groups of three on the roads",
+          "Twilight Peon runners pulling extra packs",
+          "Zarmok's patrol",
+          "Brutes spawning on the bridge before Bossman Toof"
+        ]
+      },
+      "bosses": [
+        {
+          "name": "Slavecrusher Grox",
+          "optional": false,
+          "where": "Prisoner area",
+          "summary": "Calls Redridge Prisoners with Force Compliance and Bloodlusts.",
+          "tank": ["Clear prisoners first.", "Knockdown stuns you for 2 seconds."],
+          "healer": ["Keep the tank up through the stun and Bloodlust."],
+          "dps": ["Kill called prisoners fast."]
+        },
+        {
+          "name": "Twilight Commander Zarmok",
+          "optional": false,
+          "where": "Patrols",
+          "summary": "Heavy Strike on the tank, Rending Whirl on melee, enrage at 30%.",
+          "tank": ["Strike hits hard; cooldown for the 30% enrage."],
+          "healer": ["Fewer melee makes this easier (Rending Whirl).", "Watch his bleed."],
+          "dps": ["Burn him; melee mind Rending Whirl."]
+        },
+        {
+          "name": "War Handler Ashka",
+          "optional": false,
+          "where": "Mid-dungeon, with Snarlfang and Terrorhowl",
+          "summary": "Command: Kill! sends his pets at random players.",
+          "tank": ["Hold the boss, pick up pets that peel off."],
+          "healer": ["Keep fixated targets alive; Blessing of Protection removes the fixate."],
+          "dps": ["Kill pets first, use stuns (Hammer of Justice, Kidney Shot), then the boss."]
+        },
+        {
+          "name": "Nar'gurk",
+          "optional": false,
+          "where": "With Shadowhide Gnolls and Twilight's Hammer",
+          "summary": "Mind control and Shadow Bolt Volley.",
+          "tank": ["Clear adds before engaging if possible."],
+          "healer": ["Heal through Shadow Bolt Volley.", "Keep mind-controlled players alive."],
+          "dps": ["Sap or Polymorph adds.", "Convert lasts until the target hits 50%; don't kill them.", "Adds killed before a wipe stay dead."]
+        },
+        {
+          "name": "Bossman Toof",
+          "optional": false,
+          "where": "Across the bridge",
+          "summary": "Bigger Centurion: Mortal Strike, Thunderclap, Demoralizing Shout, plus two Shamans.",
+          "tank": ["Pull the two bridge Centurions first.", "Hold the boss while Brutes arrive."],
+          "healer": ["Mortal Strike halves your heals on the tank."],
+          "dps": ["Kill Shamans first, then the boss. CC Brutes; if overwhelmed, ignore adds and burn the boss."]
+        },
+        {
+          "name": "Overlord Mugg",
+          "optional": false,
+          "where": "Final room",
+          "summary": "Weapon swaps (maces, then mauls) and a leaping slam.",
+          "tank": ["Two Centurions with him: kill them first.", "Each Mugg's Fury swap raises tank damage; use cooldowns."],
+          "healer": ["Biggest tank damage after weapon swaps.", "Crushing Slam hits around a ranged target."],
+          "dps": ["Ranged spread so Crushing Slam hits one person.", "Loot the Krol'dok Ogre Key."]
+        }
+      ],
+      "notable_loot": [
+        "Emblem of Slamming (trinket) - Overlord Mugg",
+        "Krol'dok Warplate Helmet / Chest (plate) - Nar'gurk",
+        "Bloodied Gutslicer (2H sword) - War Handler Ashka",
+        "Blueprint: Expert Campfire (cooking) - Slavecrusher Grox"
+      ],
+      "quests": [
+        "Eye of Mugg - Demar Brant, Farholde Keep (Alliance) / Krom'rosh, Rom'gar (Horde)",
+        "Tome of Twilight - Ashe Amberhall, Farholde Keep (Alliance) / Tran'gul, Rom'gar (Horde)",
+        "Vengeance of the Highborne - Ranath Nightstride, Dalaran (Alliance)",
+        "A Token of Vengeance - Da'grosh, near the stronghold (Horde)",
+        "Krol'dok Moulding > Key Ingredients - drops from Tunk inside (both)"
+      ],
+      "sources": [
+        "https://www.method.gg/wow-forever/dungeons/kroldok-stronghold",
+        "https://www.magicgameworld.com/?p=149505",
+        "https://space4games.com/en/games-en/wow-forever-dungeons/",
+        "https://senseos.gg/guides/wow-forever/dungeons-and-raids/",
+        "https://www.wowhead.com/forever/blue-tracker/news/us/explore-the-new-dungeons-of-world-of-warcraft-forever-world-of-warcraft-blizzard-24301455"
+      ],
+      "confidence": "medium - Method (19 Nov) covers all six bosses and trash; boss order is Method's listing and the route is pieced together. No source lists kicks or dispels; some sites still say the boss list is unconfirmed."
+    },
+    {
+      "id": "alcaz-prison",
+      "name": "Alcaz Prison",
+      "kind": "dungeon",
+      "new_in_forever": true,
+      "levels": "48-53",
+      "min_level": 48,
+      "group_size": 5,
+      "zone": "Dustwallow Marsh (Alcaz Island)",
+      "entrance": "Basement of the keep on Alcaz Island, far north-east Dustwallow Marsh. Alliance swim north from Theramore; Horde fly to Brackenwall and swim east (or swim south from Ratchet), then follow the road from the north docks.",
+      "faction_notes": "Alliance chain starts with Master Mathias Shaw in Stormwind (Our Man in Theramore); Horde chain starts with Eitrigg in Orgrimmar (The Missing Kor'kron).",
+      "theme": "Prison - Defias - Naga",
+      "summary": "The secret island prison, where the Defias Brotherhood and Strashaz naga fight each other. Frost casters, healers and a patrol that links three rooms make pulls risky.",
+      "length": "medium, two sections (Main Pavilion, Maximum Security Pavilion), 5 bosses, 25-35 minutes",
+      "keys_attunement": null,
+      "route": [
+        "Enter via the keep basement into the Main Pavilion.",
+        "Tidemistress Ca'zass with two Strashaz Enchantresses; set up a kick rotation for Frostbolt Volley.",
+        "Overseer Wrex patrols three side rooms: clear trash first, wait until he walks into one room, then pull trash from another room into the corridor.",
+        "The Questioner: pull his room's adds separately. If doing The Man in the Iron Chains / More Valuable Than Gold, do not kill him until you have the follow-up after the last boss.",
+        "Maximum Security Pavilion: Katerina the Cleaner with two Alcaz Chaplains.",
+        "Final boss Zarla Ober, who turns into Blazeroar at 30%."
+      ],
+      "tank_quick": [
+        "Pulling Overseer Wrex pulls every surviving mob in all rooms and the center. Clear first, time his patrol.",
+        "Keep away from the central doorway; some mobs flee at low health.",
+        "Strashaz Soldiers Berserker Charge anyone over 8 yards away; keep the group in melee.",
+        "Face Alcaz Jailer away from the group (Cleave).",
+        "Zarla stands in her own Flamestrike; LoS her out behind a torch-lit pillar.",
+        "Blazeroar: face Flame Breath away; Thrash hits you several times at once."
+      ],
+      "group_quick": [
+        "Don't overlap kicks on Frostbolt Volley.",
+        "Interrupt Alcaz Chaplain heals; don't pull two Chaplains together.",
+        "Dispel Deadly Poison on the tank; heal Grievous Garrote targets above 90%.",
+        "Save cooldowns for Blazeroar (phase 2).",
+        "Blazeroar fears everyone but the tank for 4 seconds."
+      ],
+      "trash": {
+        "priority": [
+          "Alcaz Chaplain - heals allies",
+          "Strashaz Enchantress - polymorph and Frostbolt Volley"
+        ],
+        "kick": [
+          "Frostbolt Volley (Strashaz Enchantress, Tidemistress Ca'zass) - heavy group damage",
+          "Heal (Alcaz Chaplain) - undoes your damage",
+          "Drain Life (The Questioner) - lifesteal channel"
+        ],
+        "dispel": [
+          "Polymorph (Strashaz Enchantress) - magic",
+          "Deadly Poison (Katerina the Cleaner) - poison",
+          "Drain Life (The Questioner) - magic"
+        ],
+        "danger": [
+          "Overseer Wrex patrol links all three side rooms and the center",
+          "Mobs that flee at low health toward the central doorway",
+          "Strashaz Soldier Berserker Charge on ranged"
+        ]
+      },
+      "bosses": [
+        {
+          "name": "Tidemistress Ca'zass",
+          "optional": false,
+          "where": "Main Pavilion, with two Strashaz Enchantresses",
+          "summary": "Frost mage: Frostbolt Volley, Frost Nova and Blizzard.",
+          "tank": ["Pull her and the Enchantresses so melee aren't stuck in Blizzard."],
+          "healer": ["Heal players rooted in Blizzard first."],
+          "dps": ["Kick Frostbolt Volley, no overlapping kicks.", "Break Frost Nova roots and leave Blizzard."]
+        },
+        {
+          "name": "Overseer Wrex",
+          "optional": false,
+          "where": "Patrols three side rooms",
+          "summary": "One ability, Mortal Strike; the danger is the patrol.",
+          "tank": ["Clear all trash before pulling him.", "Mortal Strike hits hard and cuts healing; use cooldowns."],
+          "healer": ["Heal through Mortal Strike."],
+          "dps": ["Nothing special once he's alone."]
+        },
+        {
+          "name": "The Questioner",
+          "optional": false,
+          "where": "Interrogation room",
+          "summary": "Rend on the tank and Drain Life; adds in his room.",
+          "tank": ["Pull his adds separately first."],
+          "healer": ["Rend bleed on the tank.", "Drain Life can be dispelled."],
+          "dps": ["Kick Drain Life.", "Quest note: don't kill him early if doing More Valuable Than Gold."]
+        },
+        {
+          "name": "Katerina the Cleaner",
+          "optional": false,
+          "where": "Maximum Security Pavilion, with two Alcaz Chaplains",
+          "summary": "Rogue: Deadly Poison on the tank and Grievous Garrote on random players.",
+          "tank": ["Deadly Poison ticks hard on you."],
+          "healer": ["Dispel Deadly Poison.", "Grievous Garrote: big hit plus a DoT until the target is above 90%; heal them first."],
+          "dps": ["CC or kill and kick the Chaplains first."]
+        },
+        {
+          "name": "Zarla Ober / Blazeroar",
+          "optional": false,
+          "where": "Maximum Security Pavilion, final boss",
+          "summary": "Fire caster who becomes a dragon at 30%.",
+          "tank": ["Phase 1: uninterruptible Fireball on you; LoS her out of Flamestrike behind a torch pillar.", "Phase 2: face Flame Breath away; Thrash is several hits at once."],
+          "healer": ["Searing Scales ticks on everyone in phase 2.", "Fear hits everyone but the tank for 4 seconds; keep the tank topped."],
+          "dps": ["Save cooldowns for phase 2 and burn Blazeroar."]
+        }
+      ],
+      "notable_loot": [
+        "Tidesong Wand (wand) - casters",
+        "Alcaz Willcrusher (2H mace) - Overseer Wrex",
+        "Fingerbreaker Stamp (trinket) - The Questioner",
+        "Zarla's Snack Pouch (trinket) - Zarla Ober",
+        "Katerina's Shanker (dagger) - rogues"
+      ],
+      "quests": [
+        "A Bit of Wet Work / The Secret Prison - Sully McCleary, Dustwallow (Alliance; starts with Our Man in Theramore, Mathias Shaw)",
+        "The Dragon's Journal - Archmage Lan'dalock, Dalaran (Alliance)",
+        "Blood Red Bandanas / A Little Payback / No Orc Left Behind - Sergeant Ulka, Dustwallow (Horde; starts with The Missing Kor'kron, Eitrigg)",
+        "The Man in the Iron Chains -> More Valuable than Gold - Mason Connery, inside (both)"
+      ],
+      "sources": [
+        "https://www.method.gg/wow-forever/dungeons/alcaz-prison",
+        "https://space4games.com/en/games-en/wow-forever-dungeons/",
+        "https://senseos.gg/guides/wow-forever/dungeons-and-raids/",
+        "https://www.wowhead.com/forever/blue-tracker/news/us/explore-the-new-dungeons-of-world-of-warcraft-forever-world-of-warcraft-blizzard-24301455"
+      ],
+      "confidence": "medium - one detailed guide (Method, 19 Nov) with clear boss mechanics; route order follows the guide's boss order. A hotfix made Zarla Ober drop loot."
+    },
+    {
+      "id": "blackmaw-hold",
+      "name": "Blackmaw Hold",
+      "kind": "dungeon",
+      "new_in_forever": true,
+      "levels": "55-60",
+      "min_level": 55,
+      "group_size": 5,
+      "zone": "Azshara",
+      "entrance": "Northern Azshara, just west of Timbermaw Hold, behind a long-sealed gate. Alliance fly to Talrendis Point, Horde to Valormok, then head north-east.",
+      "faction_notes": "Same quest chain for both factions with different givers (Mathrengyl Bearwalker in Darnassus vs Nara Wildmane in Thunder Bluff; Archmage Timear vs Muln Earthfury). Two quests need Neutral with Timbermaw Hold.",
+      "theme": "Furbolg - Corruption - Demons",
+      "summary": "The Blackmaw furbolg city, fighting a demonic corruption spreading through its groves and tunnels. Long run with fears, demon casters, exploding mobs and several gimmick bosses; also leads to the Barrow Deeps raid.",
+      "length": "long, multiple areas (outside, Grotto, Grove, Elder's area, Burrow, Magic area), 7 bosses plus 4 rares, 50-70 minutes",
+      "keys_attunement": null,
+      "route": [
+        "Outside near the entrance: Impaan the Imprisoner. Kill his three imps first.",
+        "Outdoors: Bonesnout the Unbroken patrols; kill the four Legashi Ritualists in the area to strip Profane Bulwark before he reaches you.",
+        "Festering Grotto: Withermaw (fear plus maggots).",
+        "Clear the non-elite Blackmaw Devotees in Elder Shaman Bloodmane's room, then pull him.",
+        "Clawbert and the Blackmaw Behemoth.",
+        "Talk to Elder Bramblesnap to start the Unbound Spirit event.",
+        "Final boss Varrox Bleakhoof; tank near the room edge.",
+        "Rares that may be up: Moontouched Wanderer, Tunnelweb Matriarch (stealthed), Mopes, Gortek the Apprentice."
+      ],
+      "tank_quick": [
+        "Blackmaw Champion: Terrifying Roar (5-second AoE fear) and Slam (2-second stun on you); pull away from other packs if no fear protection.",
+        "Bloated Grizzly explodes on death (Corpse Explosion); everyone else leaves melee before it dies.",
+        "Legashi Plaguebringer spawns Festering Swarmers; pick them up before DPS do.",
+        "Swarming Imp packs: Soulburst on death hits everyone in 30 yards; don't let them all die at once.",
+        "Bloodmane's two Feral Spirits: grab both before AoE starts.",
+        "Varrox: tank at the room edge so the Crimson Wrest target has room to run."
+      ],
+      "group_quick": [
+        "Bring fear answers: Tremor Totem, Fear Ward.",
+        "Kick Legashi Summoner Fear and Plaguebringer Shadow Bolt.",
+        "Dispel Moonfire (magic), Poisoned Shot (poison), Dark Plague (disease).",
+        "Kick Bestial Roar / Thunder Roar on the Behemoth.",
+        "Varrox: when pulled by Crimson Wrest, you have about 1.5 seconds to move before you explode."
+      ],
+      "trash": {
+        "priority": [
+          "Legashi Summoner - interruptible 6-second Fear",
+          "Blackmaw Champion - AoE fear and tank stun",
+          "Legashi Plaguebringer - adds and big Shadow Bolts"
+        ],
+        "kick": [
+          "Fear (Legashi Summoner) - 6-second fear into other packs",
+          "Shadow Bolt (Legashi Plaguebringer) - hits hard"
+        ],
+        "dispel": [
+          "Poisoned Shot (Blackmaw Headhunter) - poison",
+          "Moonfire (Depraved Owlbeast) - magic, 12-second DoT",
+          "Dark Plague (Festering Swarmer) - disease, 90 seconds",
+          "Corpse Explosion (Bloated Grizzly) - disease, 30 seconds",
+          "Shadow Word: Pain (Legashi Summoner) - magic"
+        ],
+        "danger": [
+          "Bloated Grizzly death explosion",
+          "Large Swarming Imp packs killed all at once with AoE",
+          "Depraved Owlbeast Moonfire: very high damage, keep everyone topped",
+          "Bonesnout's patrol before his shield stacks are removed"
+        ]
+      },
+      "bosses": [
+        {
+          "name": "Impaan the Imprisoner",
+          "optional": false,
+          "where": "Outdoors near the entrance",
+          "summary": "Imps!! summons three imps that give him 99% damage reduction.",
+          "tank": ["Take his Imp-named Shadowbolts (e.g. Impalpable Shadowbolt)."],
+          "healer": ["Keep the tank up through Shadowbolts."],
+          "dps": ["Kill the imps first.", "Kick as many Shadowbolts as you can."]
+        },
+        {
+          "name": "Bonesnout the Unbroken",
+          "optional": false,
+          "where": "Outdoors, patrols",
+          "summary": "Starts with 4 stacks of Profane Bulwark (100% damage reduction); each Legashi Ritualist killed removes one.",
+          "tank": ["Trample is heavy melee; Stomp stuns everyone for 2 seconds."],
+          "healer": ["Stay out of melee."],
+          "dps": ["Kill all four Ritualists before engaging.", "Ranged stay out of melee."]
+        },
+        {
+          "name": "Withermaw",
+          "optional": false,
+          "where": "Festering Grotto",
+          "summary": "Fear, maggot adds and a heavy tank hit.",
+          "tank": ["Defensive for Maul."],
+          "healer": ["Intimidating Roar fears everyone for 8 seconds; fear-ward the healer first.", "Tank first after each fear."],
+          "dps": ["AoE Flesh Maggots from Writhing Mass as they come in."]
+        },
+        {
+          "name": "Elder Shaman Bloodmane",
+          "optional": false,
+          "where": "Elder's area, after clearing Blackmaw Devotees",
+          "summary": "Feral Spirits, Purge and Chain Lightning.",
+          "tank": ["Pick up both Feral Spirits at the pull."],
+          "healer": ["Purge stuns and strips a buff."],
+          "dps": ["Hold AoE until the tank has the spirits.", "Kick Chain Lightning and spread out."]
+        },
+        {
+          "name": "Clawbert and Blackmaw Behemoth",
+          "optional": false,
+          "where": "Burrow area",
+          "summary": "Two phases; the Behemoth eats Clawbert and powers up.",
+          "tank": ["Hold the Behemoth in place; Whirlwind hits harder in phase 2."],
+          "healer": ["Phase 2 Thunder Roar stuns everyone for 3 seconds if not kicked."],
+          "dps": ["Kill Clawbert first (Lightning Bolt).", "Kick Bestial Roar, then Thunder Roar.", "Leave melee during Whirlwind."]
+        },
+        {
+          "name": "Unbound Spirit",
+          "optional": false,
+          "where": "Magic area, started by talking to Elder Bramblesnap",
+          "summary": "Phase 1 kill three Profane Totems; phase 2 burn the boss.",
+          "tank": ["Pick up Ethereal adds before they reach Bramblesnap or others."],
+          "healer": ["Fire Nova pulses on the group in phase 1."],
+          "dps": ["Only the totem Bramblesnap channels on can be hit; focus it.", "Phase 2: kick Fireball and burn."]
+        },
+        {
+          "name": "Varrox Bleakhoof",
+          "optional": false,
+          "where": "Final boss",
+          "summary": "Nightmare Detonation plus Crimson Wrest pulls a player in, then they explode.",
+          "tank": ["Tank at the room edge."],
+          "healer": ["Top everyone before Shadow Bolt Volley."],
+          "dps": ["After Crimson Wrest, move away within about 1.5 seconds; leave the pool.", "Kick Fear and Shadow Bolt Volley."]
+        },
+        {
+          "name": "Moontouched Wanderer",
+          "optional": true,
+          "where": "Rare",
+          "summary": "Moonfire (magic DoT) and Enrage.",
+          "tank": ["Cooldown when it enrages."],
+          "healer": ["Dispel Moonfire."],
+          "dps": ["Straightforward."]
+        },
+        {
+          "name": "Tunnelweb Matriarch",
+          "optional": true,
+          "where": "Rare, stealthed",
+          "summary": "Needs stealth detection to find; Web and poison.",
+          "tank": ["Web roots for 10 seconds."],
+          "healer": ["Dispel the 30-second poison."],
+          "dps": ["Use stealth detection to find her."]
+        },
+        {
+          "name": "Mopes",
+          "optional": true,
+          "where": "Rare imp",
+          "summary": "Only ability: Shadow Bolt.",
+          "tank": ["Easy."],
+          "healer": ["Easy."],
+          "dps": ["Kick Shadow Bolt."]
+        },
+        {
+          "name": "Gortek the Apprentice",
+          "optional": true,
+          "where": "Rare",
+          "summary": "Lightning Bolt and Earth Shock.",
+          "tank": ["Earth Shock mostly hits you."],
+          "healer": ["Easy."],
+          "dps": ["Kick Lightning Bolt."]
+        }
+      ],
+      "notable_loot": [],
+      "quests": [
+        "Get to the Roots of It - Mathrengyl Bearwalker, Darnassus (Alliance) / Nara Wildmane, Thunder Bluff (Horde); starts from Beneath Nordrassil",
+        "Blackmaw Magic - Archmage Timear, Dalaran (Alliance) / Muln Earthfury, Mulgore (Horde)",
+        "Claws that Rend, Tusks that Gore - Ogtinc, Azshara",
+        "Blackmaw Pouches - Ekkal, Azshara",
+        "The Twin Bears - Lorekeeper Nok, Azshara (needs Neutral with Timbermaw)",
+        "Blackmaw Reclamation - Gatekeeper Rageroar, Azshara (needs Neutral with Timbermaw)"
+      ],
+      "sources": [
+        "https://www.method.gg/wow-forever/dungeons/blackmaw-hold",
+        "https://space4games.com/en/games-en/wow-forever-dungeons/",
+        "https://senseos.gg/guides/wow-forever/dungeons-and-raids/",
+        "https://www.wowhead.com/forever/blue-tracker/news/us/explore-the-new-dungeons-of-world-of-warcraft-forever-world-of-warcraft-blizzard-24301455"
+      ],
+      "confidence": "medium - Method (21 Nov) gives full boss and trash mechanics, but no loot table and no written route; boss order and area names are Method's order and map labels."
+    },
+    {
+      "id": "shapers-terrace",
+      "name": "Shaper's Terrace",
+      "kind": "dungeon",
+      "new_in_forever": true,
+      "levels": "58-60",
+      "min_level": 58,
+      "group_size": 5,
+      "zone": "Un'Goro Crater",
+      "entrance": "On a hill in northern Un'Goro overlooking Marshal's Refuge, at 48.1, 6.1.",
+      "faction_notes": "Horde quests from Mulgore and the Undercity Apothecarium; Alliance quests from Curator Thorius in Ironforge, plus an Alliance-only quest item inside near the entrance.",
+      "theme": "Titan - Crystals - Dinosaurs",
+      "summary": "An open, crater-shaped titan facility full of stronger Un'Goro beasts and elementals. You collect Power Crystals and feed four Archival Panels to summon bosses and unlock the final boss; ten bosses exist but only five are required.",
+      "length": "long, open crater with a clockwise loop, 10 bosses (5 required); mounts allowed inside",
+      "keys_attunement": "Inside: insert 15 Power Crystals of each color (Red, Blue, Green, Yellow) into the matching Archival Panel. Each panel summons a boss; all four unlock the Titan Panel on the Pillar of Assimilation, which summons Nanaya.",
+      "route": [
+        "Jump from the ledge into the pond. Alliance pick up Digestible Research at the abandoned camp.",
+        "Go west under the crater edge past dinosaur packs and up the mountain path (fire elementals). Red Archival Panel at the top summons Cinder.",
+        "Back in the crater, clear packs near Titanosaur's central road patrol and kill him. The Blue Archival Panel is behind the left of two waterfalls to the north and summons Snowtalon; pull it out of the cave.",
+        "East along the main road and up the dirt path past raptors: Tor'Rel and Izha'Rel patrol here. The Green Archival Panel behind a mountain gate summons Vitrix (skip the fight; inserting crystals is enough).",
+        "Note the side passage east to the Pillar of Assimilation; come back later.",
+        "Follow the dirt path around the east side to the Direhorn Matriarch.",
+        "Squeeze between the edge and a small lake (don't fall off). Thunderhoof is west of the south rim.",
+        "Tar pits with the Achromatic Crystal; Seeping Slimes drop Seeping Slime Essence for the Horde quest.",
+        "South of the Achromatic Crystal is Venomridge; the Yellow Archival Panel right behind it summons Bolt.",
+        "Return to the Pillar, clear the Stone Guardians at its entrance, and use the Titan Panel to summon Nanaya."
+      ],
+      "tank_quick": [
+        "Open crater: watch for patrolling bosses (Titanosaur, Tor'Rel and Izha'Rel) and clear around them first.",
+        "Pull Snowtalon out of the Blue panel cave before fighting.",
+        "Face the Direhorn Matriarch so nobody is behind her (tail AoE); she charges random players.",
+        "Tor'Rel and Izha'Rel summon Ravasaur Stalkers at low health; be ready to grab them.",
+        "Vitrix can wipe the group; skip it.",
+        "Every crystal you need means more trash; plan pulls around gathering."
+      ],
+      "group_quick": [
+        "Carry 15 crystals of a color before going to that panel.",
+        "Tremor Totem trivializes Titanosaur's fear; Poison Cleansing Totem trivializes Venomridge.",
+        "Fire resistance for Cinder, nature resistance or kicks for Thunderhoof.",
+        "Spread for Bolt's Chain Lightning."
+      ],
+      "trash": {
+        "priority": [],
+        "kick": [],
+        "dispel": [],
+        "danger": [
+          "Fire elementals on the western mountain path near Cinder",
+          "Patrolling bosses on the central road and eastern dirt path",
+          "Stone Guardians at the Pillar of Assimilation entrance",
+          "Falling off the edge near the small lake on the east side"
+        ]
+      },
+      "bosses": [
+        {
+          "name": "Cinder",
+          "optional": false,
+          "where": "Red Archival Panel, top of the western mountain path",
+          "summary": "Fire boss summoned at the Red panel.",
+          "tank": ["Clear the fire elementals first.", "Fire resistance (e.g. Fire Resistance Aura) helps."],
+          "healer": ["Fire damage; resistance buffs help."],
+          "dps": ["No detailed mechanics published."]
+        },
+        {
+          "name": "Titanosaur",
+          "optional": true,
+          "where": "Patrols the central road",
+          "summary": "Big dinosaur that periodically fears the party.",
+          "tank": ["Clear adds from the area first."],
+          "healer": ["Tremor Totem makes it easy."],
+          "dps": ["No other mechanics published."]
+        },
+        {
+          "name": "Snowtalon",
+          "optional": false,
+          "where": "Blue Archival Panel, behind the left waterfall to the north",
+          "summary": "Frost boss with Frost Nova and Cone of Cold.",
+          "tank": ["Pull it out of the panel cave.", "Keep it facing away from the group."],
+          "healer": ["Frost Nova roots players near it."],
+          "dps": ["Stay out of its front (Cone of Cold)."]
+        },
+        {
+          "name": "Tor'Rel and Izha'Rel",
+          "optional": true,
+          "where": "Patrol the eastern dirt path",
+          "summary": "Fire and ice pair that summons Ravasaur Stalkers at low health.",
+          "tank": ["Pick up the Ravasaur Stalkers."],
+          "healer": ["No special mechanics published."],
+          "dps": ["Kill Tor'Rel (fire) first; Izha'Rel has Frost Armor."]
+        },
+        {
+          "name": "Vitrix",
+          "optional": true,
+          "where": "Green Archival Panel, behind a mountain gate",
+          "summary": "Can one-shot the party; guides say skip it, crystals alone progress the dungeon.",
+          "tank": ["Skip. Poison Shock was changed by hotfix; no tested strategy yet."],
+          "healer": ["Skip."],
+          "dps": ["Skip."]
+        },
+        {
+          "name": "Direhorn Matriarch",
+          "optional": true,
+          "where": "East side dirt path",
+          "summary": "Tail AoE behind her and charges on random players.",
+          "tank": ["Clear her adds first."],
+          "healer": ["Stand beside her, not behind."],
+          "dps": ["Group up at her side, never behind."]
+        },
+        {
+          "name": "Thunderhoof",
+          "optional": true,
+          "where": "West of the south rim",
+          "summary": "Lightning caster.",
+          "tank": ["Nature resistance helps if kicks are short."],
+          "healer": ["Nature damage."],
+          "dps": ["Interrupt its lightning casts."]
+        },
+        {
+          "name": "Venomridge",
+          "optional": true,
+          "where": "South of the Achromatic Crystal, guarding the Yellow panel",
+          "summary": "Periodic party-wide poison.",
+          "tank": ["Simple."],
+          "healer": ["Poison Cleansing Totem trivializes it; otherwise dispel or heal through."],
+          "dps": ["No other mechanics published."]
+        },
+        {
+          "name": "Bolt",
+          "optional": false,
+          "where": "Yellow Archival Panel, behind Venomridge",
+          "summary": "Instant Chain Lightning on random players.",
+          "tank": ["Simple."],
+          "healer": ["Spread out."],
+          "dps": ["Ranged spread so lightning can't jump."]
+        },
+        {
+          "name": "Nanaya",
+          "optional": false,
+          "where": "Pillar of Assimilation, summoned at the Titan Panel",
+          "summary": "Final boss who Energizes from the crystals and changes damage type and abilities.",
+          "tank": ["Occasional AoE stun around her."],
+          "healer": ["Blue energize adds Blizzard, Yellow adds Chain Lightning."],
+          "dps": ["Mechanics are not very dangerous; move out of Blizzard, spread for Chain Lightning."]
+        }
+      ],
+      "notable_loot": [],
+      "quests": [
+        "Mapping the Way Forward / Panic at the Digsite - Curator Thorius, Hall of Explorers, Ironforge (Alliance)",
+        "Digestible Research - Partially Digested Journal inside near the entrance (Alliance)",
+        "Crystalline Elements - Mayena Earthseeker, Sunwatcher Plateau, Mulgore (Horde)",
+        "Essence of Seeping Slimes - Chemist Fuely, Undercity Apothecarium (Horde)",
+        "The Dark Crystal - Master Apothecary Faranell, Undercity Apothecarium (Horde)"
+      ],
+      "sources": [
+        "https://www.warcrafttavern.com/forever/guides/shapers-terrace/",
+        "https://space4games.com/en/games-en/wow-forever-dungeons/",
+        "https://senseos.gg/guides/wow-forever/dungeons-and-raids/",
+        "https://www.wowhead.com/forever/blue-tracker/news/us/explore-the-new-dungeons-of-world-of-warcraft-forever-world-of-warcraft-blizzard-24301455"
+      ],
+      "confidence": "low - only Warcraft Tavern has a route and short boss notes (no date, partly preliminary); Method lists the dungeon without a guide. Which five bosses are 'required' is not stated; Vitrix is marked optional because guides say inserting the Green crystals is enough. Boss abilities are thin and Vitrix has no strategy."
+    }
+  ],
+  "notes": [
+    "Two sets of level ranges are in circulation. 'levels' uses Blizzard's recommended range (29 Oct 2026 dungeon post). The in-game Dungeon Finder ranges (Method, Warcraft Tavern, space4games) run about 2 levels higher at the top: Hall of Thanes 13-20, Ruins of Lordaeron 15-22, Excavation Site 26-33, City of Dalaran 28-35, Drowned City 35-42, Krol'dok 40-47, Alcaz 48-55, Blackmaw 55-60, Shaper's Terrace 58-60. min_level is the lower bound of the Dungeon Finder range.",
+    "Excavation Site: Blizzard's post says 24-29, but the Dungeon Finder shows 26-33 and senseos (updated 28 Nov) says 26-31, so 26-31 is used. Its quests are level 24. Method's Dalaran page also gives two ranges (26-33 in the text, 28-35 in its stats box).",
+    "Krol'dok Stronghold was first announced as 40-55; Blizzard corrected it to 40-45.",
+    "Since 20 Nov 2026 each dungeon can be entered at most 5 times per hour (was 10).",
+    "Hotfixes found but not fully detailed: 19 Nov change to the Shade of the Archmage's opening (Dalaran); 16 Nov Captain Dreadrise can be stunned and his Abyssal Bubble can't block/dodge/parry; 13 Nov Drowned City trash respawn raised from 1 to 2 hours; 9 Nov Cinder now spawns from the Archival Panel and Vitrix, Snowtalon and Cinder drop loot; a Vitrix Poison Shock change; Zarla Ober now drops loot. A Drowned City rare 'Pyromancer' Braxton appears in hotfix notes but in no guide.",
+    "Name conflicts: Hall of Thanes last boss appears as both Durgen Dirgehammer and Dirgen Durgehammer (Method uses both). Dalaran's Mana Elemental boss is called Arcanic Enigma in quests and guides. space4games lists extra bosses not in Method (Lordaeron Captain in Ruins of Lordaeron, Mana Wraith in Dalaran), likely trash or beta names. One space4games caption calls Excavation Site 'Sunken Dig Site'.",
+    "Blackmaw Hold is a 5-player dungeon; the Barrow Deeps raid entrance is inside or next to it, which is why one site calls it a raid. Don't confuse it with Timbermaw Hold.",
+    "Wowhead, Icy Veins, mobalytics and gameslantern Forever pages returned 403 or empty shells to the fetcher. Content comes mainly from method.gg (14-21 Nov 2026), warcrafttavern.com, senseos.gg, space4games.com and Blizzard posts via the Wowhead blue tracker. Kick and dispel lists are thin where guides didn't specify them; nothing was invented to fill gaps.",
+    "No loot tables were found for Blackmaw Hold or Shaper's Terrace."
+  ]
+}

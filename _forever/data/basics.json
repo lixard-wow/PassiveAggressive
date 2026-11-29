@@ -1,0 +1,233 @@
+{
+  "researched": "2026-11-29",
+  "tank_classes": [
+    {
+      "class": "Warrior",
+      "can_tank": true,
+      "core_tools": [
+        "Defensive Stance. Its threat bonus was raised from 30% to 80% in the Nov 3 beta notes.",
+        "Taunt for single targets. Improved Taunt is now baseline.",
+        "Challenging Shout is the AoE taunt.",
+        "Thunder Clap works in Defensive Stance. It has a 6 second cooldown and scales with Attack Power.",
+        "Keep Demoralizing Shout up. In Forever it puts some threat on every target it hits.",
+        "Sunder Armor and Rend tag the enemy to you instantly.",
+        "Shield Slam, Revenge and Cleave. Cleave is a Rage dump.",
+        "Victory Rush is baseline at level 20. It heals 10% of max health after a kill."
+      ],
+      "cooldowns": [
+        "Shield Wall has a 15 minute cooldown and no longer shares one with Recklessness or Retaliation. Improved Shield Wall cuts that cooldown by a lot.",
+        "Last Stand.",
+        "Retaliation (Battle Stance only, 15 minute cooldown).",
+        "Racials: Dwarf Stoneform. Orc has a magic-damage defensive."
+      ],
+      "leveling_notes": [
+        "Wear mail before level 40 and plate after.",
+        "Blacksmithing has leveling gear patterns. Dungeons are a good gear source.",
+        "Vanguard (16-point talent) lets you Charge from Defensive Stance."
+      ],
+      "forever_changes": [
+        "You want a shield in Forever. Defiance now needs a shield to add threat, and Bastion adds damage while a shield is equipped.",
+        "Defiance gives 7/13/20% threat (was 5/10/15%).",
+        "Shield Specialization blocks can give 5 Rage. Master of Defense gives 5 Rage on dodge or parry with a shield.",
+        "Rage from taking damage ignores armor and absorbs, so Power Word: Shield no longer costs you Rage.",
+        "Classic-style talent trees, with new talents like Bastion, Focused Rage, Master of Defense and Vanguard.",
+        "Every race can be a Warrior."
+      ]
+    },
+    {
+      "class": "Paladin",
+      "can_tank": true,
+      "core_tools": [
+        "Righteous Fury: trainable at level 10, +33% threat plus 90% extra threat from Holy damage (Nov 3 beta notes).",
+        "Taunt: with Seal of Fury active, Judgement taunts the target. It has a 10 yard range, versus 5 yards for Taunt and Growl.",
+        "Swift Judgement (16-point talent, 1 minute cooldown) finishes Judgement's cooldown at once. Use it if a taunt is resisted.",
+        "Consecration is baseline at level 20. It hits the first 4 enemies hard and others very little.",
+        "Holy Strike is a baseline Holy melee attack. Iron Creed adds threat to it.",
+        "Holy Shield for block, and Reckoning for extra attacks."
+      ],
+      "cooldowns": [
+        "Templar's Bulwark (21-point talent, 5 minute cooldown): absorbs damage equal to 100% of max health for 8 seconds. It causes Forbearance.",
+        "Divine Shield, Divine Protection and Blessing of Protection also cause Forbearance and drop you from the threat table.",
+        "Lay on Hands, Blessing of Sacrifice, Divine Intervention (wipe protection).",
+        "Sacred Duty shortens the Divine Shield, Divine Protection and Templar's Bulwark cooldowns."
+      ],
+      "leveling_notes": [
+        "Level 20 opener from wow.gg: Seal of Fury, Judgement, Holy Strike, Consecration.",
+        "Wear mail before level 40 and plate after. Blacksmithing helps early.",
+        "Blocks restore mana through Shield Specialization (4% per block, once every 3 seconds as of Oct 16)."
+      ],
+      "forever_changes": [
+        "Paladins now have a real taunt (Seal of Fury Judgement).",
+        "Seals are not used up by Judgement. Blessings last longer than in Classic.",
+        "Blessing of Salvation is gone. Salvation, Mass Salvation and Revoke were removed in the Nov 3 notes.",
+        "Horde can play Paladin (Undead). Alliance tank races: Human and Dwarf.",
+        "Improved Righteous Fury now reduces damage taken (3/6/9%) instead of adding threat."
+      ]
+    },
+    {
+      "class": "Druid",
+      "can_tank": true,
+      "core_tools": [
+        "Bear and Dire Bear Form threat bonus was raised to 115% to make up for Salvation's removal.",
+        "Growl is the single-target taunt. Its cooldown now matches Warrior Taunt.",
+        "Challenging Roar is the AoE taunt, on a 10 minute cooldown.",
+        "Swipe hits 3 targets and scales with Attack Power.",
+        "Lacerate is a stacking bleed with high threat. It is a Feral talent since the Nov 3 notes.",
+        "Primal Bite (16-point talent) is the core high-threat attack. Blizzard chose it instead of Mangle.",
+        "Faerie Fire works in bear at no cost (6 second cooldown) and now causes threat.",
+        "Demoralizing Roar."
+      ],
+      "cooldowns": [
+        "Frenzied Regeneration heals up to 100% of max health if you have the Rage.",
+        "Barkskin can be used in any form.",
+        "Berserk (31-point talent, 3 minute cooldown): 15 seconds, breaks and blocks Fear, and makes Primal Bite hit up to 3 targets."
+      ],
+      "leveling_notes": [
+        "Rage starts at 0 unless you have Furor, which gives 10 Rage on shifting.",
+        "Enrage now gives 10 Rage at once.",
+        "Potions and most consumables work in form, including mana potions."
+      ],
+      "forever_changes": [
+        "Thick Hide now turns Defense skill into extra armor in form, so bears want Defense gear like other tanks.",
+        "Weapon enchants, weightstones and procs work in form.",
+        "Powershifting and bear weaving are no longer viable.",
+        "Blizzard says Druids cannot snare, silence or interrupt and must rely on others."
+      ]
+    },
+    {
+      "class": "Shaman",
+      "can_tank": true,
+      "core_tools": [
+        "Rockbiter Weapon adds threat.",
+        "Keep Lightning Shield up.",
+        "Use Earth Shock on cooldown for extra threat.",
+        "Stoneskin Totem for damage reduction."
+      ],
+      "cooldowns": [
+        "No real defensive cooldown, per Warcraft Tavern."
+      ],
+      "leveling_notes": [
+        "Warcraft Tavern says Enhancement can tank early dungeons while leveling but does not scale well into late game.",
+        "No true taunt.",
+        "Anticipation and Spirit Weapons help. Spirit Weapons also adds threat.",
+        "A strong two-hander may be enough threat early. A shield adds survival but may cost too much threat."
+      ],
+      "forever_changes": [
+        "Warcraft Tavern lists Tank as an Enhancement role and calls it capable of tanking in a pinch.",
+        "Alliance can play Shaman (Dwarf)."
+      ]
+    }
+  ],
+  "threat": [
+    "Forever uses Classic-style threat. Addon pages and Classic sources describe the 110% melee and 130% ranged pull rule. Blizzard has not published Forever-specific threat docs.",
+    "The game's own threat percent is scaled so you pull at 100%. Raw meters show the 110% and 130% values.",
+    "Stance and form bonuses (beta notes): Defensive Stance +80%, Bear and Dire Bear Form +115%, Righteous Fury +33% plus 90% extra on Holy damage.",
+    "Blessing of Salvation does not exist in Forever. DPS must watch their own threat.",
+    "There is no built-in threat meter. You can see a threat number in the mob tooltip.",
+    "The built-in damage meter is under Gameplay options.",
+    "ForeverThreat is a popular threat meter addon on CurseForge (/ft to toggle, /ft o for options). Others: Forever: Threat (Plates & Bar), ForeverMeter, Forever Simple Threat.",
+    "Consecration and Thunder Clap only hit hard on 4 targets. Blizzard does not want tanks holding huge packs.",
+    "Some Forever threat drops: Hunter Disengage, Retribution two-handed talent, Priest Silence Resolve."
+  ],
+  "systems": [
+    "There is no auto Dungeon Finder. The Looking For Group tool lists groups but does not match you or teleport you.",
+    "LFG listings have a playstyle: Learning, Relaxed, Competitive or Carry Offered. You can also set a voice chat mode.",
+    "Meeting Stones cannot summon. Walk to the entrance or use a Warlock's Ritual of Summoning with two other party members present.",
+    "You can reset a dungeon 5 times per hour. After that you are locked out until the hour passes.",
+    "To reset, everyone leaves, then the leader right-clicks the character frame.",
+    "There are no Heroic or Mythic dungeons. Each dungeon has one difficulty.",
+    "Forever has 9 new dungeons plus all Classic dungeons. Level 60 new ones: Blackmaw Hold (55-60, North Azshara) and Shaper's Terrace (58-60, Un'Goro).",
+    "Every item that drops in a dungeon unlocks its transmog for every eligible looter.",
+    "Dungeon items may roll stats tied to a class, spec, zone or enemy type.",
+    "Tarnished Undermine Real is a dungeon currency for extra rewards.",
+    "Spelunker challenges (Novice, Experienced, Master) give 1 Legacy Point each. Progress is account-wide.",
+    "Most dungeon XP comes from one-time dungeon quests. Kill XP was tuned several times in November.",
+    "Since Nov 14, kills give no XP to the group if a member is more than 12 levels above the enemies.",
+    "Leaving a group early gives a short quitter debuff (40 seconds, Nov 3 notes)."
+  ],
+  "tank_tips": [
+    "Pull packs yourself so you build threat before DPS start.",
+    "Open on the skull with your strongest single-target threat, then tab to other targets.",
+    "Thunder Clap, Consecration and Swipe only cover a few targets. CC or kill order matters on big packs.",
+    "Warriors: keep Demoralizing Shout and Thunder Clap up.",
+    "Paladins: turn on Righteous Fury before the pull. Save Swift Judgement for a resisted taunt.",
+    "Paladin bubbles drop you from the threat table. Plan who picks up the mob.",
+    "Bears: Faerie Fire is a free ranged pull and causes threat.",
+    "Wait for the healer's mana. Drinking is common between pulls.",
+    "Druid tanks cannot interrupt. Ask the group to cover casters."
+  ],
+  "marking": [
+    {"mark": "Skull", "meaning": "Kill first."},
+    {"mark": "Cross (X)", "meaning": "Kill second."},
+    {"mark": "Moon", "meaning": "Mage Polymorph."},
+    {"mark": "Circle", "meaning": "Rogue Sap."},
+    {"mark": "Diamond", "meaning": "Warlock Banish, Seduce or Fear."},
+    {"mark": "Square", "meaning": "Hunter Frost Trap."},
+    {"mark": "Star", "meaning": "Priest Shackle Undead."},
+    {"mark": "Triangle", "meaning": "Druid Hibernate."}
+  ],
+  "group_tips": {
+    "healer": [
+      "Tell the tank when you need to drink.",
+      "Healing makes threat. Let the tank build threat before big heals.",
+      "Holy Binding's Flash Heal part makes no threat (Priest talent)."
+    ],
+    "dps": [
+      "Attack the skull first, then the X.",
+      "There is no Salvation in Forever. Use a threat meter or watch the tooltip.",
+      "Let the tank pull and hit a few times before you open up.",
+      "Do not break crowd control on marked targets.",
+      "Druid tanks cannot interrupt. Cover the casters."
+    ]
+  },
+  "consumables": [
+    "Flask of the Titans: +1200 max health. Use level 50. Lasts 2 hours and stays through death.",
+    "Flask of Chromatic Resistance: +25 all resistances for magic-heavy fights.",
+    "Elixir of the Phalanx: +400 max health and +500 armor (level 55).",
+    "Elixir of Greater Fortitude: +400 max health. Do not stack with Phalanx.",
+    "Elixir of Greater Defense: +450 armor. Same stat as Phalanx, so use one.",
+    "Elixir of Brute Force: +18 Strength and Stamina. Major Troll's Blood Elixir for health regen.",
+    "Greater Stoneshield Potion: +2000 armor for 2 minutes.",
+    "Free Action Potion, Living Action Potion, Limited Invulnerability Potion, Major Healing Potion.",
+    "Greater protection potions absorb one magic school.",
+    "Mighty Rage Potion for Warriors. Rage potions and Thistle Tea now work for Druids too.",
+    "Food: Savory Turtle Stew (+20 Stamina), Spider Sausage (+15 Stamina). Buff food also gives 5% bonus kill XP.",
+    "Leatherworking armor kits: Core Armor Kit, Wild Leather Armor Kit, Rugged Armor Kit.",
+    "Tank enchants listed: Cloak Superior Defense, Bracer Superior Deflection or Superior Stamina, Chest Major Stamina, Shield Excellent Stamina, Gloves Threat (+2%).",
+    "All potions share one cooldown."
+  ],
+  "sources": [
+    "https://worldofwarcraft.blizzard.com/news/24302099",
+    "https://worldofwarcraft.blizzard.com/news/24301514",
+    "https://worldofwarcraft.blizzard.com/news/24301515",
+    "https://us.forums.blizzard.com/en/wow/t/wow-forever-beta-development-notes/2360696",
+    "https://www.warcrafttavern.com/forever/guides/classes/",
+    "https://www.warcrafttavern.com/forever/guides/protection-paladin/",
+    "https://www.warcrafttavern.com/forever/guides/protection-warrior/",
+    "https://www.warcrafttavern.com/forever/guides/feral-druid/",
+    "https://www.warcrafttavern.com/forever/guides/enhancement-shaman/",
+    "https://www.warcrafttavern.com/forever/guides/dungeons/",
+    "https://www.warcrafttavern.com/forever/news/no-group-finder-or-summoning-stones-in-wow-forever/",
+    "https://www.warcrafttavern.com/forever/news/dungeon-kill-experience-changed-again-in-wow-forever/",
+    "https://wow.gg/guides/wow-forever-protection-paladin",
+    "https://www.method.gg/wow-forever/list-of-all-consumables-and-enchants-in-wow-forever",
+    "https://rankedboost.com/world-of-warcraft/forever/buffs/consumables/",
+    "https://www.curseforge.com/wow/addons/foreverthreat-threat-meter-for-wow-forever",
+    "https://mein-mmo.de/en/wow-forever-addons-the-10-most-important-mods-and-how-to-install-them,1593699/6/",
+    "https://www.destructoid.com/how-to-reset-talents-in-wow-forever-explained-respec-cost-when-to-dual-spec/"
+  ],
+  "notes": [
+    "Most class numbers come from beta notes (last full update Nov 3). Live values may differ.",
+    "Righteous Fury Holy threat changed several times in beta (90% to 60% to 90%). The Nov 3 notes say 33% plus 90% Holy.",
+    "Lacerate was baseline at 42 in Blizzard's Druid deep dive but became a Feral talent in the Nov 3 notes.",
+    "Warcraft Tavern says Feral Charge works as an interrupt in bear. Blizzard's deep dive says Druids cannot interrupt. Not resolved.",
+    "The 110%/130% pull rule is not confirmed by Blizzard for Forever. It comes from addon pages and Classic sources.",
+    "The 5 resets per hour limit is from Warcraft Tavern. MassivelyOP called it a player report.",
+    "Method says flasks and elixirs stack. Rankedboost agrees and says there are no Battle or Guardian slots. Both are beta-era guides.",
+    "Default loot rules (group loot or need/greed), hearthstone cooldown and raid lockouts were not found.",
+    "A Warcraft Tavern editor said '(10)' in the dungeon list means 10-player dungeons. Not confirmed elsewhere.",
+    "ForeverThreat author name (Loyftwa) was not checked. CurseForge blocks fetches.",
+    "Tank tier lists disagree. Some rank Paladin first, others Warrior. Left out on purpose.",
+    "Wowhead, Icy Veins, Mobalytics and MassivelyOP pages returned 403 and were not read directly."
+  ]
+}

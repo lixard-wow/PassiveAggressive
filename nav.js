@@ -13,6 +13,7 @@
     '      <li><a href="raids.html" data-page="raids">Mythic+</a></li>',
     '      <li style="display:none"><a href="raid.html" data-page="raid">Raid</a></li>',
     '      <li><a href="guides.html" data-page="guides">Guides</a></li>',
+    '      <li><a href="forever.html" data-page="forever">Forever</a></li>',
     '      <li style="display:none"><a href="news.html" data-page="news">News</a></li>',
     '      <li><a href="about.html" data-page="about">About</a></li>',
     '      <li><a href="rules.html" data-page="rules">Rules</a></li>',
@@ -28,6 +29,7 @@
     '    <li><a href="raids.html" data-page="raids">Mythic+</a></li>',
     '    <li style="display:none"><a href="raid.html" data-page="raid">Raid</a></li>',
     '    <li><a href="guides.html" data-page="guides">Guides</a></li>',
+    '    <li><a href="forever.html" data-page="forever">Forever</a></li>',
     '    <li style="display:none"><a href="news.html" data-page="news">News</a></li>',
     '    <li><a href="about.html" data-page="about">About</a></li>',
     '    <li><a href="rules.html" data-page="rules">Rules</a></li>',
@@ -42,6 +44,7 @@
   // Highlight the active page link
   var page = location.pathname.split('/').pop().replace('.html', '') || 'index';
   if (page.startsWith('mplus-') || page.startsWith('raid-')) page = 'guides';
+  if (page.startsWith('forever-')) page = 'forever';
   document.querySelectorAll('#navbar [data-page]').forEach(function(a) {
     if (a.dataset.page === page) { a.classList.add('nav-active'); a.setAttribute('aria-current', 'page'); }
   });

@@ -1,0 +1,271 @@
+{
+  "researched": "2026-11-29",
+  "instances": [
+    {
+      "id": "barrow-deeps",
+      "name": "Barrow Deeps",
+      "kind": "raid",
+      "new_in_forever": true,
+      "levels": "60",
+      "min_level": 60,
+      "group_size": 10,
+      "zone": "Mount Hyjal",
+      "entrance": "Blizzard says the entrances connect through Mount Hyjal, Winterspring and the Blackmaw Hold dungeon. No source gives coordinates, and Blizzard has not said whether each entrance leads to a different wing.",
+      "faction_notes": null,
+      "theme": "Night Elf - Prison - Barrow Dens",
+      "summary": "A Forever-only 10-player raid in the old night elf prison under Mount Hyjal that held Illidan Stormrage for 10,000 years, now cracked open. Blizzard lists 8 bosses and says there are several paths through areas with different themes. It opens December 9, 2026. No boss mechanics are public yet.",
+      "length": "medium: 8 bosses. Blizzard mentions multiple paths, but the wing split and boss order are not confirmed.",
+      "keys_attunement": "None. Warcraft Tavern says the developers hinted at 'some extra steps' to 'get the full experience', but no attunement is required to enter.",
+      "route": [
+        "Enter from Mount Hyjal, Winterspring or through Blackmaw Hold. Blizzard has not said whether the entrances lead to different sections.",
+        "The listed boss order below follows the Legacy Challenge list as Method, Warcraft Tavern and gamingcy print it. It is the order the bosses are listed in, not a confirmed kill order.",
+        "Deepscar Matriarch (listed 1st).",
+        "Khalith the Dreadspinner (listed 2nd).",
+        "Amethrax (listed 3rd).",
+        "Ravus and Darlissa (listed 4th). This is a two-boss encounter, so expect a two-tank split.",
+        "Elder Tangleclaw (listed 5th).",
+        "Well of Sorrow (listed 6th).",
+        "Del'lynar Songwood (listed 7th).",
+        "Sonya Darkhallow (listed 8th). Method and Warcraft Wiki call her the final boss.",
+        "Trash between bosses: no source describes trash packs or patrols yet. Fill this in after the first clear on December 9."
+      ],
+      "tank_quick": [
+        "Plan 2 tanks. gamingcy suggests 2 tanks, 2-3 healers and 5 DPS.",
+        "Ravus and Darlissa is a two-boss encounter. Expect a split or a swap, but the mechanics are not public.",
+        "Blessing of Salvation is removed in Forever. Tank threat was raised to compensate on November 3: Defensive Stance 80%, Bear/Dire Bear 115%, Righteous Fury 33% plus 90% extra Holy threat. DPS still need to give you a head start.",
+        "Blizzard said on November 3 that it raised the health of higher-level creatures to make room for the class damage buffs. Expect longer trash pulls than in Classic.",
+        "No public boss abilities. Treat the first week as progression: one tank calls pulls, and the other watches for adds.",
+        "The Skyborne Attuned/Charged buffs are removed when you enter a raid, so don't count on them."
+      ],
+      "group_quick": [
+        "Opens December 9, 2026, at level 60, with a weekly reset and one difficulty.",
+        "No attunement.",
+        "Boss mechanics are unknown before launch. Bring consumables and expect wipes in week 1.",
+        "Don't use any guide that gives exact abilities before December 9. The sources say those would be guesses."
+      ],
+      "trash": {
+        "priority": [],
+        "kick": [],
+        "dispel": [],
+        "danger": ["Unknown. No source has trash data yet."]
+      },
+      "bosses": [
+        {"name": "Deepscar Matriarch", "optional": false, "where": "Listed first. Location not public.", "summary": "Abilities not public yet.", "tank": ["No ability data yet."], "healer": ["No ability data yet."], "dps": ["No ability data yet."]},
+        {"name": "Khalith the Dreadspinner", "optional": false, "where": "Listed second. Location not public.", "summary": "Abilities not public yet. The name suggests a spider; Blizzard Watch's corrupted-druid idea is a guess.", "tank": ["No ability data yet."], "healer": ["No ability data yet."], "dps": ["No ability data yet."]},
+        {"name": "Amethrax", "optional": false, "where": "Listed third. Location not public.", "summary": "Abilities not public yet.", "tank": ["No ability data yet."], "healer": ["No ability data yet."], "dps": ["No ability data yet."]},
+        {"name": "Ravus and Darlissa", "optional": false, "where": "Listed fourth. Location not public.", "summary": "Two-boss encounter. Abilities not public yet.", "tank": ["Expect each tank to take one boss. Not confirmed."], "healer": ["No ability data yet."], "dps": ["No ability data yet."]},
+        {"name": "Elder Tangleclaw", "optional": false, "where": "Listed fifth. Location not public.", "summary": "Abilities not public yet. Warcraft Tavern says the Barrow Deeps houses the Druids of the Claw.", "tank": ["No ability data yet."], "healer": ["No ability data yet."], "dps": ["No ability data yet."]},
+        {"name": "Well of Sorrow", "optional": false, "where": "Listed sixth. Location not public.", "summary": "Abilities not public yet. Blizzard Watch guesses it is a fight against your own shadows or memories, but that is speculation.", "tank": ["No ability data yet."], "healer": ["No ability data yet."], "dps": ["No ability data yet."]},
+        {"name": "Del'lynar Songwood", "optional": false, "where": "Listed seventh. Location not public.", "summary": "Abilities not public yet.", "tank": ["No ability data yet."], "healer": ["No ability data yet."], "dps": ["No ability data yet."]},
+        {"name": "Sonya Darkhallow", "optional": false, "where": "Final boss according to Method and Warcraft Wiki.", "summary": "End boss. Abilities not public yet.", "tank": ["No ability data yet."], "healer": ["No ability data yet."], "dps": ["No ability data yet."]}
+      ],
+      "notable_loot": [],
+      "quests": [],
+      "sources": [
+        "https://worldofwarcraft.blizzard.com/news/24303009",
+        "https://www.method.gg/wow-forever/wow-forever-raids-a-look-at-barrow-deeps-hyjal-summit-and-onyxias-lair",
+        "https://www.warcrafttavern.com/forever/guides/raids/",
+        "https://gamingcy.com/blog/wow-forever-raids-and-dungeons",
+        "https://senseos.gg/guides/wow-forever/dungeons-and-raids/",
+        "https://warcraft.wiki.gg/wiki/Barrow_Deeps_(instance)",
+        "https://blizzardwatch.com/2026/09/14/raid-bosses-world-warcraft-forever/",
+        "https://us.forums.blizzard.com/en/wow/t/2360696"
+      ],
+      "confidence": "low: size, location, entrances, boss count and names are confirmed (Blizzard plus the in-game Legacy Challenge list), but no boss abilities, trash or kill order were public on 2026-11-29. senseos.gg found no trace of it in beta or launch data."
+    },
+    {
+      "id": "hyjal-summit",
+      "name": "Hyjal Summit",
+      "kind": "raid",
+      "new_in_forever": true,
+      "levels": "60",
+      "min_level": 60,
+      "group_size": 20,
+      "zone": "Mount Hyjal",
+      "entrance": "At the summit of Mount Hyjal near the World Tree Nordrassil. Mount Hyjal is a level 60 zone reached from Winterspring through Darkwhisper Gorge (gamingcy). No coordinates are published.",
+      "faction_notes": null,
+      "theme": "Night Elf - World Tree - Fel Scars",
+      "summary": "A new Forever-only 20-player raid with 13 bosses. It is set after Archimonde's death, and it is NOT the TBC Battle for Mount Hyjal: Rage Winterchill, Anetheron, Kaz'rogal, Azgalor and Archimonde are not in it. It opens with an ancient guardian, then branches above and below ground before the routes come together for the final fights.",
+      "length": "long: 13 bosses. Branching paths let the raid leader choose the order. Method guesses it may take two nights early on (speculation).",
+      "keys_attunement": "None. The developers hinted at optional 'extra steps' to get the full experience. The Guardians of Hyjal reputation in the zone unlocks crafted tier patterns (gamingcy).",
+      "route": [
+        "Start at the summit near Nordrassil. Blizzard says the first boss is an 'ancient guardian'. No source confirms which named boss that is.",
+        "After the opener, the raid branches into several routes through ruins above and below ground. The raid leader picks the order.",
+        "Bosses listed in no confirmed order (Blizzard Watch's Legacy Challenge list): Bandalar, Ancient of Decay, Time-Lost Battalion, Sylvestris Dusksong, Old Gloomlurker, Gharalis the Abyssal, Kathris the Haunted, Anara Chillwind, Elder Minderel, Tracker Stillwind, Council of Thorns.",
+        "Routes come together for the final encounters.",
+        "Final boss: Method says The Wild King. Warcraft Wiki says Nythus the Dreambound. This is unresolved, so expect one of these two as the last fight.",
+        "Trash between bosses: no source describes it yet. Warcraft Tavern expects strong fel-corruption themes. Map the route after the first clear."
+      ],
+      "tank_quick": [
+        "No published comp for 20-player. Settle tank count after the first clear.",
+        "Council of Thorns is a council fight, so expect several bosses at once and multiple tanks. Mechanics not public.",
+        "Time-Lost Battalion sounds like a multi-add encounter, but nothing is confirmed.",
+        "Blessing of Salvation is removed in Forever. Tank threat modifiers were raised on November 3, but DPS still need to wait for the first few GCDs.",
+        "Creature health was raised on November 3 to match class buffs, so trash takes longer than Classic numbers suggest.",
+        "Don't use TBC Hyjal guides. The bosses and mechanics are new."
+      ],
+      "group_quick": [
+        "Opens December 9, 2026, at level 60, with a weekly reset and one difficulty.",
+        "No attunement.",
+        "It is not the TBC Hyjal raid, and no old strategy applies.",
+        "Boss mechanics were not public on 2026-11-29. Plan for progression nights."
+      ],
+      "trash": {
+        "priority": [],
+        "kick": [],
+        "dispel": [],
+        "danger": ["Unknown. No source has trash data yet."]
+      },
+      "bosses": [
+        {"name": "Bandalar", "optional": false, "where": "Unknown. Possibly the 'ancient guardian' opener (unconfirmed).", "summary": "Abilities not public yet.", "tank": ["No ability data yet."], "healer": ["No ability data yet."], "dps": ["No ability data yet."]},
+        {"name": "Ancient of Decay", "optional": false, "where": "Unknown. The name fits the 'ancient guardian' opener, but that is not confirmed.", "summary": "Abilities not public yet.", "tank": ["No ability data yet."], "healer": ["No ability data yet."], "dps": ["No ability data yet."]},
+        {"name": "Time-Lost Battalion", "optional": false, "where": "Unknown.", "summary": "Abilities not public yet.", "tank": ["No ability data yet."], "healer": ["No ability data yet."], "dps": ["No ability data yet."]},
+        {"name": "Sylvestris Dusksong", "optional": false, "where": "Unknown.", "summary": "Abilities not public yet.", "tank": ["No ability data yet."], "healer": ["No ability data yet."], "dps": ["No ability data yet."]},
+        {"name": "Old Gloomlurker", "optional": false, "where": "Unknown.", "summary": "Abilities not public yet.", "tank": ["No ability data yet."], "healer": ["No ability data yet."], "dps": ["No ability data yet."]},
+        {"name": "Gharalis the Abyssal", "optional": false, "where": "Unknown.", "summary": "Abilities not public yet.", "tank": ["No ability data yet."], "healer": ["No ability data yet."], "dps": ["No ability data yet."]},
+        {"name": "Kathris the Haunted", "optional": false, "where": "Unknown.", "summary": "Abilities not public yet.", "tank": ["No ability data yet."], "healer": ["No ability data yet."], "dps": ["No ability data yet."]},
+        {"name": "Anara Chillwind", "optional": false, "where": "Unknown.", "summary": "Abilities not public yet.", "tank": ["No ability data yet."], "healer": ["No ability data yet."], "dps": ["No ability data yet."]},
+        {"name": "Elder Minderel", "optional": false, "where": "Unknown.", "summary": "Abilities not public yet. Warcraft Tavern spells it 'Minderei'; most sources use 'Minderel'.", "tank": ["No ability data yet."], "healer": ["No ability data yet."], "dps": ["No ability data yet."]},
+        {"name": "Tracker Stillwind", "optional": false, "where": "Unknown.", "summary": "Abilities not public yet.", "tank": ["No ability data yet."], "healer": ["No ability data yet."], "dps": ["No ability data yet."]},
+        {"name": "Council of Thorns", "optional": false, "where": "Unknown.", "summary": "Council encounter. Abilities not public yet.", "tank": ["Expect more than one tank. Not confirmed."], "healer": ["No ability data yet."], "dps": ["No ability data yet."]},
+        {"name": "Nythus the Dreambound", "optional": false, "where": "Warcraft Wiki lists Nythus as the end boss. Method disagrees.", "summary": "Possibly the final boss. Abilities not public yet. Warcraft Tavern spells it 'Dreadbound'.", "tank": ["No ability data yet."], "healer": ["No ability data yet."], "dps": ["No ability data yet."]},
+        {"name": "The Wild King", "optional": false, "where": "Method lists The Wild King as the final boss. Warcraft Wiki disagrees.", "summary": "Possibly the final boss. Abilities not public yet. The Wild King also appears in the Mount Hyjal zone story.", "tank": ["No ability data yet."], "healer": ["No ability data yet."], "dps": ["No ability data yet."]}
+      ],
+      "notable_loot": [],
+      "quests": [],
+      "sources": [
+        "https://worldofwarcraft.blizzard.com/news/24303009",
+        "https://www.method.gg/wow-forever/wow-forever-raids-a-look-at-barrow-deeps-hyjal-summit-and-onyxias-lair",
+        "https://www.warcrafttavern.com/forever/guides/raids/",
+        "https://gamingcy.com/blog/wow-forever-raids-and-dungeons",
+        "https://senseos.gg/guides/wow-forever/dungeons-and-raids/",
+        "https://warcraft.wiki.gg/wiki/Hyjal_Summit_(instance)",
+        "https://blizzardwatch.com/2026/09/14/raid-bosses-world-warcraft-forever/",
+        "https://kami-labs.fr/en/sommet-d-hyjal-wow-forever/"
+      ],
+      "confidence": "low: size, location, 13 boss names, the branching layout and that it is a new raid (not TBC Hyjal) are confirmed, but no boss abilities, opener identity, kill order or trash were public. The final boss is disputed between sources."
+    },
+    {
+      "id": "onyxias-lair",
+      "name": "Onyxia's Lair",
+      "kind": "raid",
+      "new_in_forever": false,
+      "levels": "60",
+      "min_level": 60,
+      "group_size": 40,
+      "zone": "Dustwallow Marsh",
+      "entrance": "Wyrmbog in southern Dustwallow Marsh, as in Classic. Theramore is the nearest Alliance flight path and Brackenwall Village the nearest Horde one.",
+      "faction_notes": "The attunement chains differ: Alliance starts with Helendis Riverhorn (Burning Steppes), Horde with Warlord Goretooth (Kargath, Badlands).",
+      "theme": "Black Dragon - Lava Cave - Fire",
+      "summary": "The returning Classic one-boss 40-player raid. Blizzard says it is the same three-phase fight with plenty of fire, and its attunement is 'nearly the same as Classic'. Rewards will likely change, but no Forever loot table is published.",
+      "length": "short: a tunnel with Onyxian Warders, then one boss.",
+      "keys_attunement": "Drakefire Amulet. Every raider needs it in their bags; it doesn't have to be equipped. It is per character, not account-wide at launch. Both chains need Blackrock Depths and Upper Blackrock Spire, and both end with Blood of the Black Dragon Champion from General Drakkisath (UBRS). Alliance: Dragonkin Menace (Helendis Riverhorn) > The True Masters chain > Marshal Windsor / Jail Break! (BRD) > Stormwind steps > The Dragon's Eye > Drakefire Amulet. Horde: Blood and Thunder (Warlord Goretooth) > Eitrigg / Thrall > What the Wind Carries > The Champion of the Horde (Rexxar, Desolace) > Myranda > The Test of Skulls x4 for Emberstrife (Scryer, Somnus, Chronalis, Axtroz) > Drakkisath > back to Rexxar. Step counts differ between sources (Blizzard: Alliance 10, Horde 12; gamingcy: 8 and 7).",
+      "route": [
+        "Enter the tunnel. Whelp eggs along the tunnel hatch if you walk too close, so keep to the middle.",
+        "Pull the Onyxian Warders (4 in the Classic layout) one or two at a time. Melee wait for Fire Nova before engaging.",
+        "Enter the main chamber. Onyxia rests in the middle with whelp caves on both sides.",
+        "Raid split (Classic standard): odd groups left, even groups right. A whelp team (often groups 7-8: a warrior, a mage, 1-2 healers) covers the caves.",
+        "Phase 1 (100-65%): the tank pulls and turns her so only the tank is in front. Raid on the flanks.",
+        "Phase 2 (65-40%): she flies. Ranged burn her, everyone spreads, and the whelp teams kill the whelps.",
+        "Phase 3 (40-0%): she lands. Rebuild threat, survive Bellowing Roar fears and Eruption, and reposition her after each fear.",
+        "Warders respawn during the fight (Classic). The off-tank picks them up."
+      ],
+      "tank_quick": [
+        "Main tank: face Onyxia away from the raid, with her back toward a wall. Only you stand in front of her (Flame Breath, Cleave).",
+        "Knock Away throws you back and cuts your threat by 25%. Wing Buffet knocks back but doesn't cut threat. Run back in fast.",
+        "She can't be taunted with targeted taunts (Classic note). Build threat early and make DPS wait.",
+        "Phase 3 landing: threat from Phase 2 is a mess (her Fireball wipes its target's threat). DPS stop near 40% until you have her.",
+        "Bellowing Roar fears you too: use Fear Ward, Berserker Rage or Tremor Totem. Re-face her after every fear.",
+        "Off-tanks: collect whelps and Warders that spawn. Keep whelps off the healers.",
+        "Blessing of Salvation is removed in Forever. Your threat modifiers are higher, but DPS can't hide behind Salvation.",
+        "Bring fire resistance. Blizzard recommends it, and the Drakefire Amulet gives +15 fire resistance in Classic."
+      ],
+      "group_quick": [
+        "The Drakefire Amulet must be in your bags.",
+        "Stack fire resistance (Blizzard's own advice).",
+        "Deep Breath in Phase 2: when she takes a deep breath, get out of her flight line to the sides at once.",
+        "Stay on her flanks. Her head cleaves and breathes, and her tail sweeps you into the whelp caves.",
+        "Running too far from her teleports you back next to her (Classic).",
+        "Top off health before Bellowing Roar, because no one can heal while feared."
+      ],
+      "trash": {
+        "priority": ["Onyxian Warder - the only trash. Kill them before the boss; extras respawn during the fight."],
+        "kick": [],
+        "dispel": [],
+        "danger": ["Fire Nova (Onyxian Warder) - big fire AoE. Melee wait for the cast before running in.", "Whelp eggs in the tunnel - walking near them hatches whelps."]
+      },
+      "bosses": [
+        {
+          "name": "Onyxia",
+          "optional": false,
+          "where": "Main chamber at the end of the tunnel",
+          "summary": "Three-phase fire dragon: ground, air with Deep Breath and whelps, then ground with fears and lava.",
+          "tank": [
+            "P1: hold her facing away. Flame Breath (wide cone), Cleave and Knock Away (-25% threat) are all aimed at you.",
+            "P2: off-tanks pick up whelp waves from both caves and any Onyxian Warders.",
+            "P3: regain her before DPS restart. Use a fear counter for Bellowing Roar and re-face her after each fear.",
+            "Wear fire resistance gear if Flame Breath damage is too high."
+          ],
+          "healer": [
+            "Stay on the flanks, out of the breath cone and tail.",
+            "P2: Fireball hits a random target and splashes nearby players. Spread out and heal through it.",
+            "P3: Eruption lava and the fear stop healing. Top everyone off before Bellowing Roar, which comes every 10-30 s.",
+            "Assign a healer or two to the whelp team and one to the Warder tank."
+          ],
+          "dps": [
+            "P1: wait for threat, stay on the flanks and never stand behind her (Tail Sweep).",
+            "P2: ranged burn her to 40% and stop to AoE whelp packs. Watch for Deep Breath and run sideways.",
+            "Stop DPS just above 40% until the tank has her in P3. Feign Death and Feint are for this moment.",
+            "Melee: avoid the Fire Nova from respawning Warders."
+          ]
+        }
+      ],
+      "notable_loot": [
+        "Head of Onyxia - quest item for the Rallying Cry of the Dragonslayer buff (Classic; Forever version not confirmed)",
+        "Tier 2 helms - all classes (Classic; method.gg says Forever rewards will likely change considerably)",
+        "Deathbringer - melee DPS (Classic)",
+        "Vis'kag the Bloodletter - rogues and warriors (Classic)",
+        "Mature Black Dragon Sinew - hunters, for the quiver quest (Classic)"
+      ],
+      "quests": [
+        "Drakefire Amulet chain (Alliance) - Helendis Riverhorn, Burning Steppes",
+        "Drakefire Amulet chain (Horde) - Warlord Goretooth, Kargath (Badlands)",
+        "Victory for the Alliance / Horde - turn in Head of Onyxia (Classic; not confirmed for Forever)"
+      ],
+      "sources": [
+        "https://worldofwarcraft.blizzard.com/news/24303009",
+        "https://www.method.gg/wow-forever/wow-forever-raids-a-look-at-barrow-deeps-hyjal-summit-and-onyxias-lair",
+        "https://www.warcrafttavern.com/forever/guides/raids/",
+        "https://www.warcrafttavern.com/forever/news/onyxias-lair-raid-will-still-require-attunement-in-wow-forever/",
+        "https://www.warcrafttavern.com/wow-classic/guides/onyxias-lair/",
+        "https://warcraft.wiki.gg/wiki/Onyxia_(tactics)",
+        "https://gamingcy.com/blog/wow-forever-raids-and-dungeons",
+        "https://senseos.gg/guides/wow-forever/dungeons-and-raids/",
+        "https://us.forums.blizzard.com/en/wow/t/2360696"
+      ],
+      "confidence": "medium: Blizzard confirms size, location, the attunement and 'same three-phase fight', but all mechanics here come from Classic 40-man guides (Warcraft Tavern Classic). No Forever-specific tuning, loot table or ability changes were published by 2026-11-29. Loot is the Classic table."
+    }
+  ],
+  "schedule": [
+    {"raid": "Barrow Deeps", "size": "10", "opens": "2026-12-09", "notes": "New raid. 8 bosses, no attunement, weekly reset (Blizzard)."},
+    {"raid": "Hyjal Summit", "size": "20", "opens": "2026-12-09", "notes": "New raid. 13 bosses, branching layout, no attunement, weekly reset (Blizzard). Not the TBC Hyjal raid."},
+    {"raid": "Onyxia's Lair", "size": "40", "opens": "2026-12-09", "notes": "Returning Classic raid with 1 boss. Needs the Drakefire Amulet. Weekly reset."},
+    {"raid": "Unnamed new 10-player raid", "size": "10", "opens": "Spring 2027 (no date; Blizzard Watch guesses early March)", "notes": "From Blizzard's roadmap. Comes with 2 new dungeons, a new area, a legendary questline and a PvP season refresh."},
+    {"raid": "Unnamed new 20-player raid", "size": "20", "opens": "Spring 2027 (no date)", "notes": "From Blizzard's roadmap, in the same update as the 10-player raid. Tim Jones: every tier will have a 10-player and a 20-player raid."},
+    {"raid": "Revamped 'iconic' Classic raid (not named)", "size": "unknown", "opens": "Summer 2027 (no date; Blizzard Watch guesses late May or June)", "notes": "Blizzard has not said which Classic raid it is."},
+    {"raid": "Unnamed new raid", "size": "unknown", "opens": "Summer 2027 (no date)", "notes": "From Blizzard's roadmap, alongside the revamped raid."},
+    {"raid": "Naxxramas", "size": "40", "opens": "not announced", "notes": "Listed by one guide but not on Blizzard's roadmap. gamingcy says it is not on the roadmap, and kami-labs says it is not confirmed for Forever."},
+    {"raid": "Scarlet Enclave", "size": "unknown", "opens": "not announced", "notes": "Warcraft Tavern calls it 'confirmed as a future planned raid'. No Blizzard source found for this, so treat it as unverified."}
+  ],
+  "notes": [
+    "No boss abilities or strategies for Barrow Deeps or Hyjal Summit were public on 2026-11-29. senseos.gg says neither raid was in the beta or launch game data it checked. All 21 boss names come from the in-game Legacy Challenge list (Blizzard Watch) and wikis. Re-check after December 9.",
+    "Hyjal Summit is a new Forever raid set after Archimonde's death. It does NOT reuse Rage Winterchill, Anetheron, Kaz'rogal, Azgalor or Archimonde.",
+    "Hyjal Summit final boss is disputed: Method says The Wild King, Warcraft Wiki says Nythus the Dreambound. Spelling also varies (Minderel/Minderei, Dreambound/Dreadbound, Sylvestris/Sylvesteris).",
+    "Barrow Deeps size: Blizzard and most sources say 10. Warcraft Wiki's intro says 20 and pcgames.de says 40; both look like errors.",
+    "The Onyxia mechanics are from Classic 40-man guides. Blizzard only says it is the same three-phase fight and that the attunement is 'nearly the same as Classic'. Method expects the rewards to change considerably. The amulet is per character at launch.",
+    "The Drakefire Amulet chain step count differs: Blizzard says Alliance 10 and Horde 12, gamingcy says 8 and 7. Use Blizzard's numbers.",
+    "Forever-wide tank changes (Blizzard development notes, November 3): Blessing of Salvation removed; Defensive Stance threat 80% and Defiance 7/13/20%; Bear/Dire Bear 115%; Righteous Fury 33% plus 90% extra Holy threat, trainable at level 10; higher-level creature health raised. Blizzard does not plan big tuning changes before the raids open.",
+    "Upper Blackrock Spire exists for the Onyxia attunement, but its size and whether it counts as a raid are not stated.",
+    "Wowhead and Icy Veins Forever raid pages could not be read (JS-rendered or 403). Mobalytics and gameslantern also returned 403."
+  ]
+}

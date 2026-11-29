@@ -1,0 +1,661 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+  <meta name="description" content="WoW Forever dungeon and raid guides: routes, tank quick reference, trash and boss notes for every dungeon from Ragefire Chasm to Shaper&#x27;s Terrace, plus the Forever raids." />
+  <meta property="og:type" content="website" />
+  <meta property="og:url" content="https://passiveaggressive.us/forever.html" />
+  <meta property="og:title" content="WoW Forever – Dungeons &amp; Raids – PassiveAggressive" />
+  <meta property="og:description" content="WoW Forever dungeon and raid guides: routes, tank quick reference, trash and boss notes for every dungeon from Ragefire Chasm to Shaper&#x27;s Terrace, plus the Forever raids." />
+  <meta property="og:image" content="https://passiveaggressive.us/logo.png" />
+  <meta name="twitter:card" content="summary" />
+  <meta name="twitter:title" content="WoW Forever – Dungeons &amp; Raids – PassiveAggressive" />
+  <meta name="twitter:description" content="WoW Forever dungeon and raid guides: routes, tank quick reference, trash and boss notes for every dungeon from Ragefire Chasm to Shaper&#x27;s Terrace, plus the Forever raids." />
+  <meta name="twitter:image" content="https://passiveaggressive.us/logo.png" />
+  <title>WoW Forever – Dungeons &amp; Raids – PassiveAggressive</title>
+  <link rel="icon" type="image/png" sizes="32x32" href="favicon.png" />
+  <link rel="shortcut icon" href="favicon.png" />
+  <style>html,body{background:#0a0a0f;color:#ccc}</style>
+  <link rel="stylesheet" href="styles.css" />
+  <link rel="stylesheet" href="forever.css" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;700;900&family=Open+Sans:wght@300;400;600&display=swap" rel="stylesheet" />
+
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-L6P9NYS2P5"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('js', new Date());
+    gtag('config', 'G-L6P9NYS2P5');
+  </script>
+</head>
+<body>
+
+  <script src="nav.js"></script>
+
+  <header class="fv-hero">
+    <img src="img/forever/banner.svg" alt="" class="fv-hero-bg" />
+    <div class="container fv-hero-inner">
+      <span class="season-badge fv-badge">WoW Forever</span>
+      <h1>Forever Dungeons &amp; Raids</h1>
+      <p>Routes, a tank quick reference and boss-by-boss notes for every Forever dungeon and raid. Tanks start with the blue box on each page. Everyone else has role cards under each boss.</p>
+    </div>
+  </header>
+
+  <section class="guide-hub-section fv-hub">
+    <div class="container">
+      <div class="guide-tab-bar">
+        <span class="guide-tab-btn active" data-tab="dungeons">Dungeons</span>
+        <span class="guide-tab-sep">|</span>
+        <span class="guide-tab-btn" data-tab="raids">Raids</span>
+        <span class="guide-tab-sep">|</span>
+        <span class="guide-tab-btn" data-tab="sheet">Tank Sheet</span>
+        <span class="guide-tab-sep">|</span>
+        <span class="guide-tab-btn" data-tab="basics">Basics</span>
+      </div>
+
+      <div class="guide-tab-panel" id="guide-panel-dungeons">
+        <div class="guide-section-label">Levels 10–29</div><div class="guide-grid">
+        <a class="guide-card" href="forever-hall-of-thanes.html">
+          <div class="guide-card-art fv-art" style="background-image:url('img/forever/hall-of-thanes.svg')">
+            <div class="guide-card-art-text">Hall of Thanes<br>Dwarf · Tombs<br>Dun Morogh</div>
+            <div class="guide-card-art-label">Lv 13–18</div>
+          </div>
+          <div class="guide-card-info">
+            <h3>Hall of Thanes</h3>
+            <p>4 Bosses &bull; The sealed tomb of the dwarven kings under Ironforge, invaded by Dark Iron dwarves and haunted by restless spirits. Short and linear, but most trash are level 15-16 elites, so fresh level 13 groups feel it.</p>
+            <div class="guide-card-tags"><span class="tag tag-live">New in Forever</span><span class="tag tag-farm">Lv 13–18</span></div>
+          </div>
+        </a>
+        <a class="guide-card" href="forever-ragefire-chasm.html">
+          <div class="guide-card-art fv-art" style="background-image:url('img/forever/ragefire-chasm.svg')">
+            <div class="guide-card-art-text">Ragefire Chasm<br>Lava · Troggs<br>Orgrimmar</div>
+            <div class="guide-card-art-label">Lv 13–18</div>
+          </div>
+          <div class="guide-card-info">
+            <h3>Ragefire Chasm</h3>
+            <p>4 Bosses &bull; Short lava cave under Orgrimmar held by troggs and the Searing Blade cult. Easiest dungeon in the game; the only real danger is tight caster packs and patrols in the second half.</p>
+            <div class="guide-card-tags"><span class="tag tag-return">Classic</span><span class="tag tag-farm">Lv 13–18</span></div>
+          </div>
+        </a>
+        <a class="guide-card" href="forever-ruins-of-lordaeron.html">
+          <div class="guide-card-art fv-art" style="background-image:url('img/forever/ruins-of-lordaeron.svg')">
+            <div class="guide-card-art-text">Ruins of Lordaeron<br>Undead · Ruined City<br>Tirisfal Glades</div>
+            <div class="guide-card-art-label">Lv 15–20</div>
+          </div>
+          <div class="guide-card-info">
+            <h3>Ruins of Lordaeron</h3>
+            <p>6 Bosses &bull; The Forsaken are retaking the ruined city above Undercity from the Scourge and a necromancer. Open layout with close-set ghoul packs and patrols makes overpulls the main risk.</p>
+            <div class="guide-card-tags"><span class="tag tag-live">New in Forever</span><span class="tag tag-farm">Lv 15–20</span></div>
+          </div>
+        </a>
+        <a class="guide-card" href="forever-wailing-caverns.html">
+          <div class="guide-card-art fv-art" style="background-image:url('img/forever/wailing-caverns.svg')">
+            <div class="guide-card-art-text">Wailing Caverns<br>Cave · Druids<br>The Barrens</div>
+            <div class="guide-card-art-label">Lv 15–24</div>
+          </div>
+          <div class="guide-card-info">
+            <h3>Wailing Caverns</h3>
+            <p>8 Bosses &bull; Big, winding cave of corrupted druids and deviate beasts. Long and easy to get lost in; the danger is Druids of the Fang putting healers to sleep and the Mutanus event at the end.</p>
+            <div class="guide-card-tags"><span class="tag tag-return">Classic</span><span class="tag tag-farm">Lv 15–24</span></div>
+          </div>
+        </a>
+        <a class="guide-card" href="forever-the-deadmines.html">
+          <div class="guide-card-art fv-art" style="background-image:url('img/forever/the-deadmines.svg')">
+            <div class="guide-card-art-text">The Deadmines<br>Mine · Goblins<br>Westfall</div>
+            <div class="guide-card-art-label">Lv 17–26</div>
+          </div>
+          <div class="guide-card-info">
+            <h3>The Deadmines</h3>
+            <p>8 Bosses &bull; Defias mine ending in a pirate ship in a hidden cove. Dense trash; the goblin foundry and the ship deck are where groups wipe.</p>
+            <div class="guide-card-tags"><span class="tag tag-return">Classic</span><span class="tag tag-farm">Lv 17–26</span></div>
+          </div>
+        </a>
+        <a class="guide-card" href="forever-shadowfang-keep.html">
+          <div class="guide-card-art fv-art" style="background-image:url('img/forever/shadowfang-keep.svg')">
+            <div class="guide-card-art-text">Shadowfang Keep<br>Castle · Worgen<br>Silverpine Forest</div>
+            <div class="guide-card-art-label">Lv 20–30</div>
+          </div>
+          <div class="guide-card-info">
+            <h3>Shadowfang Keep</h3>
+            <p>9 Bosses &bull; Haunted keep of Archmage Arugal and his worgen. Hard-hitting pulls, silencing ghosts and Arugal&#x27;s Void Bolts make it rough for low gear.</p>
+            <div class="guide-card-tags"><span class="tag tag-return">Classic</span><span class="tag tag-farm">Lv 20–30</span></div>
+          </div>
+        </a>
+        <a class="guide-card" href="forever-blackfathom-deeps.html">
+          <div class="guide-card-art fv-art" style="background-image:url('img/forever/blackfathom-deeps.svg')">
+            <div class="guide-card-art-text">Blackfathom Deeps<br>Sunken Temple · Naga<br>Ashenvale</div>
+            <div class="guide-card-art-label">Lv 24–32</div>
+          </div>
+          <div class="guide-card-info">
+            <h3>Blackfathom Deeps</h3>
+            <p>8 Bosses &bull; Flooded Elune temple taken by naga and the Twilight&#x27;s Hammer. Long, with underwater stretches; the brazier event before Aku&#x27;mai is the hardest part.</p>
+            <div class="guide-card-tags"><span class="tag tag-return">Classic</span><span class="tag tag-farm">Lv 24–32</span></div>
+          </div>
+        </a>
+        <a class="guide-card" href="forever-the-stockade.html">
+          <div class="guide-card-art fv-art" style="background-image:url('img/forever/the-stockade.svg')">
+            <div class="guide-card-art-text">The Stockade<br>Prison · Riot<br>Stormwind City</div>
+            <div class="guide-card-art-label">Lv 24–32</div>
+          </div>
+          <div class="guide-card-info">
+            <h3>The Stockade</h3>
+            <p>6 Bosses &bull; Short prison riot under Stormwind. Every boss comes with Defias adds and Dextren Ward fears; pulls are close together.</p>
+            <div class="guide-card-tags"><span class="tag tag-return">Classic</span><span class="tag tag-farm">Lv 24–32</span></div>
+          </div>
+        </a>
+        <a class="guide-card" href="forever-excavation-site.html">
+          <div class="guide-card-art fv-art" style="background-image:url('img/forever/excavation-site.svg')">
+            <div class="guide-card-art-text">Excavation Site: Wetlands<br>Titan · Dig Site<br>Wetlands</div>
+            <div class="guide-card-art-label">Lv 26–31</div>
+          </div>
+          <div class="guide-card-info">
+            <h3>Excavation Site: Wetlands</h3>
+            <p>4 Bosses &bull; An open dig site frozen in time, overrun by crocolisks, raptors, Dragonmaw orcs and spiders, guarded by a titan construct. Hidden raptors in the tall grass and lots of poison and disease are the threat.</p>
+            <div class="guide-card-tags"><span class="tag tag-live">New in Forever</span><span class="tag tag-farm">Lv 26–31</span></div>
+          </div>
+        </a>
+        <a class="guide-card" href="forever-city-of-dalaran.html">
+          <div class="guide-card-art fv-art" style="background-image:url('img/forever/city-of-dalaran.svg')">
+            <div class="guide-card-art-text">City of Dalaran<br>Kirin Tor · Arcane<br>Alterac Mountains</div>
+            <div class="guide-card-art-label">Lv 28–33</div>
+          </div>
+          <div class="guide-card-info">
+            <h3>City of Dalaran</h3>
+            <p>8 Bosses &bull; Dalaran&#x27;s barrier has fallen and the city is in arcane chaos, with backfiring magic and runaway constructs. Most damage is Arcane (even melee), so block does little, and mana drains punish groups without interrupts.</p>
+            <div class="guide-card-tags"><span class="tag tag-live">New in Forever</span><span class="tag tag-farm">Lv 28–33</span></div>
+          </div>
+        </a>
+        <a class="guide-card" href="forever-gnomeregan.html">
+          <div class="guide-card-art fv-art" style="background-image:url('img/forever/gnomeregan.svg')">
+            <div class="guide-card-art-text">Gnomeregan<br>Gnome City · Radiation<br>Dun Morogh</div>
+            <div class="guide-card-art-label">Lv 29–38</div>
+          </div>
+          <div class="guide-card-info">
+            <h3>Gnomeregan</h3>
+            <p>6 Bosses &bull; Irradiated gnome capital full of troggs, leper gnomes and Dark Iron agents. Long, multi-level, and easy to overpull from upper walkways.</p>
+            <div class="guide-card-tags"><span class="tag tag-return">Classic</span><span class="tag tag-farm">Lv 29–38</span></div>
+          </div>
+        </a>
+        <a class="guide-card" href="forever-razorfen-kraul.html">
+          <div class="guide-card-art fv-art" style="background-image:url('img/forever/razorfen-kraul.svg')">
+            <div class="guide-card-art-text">Razorfen Kraul<br>Thorns · Quilboar<br>The Barrens</div>
+            <div class="guide-card-art-label">Lv 29–38</div>
+          </div>
+          <div class="guide-card-info">
+            <h3>Razorfen Kraul</h3>
+            <p>8 Bosses &bull; Quilboar warren of thorny tunnels. Lots of caster CC on trash and a few very hard-hitting boss packs.</p>
+            <div class="guide-card-tags"><span class="tag tag-return">Classic</span><span class="tag tag-farm">Lv 29–38</span></div>
+          </div>
+        </a></div><div class="guide-section-label">Levels 30–49</div><div class="guide-grid">
+        <a class="guide-card" href="forever-scarlet-monastery.html">
+          <div class="guide-card-art fv-art" style="background-image:url('img/forever/scarlet-monastery.svg')">
+            <div class="guide-card-art-text">Scarlet Monastery<br>Monastery · Crusaders<br>Tirisfal Glades</div>
+            <div class="guide-card-art-label">Lv 30–46</div>
+          </div>
+          <div class="guide-card-info">
+            <h3>Scarlet Monastery</h3>
+            <p>11 Bosses &bull; Four separate wings of the Scarlet Crusade&#x27;s stronghold. Humanoid packs that run at low health and pull more packs; each wing is its own instance and run.</p>
+            <div class="guide-card-tags"><span class="tag tag-return">Classic</span><span class="tag tag-farm">Lv 30–46</span></div>
+          </div>
+        </a>
+        <a class="guide-card" href="forever-the-drowned-city.html">
+          <div class="guide-card-art fv-art" style="background-image:url('img/forever/the-drowned-city.svg')">
+            <div class="guide-card-art-text">The Drowned City<br>Troll · Sunken Ruins<br>Stranglethorn Vale</div>
+            <div class="guide-card-art-label">Lv 35–40</div>
+          </div>
+          <div class="guide-card-info">
+            <h3>The Drowned City</h3>
+            <p>8 Bosses &bull; Open-air sunken troll ruins full of undead trolls, naga and pirates, with an underwater section and a storm before the last boss. Long run with many casters, curses and diseases.</p>
+            <div class="guide-card-tags"><span class="tag tag-live">New in Forever</span><span class="tag tag-farm">Lv 35–40</span></div>
+          </div>
+        </a>
+        <a class="guide-card" href="forever-razorfen-downs.html">
+          <div class="guide-card-art fv-art" style="background-image:url('img/forever/razorfen-downs.svg')">
+            <div class="guide-card-art-text">Razorfen Downs<br>Thorns · Scourge<br>The Barrens</div>
+            <div class="guide-card-art-label">Lv 37–46</div>
+          </div>
+          <div class="guide-card-info">
+            <h3>Razorfen Downs</h3>
+            <p>6 Bosses &bull; Quilboar capital taken over by the Scourge. Undead casters with roots, freezes and diseases, plus a gong event and an escort.</p>
+            <div class="guide-card-tags"><span class="tag tag-return">Classic</span><span class="tag tag-farm">Lv 37–46</span></div>
+          </div>
+        </a>
+        <a class="guide-card" href="forever-kroldok-stronghold.html">
+          <div class="guide-card-art fv-art" style="background-image:url('img/forever/kroldok-stronghold.svg')">
+            <div class="guide-card-art-text">Krol&#x27;dok Stronghold<br>Ogre · Fortress<br>Riverglades</div>
+            <div class="guide-card-art-label">Lv 40–45</div>
+          </div>
+          <div class="guide-card-info">
+            <h3>Krol&#x27;dok Stronghold</h3>
+            <p>6 Bosses &bull; The Krol&#x27;dok ogre capital, allied with the Twilight&#x27;s Hammer, holding kidnapped prisoners. Hard-hitting ogres, mounted patrols and runners that pull extra packs.</p>
+            <div class="guide-card-tags"><span class="tag tag-live">New in Forever</span><span class="tag tag-farm">Lv 40–45</span></div>
+          </div>
+        </a>
+        <a class="guide-card" href="forever-uldaman.html">
+          <div class="guide-card-art fv-art" style="background-image:url('img/forever/uldaman.svg')">
+            <div class="guide-card-art-text">Uldaman<br>Titan Vault · Earthen<br>Badlands</div>
+            <div class="guide-card-art-label">Lv 41–51</div>
+          </div>
+          <div class="guide-card-info">
+            <h3>Uldaman</h3>
+            <p>8 Bosses &bull; A titan vault dug out by Dark Iron dwarves and troggs. Long tunnels, stone constructs that hit hard, and a long final fight against Archaedas and his waves of adds.</p>
+            <div class="guide-card-tags"><span class="tag tag-return">Classic</span><span class="tag tag-farm">Lv 41–51</span></div>
+          </div>
+        </a>
+        <a class="guide-card" href="forever-zulfarrak.html">
+          <div class="guide-card-art fv-art" style="background-image:url('img/forever/zulfarrak.svg')">
+            <div class="guide-card-art-text">Zul&#x27;Farrak<br>Sandfury Trolls · Desert<br>Tanaris</div>
+            <div class="guide-card-art-label">Lv 44–54</div>
+          </div>
+          <div class="guide-card-info">
+            <h3>Zul&#x27;Farrak</h3>
+            <p>8 Bosses &bull; An open-air Sandfury troll city. Mostly easy pulls until the stair event, where waves of trolls come down the pyramid at once.</p>
+            <div class="guide-card-tags"><span class="tag tag-return">Classic</span><span class="tag tag-farm">Lv 44–54</span></div>
+          </div>
+        </a>
+        <a class="guide-card" href="forever-maraudon.html">
+          <div class="guide-card-art fv-art" style="background-image:url('img/forever/maraudon.svg')">
+            <div class="guide-card-art-text">Maraudon<br>Earth Caverns · Centaur<br>Desolace</div>
+            <div class="guide-card-art-label">Lv 46–55</div>
+          </div>
+          <div class="guide-card-info">
+            <h3>Maraudon</h3>
+            <p>8 Bosses &bull; A huge cave system split into orange, purple and inner (Earth Song Falls) parts. Long, with big knockback golems inside and a fear on the last boss.</p>
+            <div class="guide-card-tags"><span class="tag tag-return">Classic</span><span class="tag tag-farm">Lv 46–55</span></div>
+          </div>
+        </a>
+        <a class="guide-card" href="forever-alcaz-prison.html">
+          <div class="guide-card-art fv-art" style="background-image:url('img/forever/alcaz-prison.svg')">
+            <div class="guide-card-art-text">Alcaz Prison<br>Prison · Defias<br>Dustwallow Marsh</div>
+            <div class="guide-card-art-label">Lv 48–53</div>
+          </div>
+          <div class="guide-card-info">
+            <h3>Alcaz Prison</h3>
+            <p>5 Bosses &bull; The secret island prison, where the Defias Brotherhood and Strashaz naga fight each other. Frost casters, healers and a patrol that links three rooms make pulls risky.</p>
+            <div class="guide-card-tags"><span class="tag tag-live">New in Forever</span><span class="tag tag-farm">Lv 48–53</span></div>
+          </div>
+        </a></div><div class="guide-section-label">Levels 50–60</div><div class="guide-grid">
+        <a class="guide-card" href="forever-sunken-temple.html">
+          <div class="guide-card-art fv-art" style="background-image:url('img/forever/sunken-temple.svg')">
+            <div class="guide-card-art-text">Sunken Temple (Temple of Atal&#x27;Hakkar)<br>Troll Temple · Green Dragons<br>Swamp of Sorrows</div>
+            <div class="guide-card-art-label">Lv 50–60</div>
+          </div>
+          <div class="guide-card-info">
+            <h3>Sunken Temple (Temple of Atal&#x27;Hakkar)</h3>
+            <p>6 Bosses &bull; A sunken troll temple where the Atal&#x27;ai serve Hakkar, guarded by green dragonkin. Confusing layout, six troll minibosses that open the path, and a hard last boss.</p>
+            <div class="guide-card-tags"><span class="tag tag-return">Classic</span><span class="tag tag-farm">Lv 50–60</span></div>
+          </div>
+        </a>
+        <a class="guide-card" href="forever-blackrock-depths.html">
+          <div class="guide-card-art fv-art" style="background-image:url('img/forever/blackrock-depths.svg')">
+            <div class="guide-card-art-text">Blackrock Depths<br>Dark Iron Dwarves · Fire<br>Blackrock Mountain</div>
+            <div class="guide-card-art-label">Lv 52–60</div>
+          </div>
+          <div class="guide-card-info">
+            <h3>Blackrock Depths</h3>
+            <p>14 Bosses &bull; The Dark Iron capital and the largest dungeon in the game. Many routes, many neutral areas, and dangerous fire packs; a full clear takes hours.</p>
+            <div class="guide-card-tags"><span class="tag tag-return">Classic</span><span class="tag tag-farm">Lv 52–60</span></div>
+          </div>
+        </a>
+        <a class="guide-card" href="forever-dire-maul.html">
+          <div class="guide-card-art fv-art" style="background-image:url('img/forever/dire-maul.svg')">
+            <div class="guide-card-art-text">Dire Maul<br>Highborne Ruins · Ogres<br>Feralas</div>
+            <div class="guide-card-art-label">Lv 54–60</div>
+          </div>
+          <div class="guide-card-info">
+            <h3>Dire Maul</h3>
+            <p>16 Bosses &bull; A ruined elf city split into three wings: satyr and treant East, haunted Highborne West, and the Gordok ogres of North. North can be run as a tribute run for a better chest and world buffs.</p>
+            <div class="guide-card-tags"><span class="tag tag-return">Classic</span><span class="tag tag-farm">Lv 54–60</span></div>
+          </div>
+        </a>
+        <a class="guide-card" href="forever-blackmaw-hold.html">
+          <div class="guide-card-art fv-art" style="background-image:url('img/forever/blackmaw-hold.svg')">
+            <div class="guide-card-art-text">Blackmaw Hold<br>Furbolg · Corruption<br>Azshara</div>
+            <div class="guide-card-art-label">Lv 55–60</div>
+          </div>
+          <div class="guide-card-info">
+            <h3>Blackmaw Hold</h3>
+            <p>11 Bosses &bull; The Blackmaw furbolg city, fighting a demonic corruption spreading through its groves and tunnels. Long run with fears, demon casters, exploding mobs and several gimmick bosses; also leads to the Barrow Deeps raid.</p>
+            <div class="guide-card-tags"><span class="tag tag-live">New in Forever</span><span class="tag tag-farm">Lv 55–60</span></div>
+          </div>
+        </a>
+        <a class="guide-card" href="forever-lower-blackrock-spire.html">
+          <div class="guide-card-art fv-art" style="background-image:url('img/forever/lower-blackrock-spire.svg')">
+            <div class="guide-card-art-text">Lower Blackrock Spire<br>Orcs and Ogres · Spiders<br>Blackrock Mountain</div>
+            <div class="guide-card-art-label">Lv 55–60</div>
+          </div>
+          <div class="guide-card-info">
+            <h3>Lower Blackrock Spire</h3>
+            <p>8 Bosses &bull; The lower half of the Blackrock orc fortress, full of ogres, trolls and orcs. Long, with big packs, a spider nest, and many quest bosses; also where the Seal of Ascension parts drop.</p>
+            <div class="guide-card-tags"><span class="tag tag-return">Classic</span><span class="tag tag-farm">Lv 55–60</span></div>
+          </div>
+        </a>
+        <a class="guide-card" href="forever-scholomance.html">
+          <div class="guide-card-art fv-art" style="background-image:url('img/forever/scholomance.svg')">
+            <div class="guide-card-art-text">Scholomance<br>Necromancy · Barov Family<br>Western Plaguelands</div>
+            <div class="guide-card-art-label">Lv 58–60</div>
+          </div>
+          <div class="guide-card-info">
+            <h3>Scholomance</h3>
+            <p>7 Bosses &bull; The Cult of the Damned&#x27;s necromancy school under Caer Darrow. Many rooms, Rattlegore holds the key deeper in, and Darkmaster Gandling waits after six room bosses.</p>
+            <div class="guide-card-tags"><span class="tag tag-return">Classic</span><span class="tag tag-farm">Lv 58–60</span></div>
+          </div>
+        </a>
+        <a class="guide-card" href="forever-shapers-terrace.html">
+          <div class="guide-card-art fv-art" style="background-image:url('img/forever/shapers-terrace.svg')">
+            <div class="guide-card-art-text">Shaper&#x27;s Terrace<br>Titan · Crystals<br>Un&#x27;Goro Crater</div>
+            <div class="guide-card-art-label">Lv 58–60</div>
+          </div>
+          <div class="guide-card-info">
+            <h3>Shaper&#x27;s Terrace</h3>
+            <p>10 Bosses &bull; An open, crater-shaped titan facility full of stronger Un&#x27;Goro beasts and elementals. You collect Power Crystals and feed four Archival Panels to summon bosses and unlock the final boss; ten bosses exist but only five are required.</p>
+            <div class="guide-card-tags"><span class="tag tag-live">New in Forever</span><span class="tag tag-farm">Lv 58–60</span></div>
+          </div>
+        </a>
+        <a class="guide-card" href="forever-stratholme.html">
+          <div class="guide-card-art fv-art" style="background-image:url('img/forever/stratholme.svg')">
+            <div class="guide-card-art-text">Stratholme<br>Plagued City · Scarlet Crusade<br>Eastern Plaguelands</div>
+            <div class="guide-card-art-label">Lv 58–60</div>
+          </div>
+          <div class="guide-card-info">
+            <h3>Stratholme</h3>
+            <p>11 Bosses &bull; The burned city of Stratholme, split into the Scarlet Crusade (Live) side and the Scourge (Undead) side under Baron Rivendare. Big undead packs and Scarlet casters.</p>
+            <div class="guide-card-tags"><span class="tag tag-return">Classic</span><span class="tag tag-farm">Lv 58–60</span></div>
+          </div>
+        </a>
+        <a class="guide-card" href="forever-upper-blackrock-spire.html">
+          <div class="guide-card-art fv-art" style="background-image:url('img/forever/upper-blackrock-spire.svg')">
+            <div class="guide-card-art-text">Upper Blackrock Spire<br>Black Dragonflight · Orcs<br>Blackrock Mountain</div>
+            <div class="guide-card-art-label">Lv 59–60</div>
+          </div>
+          <div class="guide-card-info">
+            <h3>Upper Blackrock Spire</h3>
+            <p>5 Bosses &bull; The upper half of the Spire, home of Rend Blackhand and General Drakkisath. Built for a full group; Blizzard fixed enemy health and damage in November to make it hard again.</p>
+            <div class="guide-card-tags"><span class="tag tag-return">Classic</span><span class="tag tag-farm">Lv 59–60</span></div>
+          </div>
+        </a></div>
+      </div>
+
+      <div class="guide-tab-panel" id="guide-panel-raids" style="display:none">
+        <div class="guide-section-label">Raid Schedule</div><div class="fv-sched"><div><strong>Barrow Deeps</strong><span>10</span><span>December 9, 2026</span><em>New raid. 8 bosses, no attunement, weekly reset (Blizzard).</em></div><div><strong>Hyjal Summit</strong><span>20</span><span>December 9, 2026</span><em>New raid. 13 bosses, branching layout, no attunement, weekly reset (Blizzard). Not the TBC Hyjal raid.</em></div><div><strong>Onyxia&#x27;s Lair</strong><span>40</span><span>December 9, 2026</span><em>Returning Classic raid with 1 boss. Needs the Drakefire Amulet. Weekly reset.</em></div><div><strong>Unnamed new 10-player raid</strong><span>10</span><span>Spring 2027 (no date; Blizzard Watch guesses early March)</span><em>From Blizzard&#x27;s roadmap. Comes with 2 new dungeons, a new area, a legendary questline and a PvP season refresh.</em></div><div><strong>Unnamed new 20-player raid</strong><span>20</span><span>Spring 2027 (no date)</span><em>From Blizzard&#x27;s roadmap, in the same update as the 10-player raid. Tim Jones: every tier will have a 10-player and a 20-player raid.</em></div><div><strong>Revamped &#x27;iconic&#x27; Classic raid (not named)</strong><span>unknown</span><span>Summer 2027 (no date; Blizzard Watch guesses late May or June)</span><em>Blizzard has not said which Classic raid it is.</em></div><div><strong>Unnamed new raid</strong><span>unknown</span><span>Summer 2027 (no date)</span><em>From Blizzard&#x27;s roadmap, alongside the revamped raid.</em></div><div><strong>Naxxramas</strong><span>40</span><span>not announced</span><em>Listed by one guide but not on Blizzard&#x27;s roadmap. gamingcy says it is not on the roadmap, and kami-labs says it is not confirmed for Forever.</em></div><div><strong>Scarlet Enclave</strong><span>unknown</span><span>not announced</span><em>Warcraft Tavern calls it &#x27;confirmed as a future planned raid&#x27;. No Blizzard source found for this, so treat it as unverified.</em></div></div><div class="guide-section-label">Raids</div><div class="guide-grid">
+        <a class="guide-card" href="forever-barrow-deeps.html">
+          <div class="guide-card-art fv-art" style="background-image:url('img/forever/barrow-deeps.svg')">
+            <div class="guide-card-art-text">Barrow Deeps<br>Night Elf · Prison<br>Mount Hyjal</div>
+            <div class="guide-card-art-label">10-man</div>
+          </div>
+          <div class="guide-card-info">
+            <h3>Barrow Deeps</h3>
+            <p>8 Bosses &bull; A Forever-only 10-player raid in the old night elf prison under Mount Hyjal that held Illidan Stormrage for 10,000 years, now cracked open. Blizzard lists 8 bosses and says there are several paths through areas with different themes. It opens December 9, 2026. No boss mechanics are public yet.</p>
+            <div class="guide-card-tags"><span class="tag tag-live">New in Forever</span><span class="tag tag-prog">10-player</span></div>
+          </div>
+        </a>
+        <a class="guide-card" href="forever-hyjal-summit.html">
+          <div class="guide-card-art fv-art" style="background-image:url('img/forever/hyjal-summit.svg')">
+            <div class="guide-card-art-text">Hyjal Summit<br>Night Elf · World Tree<br>Mount Hyjal</div>
+            <div class="guide-card-art-label">20-man</div>
+          </div>
+          <div class="guide-card-info">
+            <h3>Hyjal Summit</h3>
+            <p>13 Bosses &bull; A new Forever-only 20-player raid with 13 bosses. It is set after Archimonde&#x27;s death, and it is NOT the TBC Battle for Mount Hyjal: Rage Winterchill, Anetheron, Kaz&#x27;rogal, Azgalor and Archimonde are not in it. It opens with an ancient guardian, then branches above and below ground before the routes come together for the final fights.</p>
+            <div class="guide-card-tags"><span class="tag tag-live">New in Forever</span><span class="tag tag-prog">20-player</span></div>
+          </div>
+        </a>
+        <a class="guide-card" href="forever-onyxias-lair.html">
+          <div class="guide-card-art fv-art" style="background-image:url('img/forever/onyxias-lair.svg')">
+            <div class="guide-card-art-text">Onyxia&#x27;s Lair<br>Black Dragon · Lava Cave<br>Dustwallow Marsh</div>
+            <div class="guide-card-art-label">40-man</div>
+          </div>
+          <div class="guide-card-info">
+            <h3>Onyxia&#x27;s Lair</h3>
+            <p>1 Boss &bull; The returning Classic one-boss 40-player raid. Blizzard says it is the same three-phase fight with plenty of fire, and its attunement is &#x27;nearly the same as Classic&#x27;. Rewards will likely change, but no Forever loot table is published.</p>
+            <div class="guide-card-tags"><span class="tag tag-return">Classic</span><span class="tag tag-prog">40-player</span></div>
+          </div>
+        </a></div>
+      </div>
+
+      <div class="guide-tab-panel" id="guide-panel-sheet" style="display:none">
+        <p class="fv-sheet-intro">One line per dungeon: the three things to remember as tank. Print it or keep it on a second screen.</p>
+        <div class="fv-sheet-wrap">
+          <table class="fv-sheet">
+            <thead><tr><th>Dungeon</th><th>Levels</th><th>Bosses</th><th>Tank notes</th></tr></thead>
+            <tbody>
+            <tr>
+              <td><a href="forever-hall-of-thanes.html">Hall of Thanes</a><span class="fv-sheet-sub">Dun Morogh (Old Ironforge, beneath Ironforge)</span></td>
+              <td class="fv-nowrap">13–18</td>
+              <td>Faldrim Anvilmar, Magmatus, Plunder, Durgen Dirgehammer</td>
+              <td><ul><li>Pull Dark Iron Summoners around corners to break line of sight; they hit hard with Fireball.</li><li>Lesser Stone Golems hit hard and fast and can&#x27;t be outrun; never pull two packs with golems.</li><li>Dark Iron Engineer bombs land where you stood when the cast started; step out.</li></ul></td>
+            </tr>
+            <tr>
+              <td><a href="forever-ragefire-chasm.html">Ragefire Chasm</a><span class="fv-sheet-sub">Orgrimmar</span></td>
+              <td class="fv-nowrap">13–18</td>
+              <td>Oggleflint, Taragaman the Hungerer, Bazzalan, Jergosh the Invoker</td>
+              <td><ul><li>Searing Blade Warlocks spam Shadow Bolt and have a Voidwalker. Break line of sight so the casters walk to you.</li><li>Watch for patrols joining pulls in the lava cavern.</li><li>Ask for CC (Polymorph) on one add at Oggleflint, Jergosh and Bazzalan.</li></ul></td>
+            </tr>
+            <tr>
+              <td><a href="forever-ruins-of-lordaeron.html">Ruins of Lordaeron</a><span class="fv-sheet-sub">Tirisfal Glades</span></td>
+              <td class="fv-nowrap">15–20</td>
+              <td>Witherfang, The Baron, The Abandoned, Bjork, Rath&#x27;mael</td>
+              <td><ul><li>Ghoul packs (3-4) sit close together; pull slowly and back off. Kill Ragged Ghoul first.</li><li>Living Monstrosity hits hard; never pull it with other trash.</li><li>Flesh Golem patrols the Overlook and knocks back; keep your back to a wall.</li></ul></td>
+            </tr>
+            <tr>
+              <td><a href="forever-wailing-caverns.html">Wailing Caverns</a><span class="fv-sheet-sub">The Barrens</span></td>
+              <td class="fv-nowrap">15–24</td>
+              <td>Lady Anacondra, Lord Cobrahn, Lord Pythas, Lord Serpentis</td>
+              <td><ul><li>Druid of the Fang: one at a time. Ask for CC on any second druid; two Sleeps at once can wipe the group.</li><li>The four Lords all cast Sleep or Druid&#x27;s Slumber on anyone, including you. Have a melee ready to interrupt.</li><li>Lord Pythas is a multi-elite pull: two druids and a Shambler. CC a druid.</li></ul></td>
+            </tr>
+            <tr>
+              <td><a href="forever-the-deadmines.html">The Deadmines</a><span class="fv-sheet-sub">Westfall</span></td>
+              <td class="fv-nowrap">17–26</td>
+              <td>Rhahk&#x27;Zor, Sneed&#x27;s Shredder / Sneed, Gilnid, Mr. Smite, Captain Greenskin, Edwin VanCleef</td>
+              <td><ul><li>Goblin Engineers and Craftsmen cast Summon Remote-Controlled Golem. Stun the cast, or kill the goblin and the golem despawns.</li><li>Clear the whole lumber room before Sneed&#x27;s Shredder; Terrify sends people into leftover goblins.</li><li>Defias Squallshapers Frost Nova; patrolling ones can catch you out of position on the ship.</li></ul></td>
+            </tr>
+            <tr>
+              <td><a href="forever-shadowfang-keep.html">Shadowfang Keep</a><span class="fv-sheet-sub">Silverpine Forest</span></td>
+              <td class="fv-nowrap">20–30</td>
+              <td>Rethilgore, Razorclaw the Butcher, Baron Silverlaine, Commander Springvale, Odo the Blindwatcher, Fenrus the Devourer, Wolf Master Nandos, Archmage Arugal</td>
+              <td><ul><li>Fel Steed and Shadow Chargers hit very hard and always pull together; ask for Polymorph and a pet on one.</li><li>Wailing Guardsmen silence everyone within 5 yards (Screams of the Past). Tank them away from casters.</li><li>Moonwalkers go magic-immune; physical damage only during Anti-Magic Shield.</li></ul></td>
+            </tr>
+            <tr>
+              <td><a href="forever-blackfathom-deeps.html">Blackfathom Deeps</a><span class="fv-sheet-sub">Ashenvale</span></td>
+              <td class="fv-nowrap">24–32</td>
+              <td>Ghamoo-ra, Twilight Lord Kelris, Aku&#x27;mai</td>
+              <td><ul><li>Fallenroot Hellcallers cast Mana Burn; have it interrupted.</li><li>Gelihast&#x27;s Net lowers your threat and pins you; clear his room before pulling him.</li><li>Kelris casts Sleep on you; have a backup taunt or threat plan.</li></ul></td>
+            </tr>
+            <tr>
+              <td><a href="forever-the-stockade.html">The Stockade</a><span class="fv-sheet-sub">Stormwind City</span></td>
+              <td class="fv-nowrap">24–32</td>
+              <td>Targorr the Dread, Kam Deepfury, Hamhock, Bazil Thredd, Dextren Ward</td>
+              <td><ul><li>Defias Prisoners cast Disarm; DPS give you time on packs of them.</li><li>Every boss has adds: CC one, kill the other, then the boss.</li><li>Kam Deepfury Shield Slams and stuns you; threat is shaky.</li></ul></td>
+            </tr>
+            <tr>
+              <td><a href="forever-excavation-site.html">Excavation Site: Wetlands</a><span class="fv-sheet-sub">Wetlands</span></td>
+              <td class="fv-nowrap">26–31</td>
+              <td>Saltspine, Shadetooth, Relic Guardian</td>
+              <td><ul><li>Lurkers and Stalkers are invisible in the tall grass until aggroed; walk slowly and pull back.</li><li>Young Riptooth come in threes with Fatal Bite; kill one at a time, no full AoE.</li><li>Saltspine&#x27;s Dust Storm greatly lowers your threat; let DPS ease off.</li></ul></td>
+            </tr>
+            <tr>
+              <td><a href="forever-city-of-dalaran.html">City of Dalaran</a><span class="fv-sheet-sub">Alterac Mountains</span></td>
+              <td class="fv-nowrap">28–33</td>
+              <td>Atrexis the Grave Knight, Arcane Anomaly, Arcanic Enigma, Unstable Sentinel, Fel Ancient, Mana Devourer, Shade of the Archmage</td>
+              <td><ul><li>Most hits are Arcane: Warrior and Paladin block does little here.</li><li>LoS-pull Fallen Mages (Frostbolt).</li><li>Kill Kirin Tor Necromancers fast; they keep raising skeletons and Unholy Frenzy gives +75% attack speed.</li></ul></td>
+            </tr>
+            <tr>
+              <td><a href="forever-gnomeregan.html">Gnomeregan</a><span class="fv-sheet-sub">Dun Morogh</span></td>
+              <td class="fv-nowrap">29–38</td>
+              <td>Electrocutioner 6000, Crowd Pummeler 9-60, Mekgineer Thermaplugg</td>
+              <td><ul><li>Do not jump down levels unless the group is going there. Mobs below can be pulled from above and run around, pulling more.</li><li>Mobile Alert Systems call more mobs if left alive; kill them fast.</li><li>Final hallway: hug the left. Pulling the whole hall is a wipe; watch hunter pets.</li></ul></td>
+            </tr>
+            <tr>
+              <td><a href="forever-razorfen-kraul.html">Razorfen Kraul</a><span class="fv-sheet-sub">The Barrens</span></td>
+              <td class="fv-nowrap">29–38</td>
+              <td>Aggem Thorncurse, Death Speaker Jargba, Overlord Ramtusk, Agathelos the Raging, Charlga Razorflank</td>
+              <td><ul><li>Razorfen Totemics drop Earthgrab Totem; kill it first or you get rooted into more packs.</li><li>Razorfen Dustweavers stun with Enveloping Winds; pull them one at a time.</li><li>Death&#x27;s Head Adepts cast Chains of Ice.</li></ul></td>
+            </tr>
+            <tr>
+              <td><a href="forever-scarlet-monastery.html">Scarlet Monastery</a><span class="fv-sheet-sub">Tirisfal Glades</span></td>
+              <td class="fv-nowrap">30–46</td>
+              <td>Interrogator Vishas, Bloodmage Thalnos, Houndmaster Loksey, Arcanist Doan, Herod, High Inquisitor Fairbanks, Scarlet Commander Mograine, High Inquisitor Whitemane</td>
+              <td><ul><li>Mobs run at low health in every wing. Have stuns and slows ready; runners cause most wipes.</li><li>Line-of-sight pull caster packs (Scarlet Scryers, Diviners, Wizards) to bring them to you.</li><li>Clear at a steady pace; trash respawns if you are slow.</li></ul></td>
+            </tr>
+            <tr>
+              <td><a href="forever-the-drowned-city.html">The Drowned City</a><span class="fv-sheet-sub">Stranglethorn Vale</span></td>
+              <td class="fv-nowrap">35–40</td>
+              <td>Zul&#x27;Alai, Var&#x27;Taka, Primeval Elemental, Captain Dreadrise, Deathless Marrow, Min&#x27;loth the Serpent</td>
+              <td><ul><li>Makrura Snapper stacks Sunder Armor; don&#x27;t add Chasm Crawlers on top of high stacks.</li><li>Risen Sentry packs Shield Charge anyone 8+ yards away; keep everyone stacked.</li><li>Var&#x27;Taka: Cleave, face away; LoS the priestesses behind the pillars.</li></ul></td>
+            </tr>
+            <tr>
+              <td><a href="forever-razorfen-downs.html">Razorfen Downs</a><span class="fv-sheet-sub">The Barrens</span></td>
+              <td class="fv-nowrap">37–46</td>
+              <td>Mordresh Fire Eye, Glutton, Amnennar the Coldbringer</td>
+              <td><ul><li>Tomb Reavers root with Web and poison; line-of-sight pull them so patrols do not walk in while you are rooted.</li><li>Freezing Spirits Frost Nova; Skeletal Frostweavers spam Frostbolt on you.</li><li>Skeletal Summoners call adds; kill them early.</li></ul></td>
+            </tr>
+            <tr>
+              <td><a href="forever-kroldok-stronghold.html">Krol&#x27;dok Stronghold</a><span class="fv-sheet-sub">Riverglades</span></td>
+              <td class="fv-nowrap">40–45</td>
+              <td>Slavecrusher Grox, Twilight Commander Zarmok, War Handler Ashka, Nar&#x27;gurk, Bossman Toof, Overlord Mugg</td>
+              <td><ul><li>Pull packs one at a time and uphill, back to cleared ground.</li><li>Twilight Peons are fast non-elites that alert packs; stun or slow them.</li><li>Twilight Outriders: close into their dead zone; Hooked Net roots you (Blessing of Freedom).</li></ul></td>
+            </tr>
+            <tr>
+              <td><a href="forever-uldaman.html">Uldaman</a><span class="fv-sheet-sub">Badlands</span></td>
+              <td class="fv-nowrap">41–51</td>
+              <td>Revelosh, Ironaya, Obsidian Sentinel, Ancient Stone Keeper, Galgann Firehammer, Grimlok, Archaedas</td>
+              <td><ul><li>Stonevault troggs come in big packs; pull back around corners so casters come to you.</li><li>Jadespine Basilisks stun; turn them away from the group.</li><li>Shadowforge casters in the Dark Iron rooms need line-of-sight pulls.</li></ul></td>
+            </tr>
+            <tr>
+              <td><a href="forever-zulfarrak.html">Zul&#x27;Farrak</a><span class="fv-sheet-sub">Tanaris</span></td>
+              <td class="fv-nowrap">44–54</td>
+              <td>Witch Doctor Zum&#x27;rah, Shadowpriest Sezz&#x27;ziz and Nekrum Gutchewer, Sergeant Bly, Chief Ukorz Sandscalp</td>
+              <td><ul><li>Stair event: stand at the top edge with the group behind you; waves come from several sides of the pyramid.</li><li>Use AoE threat on the stairs and let Bly&#x27;s crew take some hits.</li><li>Zum&#x27;rah raises zombies from the graves; pull him away from the graveyard.</li></ul></td>
+            </tr>
+            <tr>
+              <td><a href="forever-maraudon.html">Maraudon</a><span class="fv-sheet-sub">Desolace</span></td>
+              <td class="fv-nowrap">46–55</td>
+              <td>Celebras the Cursed, Princess Theradras</td>
+              <td><ul><li>Theradrim Guardians in Earth Song Falls hit hard and knock back; pull one at a time with your back to a wall.</li><li>Stay on the upper level on the purple side; drops lead to extra pulls.</li><li>Satyr Shadowstalkers are stealthed and ambush casters.</li></ul></td>
+            </tr>
+            <tr>
+              <td><a href="forever-alcaz-prison.html">Alcaz Prison</a><span class="fv-sheet-sub">Dustwallow Marsh (Alcaz Island)</span></td>
+              <td class="fv-nowrap">48–53</td>
+              <td>Tidemistress Ca&#x27;zass, Overseer Wrex, The Questioner, Katerina the Cleaner, Zarla Ober / Blazeroar</td>
+              <td><ul><li>Pulling Overseer Wrex pulls every surviving mob in all rooms and the center. Clear first, time his patrol.</li><li>Keep away from the central doorway; some mobs flee at low health.</li><li>Strashaz Soldiers Berserker Charge anyone over 8 yards away; keep the group in melee.</li></ul></td>
+            </tr>
+            <tr>
+              <td><a href="forever-sunken-temple.html">Sunken Temple (Temple of Atal&#x27;Hakkar)</a><span class="fv-sheet-sub">Swamp of Sorrows</span></td>
+              <td class="fv-nowrap">50–60</td>
+              <td>Troll minibosses (Gasher, Loro, Hukku, Zolo, Mijan, Zul&#x27;lor), Jammal&#x27;an the Prophet and Ogom the Wretched, Weaver, Dreamscythe, Morphaz and Hazzas, Shade of Eranikus</td>
+              <td><ul><li>Atal&#x27;ai Deathwalker spirits respawn the dead trolls&#x27; allies; kill packs cleanly.</li><li>Clear the dragonkin around Eranikus first or they join the fight.</li><li>Eranikus casts Deep Slumber on the top threat target; have a second tank or plan a swap.</li></ul></td>
+            </tr>
+            <tr>
+              <td><a href="forever-blackrock-depths.html">Blackrock Depths</a><span class="fv-sheet-sub">Blackrock Mountain (Searing Gorge / Burning Steppes)</span></td>
+              <td class="fv-nowrap">52–60</td>
+              <td>High Interrogator Gerstahn, Ring of Law, Phalanx, Ambassador Flamelash, The Seven, Magmus, Emperor Dagran Thaurissan</td>
+              <td><ul><li>Anvilrage Officers bubble and heal; Medics heal the pack. Interrupt or kill healers first.</li><li>Ring of Law spectators aggro if you get close; stay near the inner railing.</li><li>Grim Guzzler patrons are neutral; no AoE near them. Attacking Plugger turns the whole bar hostile.</li></ul></td>
+            </tr>
+            <tr>
+              <td><a href="forever-dire-maul.html">Dire Maul</a><span class="fv-sheet-sub">Feralas</span></td>
+              <td class="fv-nowrap">54–60</td>
+              <td>Pusillin, Zevrim Thornhoof, Hydrospawn, Lethtendris, Alzzin the Wildshaper, Tendris Warpwood, Prince Tortheldrin, King Gordok and Cho&#x27;Rush the Observer</td>
+              <td><ul><li>East: Whip Lashers and Warpwood treants come in packs; satyrs stealth.</li><li>West: arcane Mana Remnants and Arcane Aberrations near pylons swarm; AoE threat.</li><li>West: Immol&#x27;thar teleports players around (Portal of Immol&#x27;thar) and spawns Eyes; keep him facing away.</li></ul></td>
+            </tr>
+            <tr>
+              <td><a href="forever-blackmaw-hold.html">Blackmaw Hold</a><span class="fv-sheet-sub">Azshara</span></td>
+              <td class="fv-nowrap">55–60</td>
+              <td>Impaan the Imprisoner, Bonesnout the Unbroken, Withermaw, Elder Shaman Bloodmane, Clawbert and Blackmaw Behemoth, Unbound Spirit, Varrox Bleakhoof</td>
+              <td><ul><li>Blackmaw Champion: Terrifying Roar (5-second AoE fear) and Slam (2-second stun on you); pull away from other packs if no fear protection.</li><li>Bloated Grizzly explodes on death (Corpse Explosion); everyone else leaves melee before it dies.</li><li>Legashi Plaguebringer spawns Festering Swarmers; pick them up before DPS do.</li></ul></td>
+            </tr>
+            <tr>
+              <td><a href="forever-lower-blackrock-spire.html">Lower Blackrock Spire</a><span class="fv-sheet-sub">Blackrock Mountain</span></td>
+              <td class="fv-nowrap">55–60</td>
+              <td>Highlord Omokk, Shadow Hunter Vosh&#x27;gajin, War Master Voone, Overlord Wyrmthalak</td>
+              <td><ul><li>Ogre packs (Spirestone) pull together and hit very hard; use CC.</li><li>Smolderthorn troll casters and witch doctors heal and hex; pull them around corners.</li><li>Spider nest has egg sacs that spawn spiderlings; keep moving through.</li></ul></td>
+            </tr>
+            <tr>
+              <td><a href="forever-scholomance.html">Scholomance</a><span class="fv-sheet-sub">Western Plaguelands</span></td>
+              <td class="fv-nowrap">58–60</td>
+              <td>Rattlegore, Ras Frostwhisper, Lord Alexei Barov, Doctor Theolen Krastinov, Darkmaster Gandling</td>
+              <td><ul><li>Scholomance Necromancers cast Bone Shield and raise skeletons; kill or interrupt.</li><li>Risen Constructs and Necrofiends hit hard; Necrofiends web.</li><li>Viewing Room students come in big packs.</li></ul></td>
+            </tr>
+            <tr>
+              <td><a href="forever-shapers-terrace.html">Shaper&#x27;s Terrace</a><span class="fv-sheet-sub">Un&#x27;Goro Crater</span></td>
+              <td class="fv-nowrap">58–60</td>
+              <td>Cinder, Snowtalon, Bolt, Nanaya</td>
+              <td><ul><li>Open crater: watch for patrolling bosses (Titanosaur, Tor&#x27;Rel and Izha&#x27;Rel) and clear around them first.</li><li>Pull Snowtalon out of the Blue panel cave before fighting.</li><li>Face the Direhorn Matriarch so nobody is behind her (tail AoE); she charges random players.</li></ul></td>
+            </tr>
+            <tr>
+              <td><a href="forever-stratholme.html">Stratholme</a><span class="fv-sheet-sub">Eastern Plaguelands</span></td>
+              <td class="fv-nowrap">58–60</td>
+              <td>The Unforgiven, Timmy the Cruel, Balnazzar (Grand Crusader Dathrohan), Magistrate Barthilas, Baroness Anastari, Nerub&#x27;enkan, Maleki the Pallid, Ramstein the Gorger, Baron Rivendare</td>
+              <td><ul><li>Plague rats and skeletal mobs on the streets come in big groups; AoE threat.</li><li>Bile Spewers spawn slimes when they die; Venom Belchers spit poison.</li><li>Crimson Sorcerers and Conjurors cast Frost Nova and summon water elementals.</li></ul></td>
+            </tr>
+            <tr>
+              <td><a href="forever-upper-blackrock-spire.html">Upper Blackrock Spire</a><span class="fv-sheet-sub">Blackrock Mountain</span></td>
+              <td class="fv-nowrap">59–60</td>
+              <td>Pyroguard Emberseer, Warchief Rend Blackhand and Gyth, The Beast, General Drakkisath</td>
+              <td><ul><li>Blackhand Dragon Handlers with whelps and Rage Talon dragonspawn hit hard; mark and CC.</li><li>Stadium event: hold the arena center; waves overlap.</li><li>Gyth uses Corrosive Acid, Freeze and Flame Breath; Rend drops off and fights separately.</li></ul></td>
+            </tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+
+      <div class="guide-tab-panel" id="guide-panel-basics" style="display:none">
+        <div class="guide-section-label">Tank Classes</div><div class="fv-class-grid">
+<div class="fv-extra-card"><h3>Warrior</h3><h4>Core tools</h4><ul><li>Defensive Stance. Its threat bonus was raised from 30% to 80% in the Nov 3 beta notes.</li><li>Taunt for single targets. Improved Taunt is now baseline.</li><li>Challenging Shout is the AoE taunt.</li><li>Thunder Clap works in Defensive Stance. It has a 6 second cooldown and scales with Attack Power.</li><li>Keep Demoralizing Shout up. In Forever it puts some threat on every target it hits.</li><li>Sunder Armor and Rend tag the enemy to you instantly.</li><li>Shield Slam, Revenge and Cleave. Cleave is a Rage dump.</li><li>Victory Rush is baseline at level 20. It heals 10% of max health after a kill.</li></ul><h4>Cooldowns</h4><ul><li>Shield Wall has a 15 minute cooldown and no longer shares one with Recklessness or Retaliation. Improved Shield Wall cuts that cooldown by a lot.</li><li>Last Stand.</li><li>Retaliation (Battle Stance only, 15 minute cooldown).</li><li>Racials: Dwarf Stoneform. Orc has a magic-damage defensive.</li></ul><h4>Leveling</h4><ul><li>Wear mail before level 40 and plate after.</li><li>Blacksmithing has leveling gear patterns. Dungeons are a good gear source.</li><li>Vanguard (16-point talent) lets you Charge from Defensive Stance.</li></ul><h4>Forever changes</h4><ul><li>You want a shield in Forever. Defiance now needs a shield to add threat, and Bastion adds damage while a shield is equipped.</li><li>Defiance gives 7/13/20% threat (was 5/10/15%).</li><li>Shield Specialization blocks can give 5 Rage. Master of Defense gives 5 Rage on dodge or parry with a shield.</li><li>Rage from taking damage ignores armor and absorbs, so Power Word: Shield no longer costs you Rage.</li><li>Classic-style talent trees, with new talents like Bastion, Focused Rage, Master of Defense and Vanguard.</li><li>Every race can be a Warrior.</li></ul></div>
+<div class="fv-extra-card"><h3>Paladin</h3><h4>Core tools</h4><ul><li>Righteous Fury: trainable at level 10, +33% threat plus 90% extra threat from Holy damage (Nov 3 beta notes).</li><li>Taunt: with Seal of Fury active, Judgement taunts the target. It has a 10 yard range, versus 5 yards for Taunt and Growl.</li><li>Swift Judgement (16-point talent, 1 minute cooldown) finishes Judgement&#x27;s cooldown at once. Use it if a taunt is resisted.</li><li>Consecration is baseline at level 20. It hits the first 4 enemies hard and others very little.</li><li>Holy Strike is a baseline Holy melee attack. Iron Creed adds threat to it.</li><li>Holy Shield for block, and Reckoning for extra attacks.</li></ul><h4>Cooldowns</h4><ul><li>Templar&#x27;s Bulwark (21-point talent, 5 minute cooldown): absorbs damage equal to 100% of max health for 8 seconds. It causes Forbearance.</li><li>Divine Shield, Divine Protection and Blessing of Protection also cause Forbearance and drop you from the threat table.</li><li>Lay on Hands, Blessing of Sacrifice, Divine Intervention (wipe protection).</li><li>Sacred Duty shortens the Divine Shield, Divine Protection and Templar&#x27;s Bulwark cooldowns.</li></ul><h4>Leveling</h4><ul><li>Level 20 opener from wow.gg: Seal of Fury, Judgement, Holy Strike, Consecration.</li><li>Wear mail before level 40 and plate after. Blacksmithing helps early.</li><li>Blocks restore mana through Shield Specialization (4% per block, once every 3 seconds as of Oct 16).</li></ul><h4>Forever changes</h4><ul><li>Paladins now have a real taunt (Seal of Fury Judgement).</li><li>Seals are not used up by Judgement. Blessings last longer than in Classic.</li><li>Blessing of Salvation is gone. Salvation, Mass Salvation and Revoke were removed in the Nov 3 notes.</li><li>Horde can play Paladin (Undead). Alliance tank races: Human and Dwarf.</li><li>Improved Righteous Fury now reduces damage taken (3/6/9%) instead of adding threat.</li></ul></div>
+<div class="fv-extra-card"><h3>Druid</h3><h4>Core tools</h4><ul><li>Bear and Dire Bear Form threat bonus was raised to 115% to make up for Salvation&#x27;s removal.</li><li>Growl is the single-target taunt. Its cooldown now matches Warrior Taunt.</li><li>Challenging Roar is the AoE taunt, on a 10 minute cooldown.</li><li>Swipe hits 3 targets and scales with Attack Power.</li><li>Lacerate is a stacking bleed with high threat. It is a Feral talent since the Nov 3 notes.</li><li>Primal Bite (16-point talent) is the core high-threat attack. Blizzard chose it instead of Mangle.</li><li>Faerie Fire works in bear at no cost (6 second cooldown) and now causes threat.</li><li>Demoralizing Roar.</li></ul><h4>Cooldowns</h4><ul><li>Frenzied Regeneration heals up to 100% of max health if you have the Rage.</li><li>Barkskin can be used in any form.</li><li>Berserk (31-point talent, 3 minute cooldown): 15 seconds, breaks and blocks Fear, and makes Primal Bite hit up to 3 targets.</li></ul><h4>Leveling</h4><ul><li>Rage starts at 0 unless you have Furor, which gives 10 Rage on shifting.</li><li>Enrage now gives 10 Rage at once.</li><li>Potions and most consumables work in form, including mana potions.</li></ul><h4>Forever changes</h4><ul><li>Thick Hide now turns Defense skill into extra armor in form, so bears want Defense gear like other tanks.</li><li>Weapon enchants, weightstones and procs work in form.</li><li>Powershifting and bear weaving are no longer viable.</li><li>Blizzard says Druids cannot snare, silence or interrupt and must rely on others.</li></ul></div>
+<div class="fv-extra-card"><h3>Shaman</h3><h4>Core tools</h4><ul><li>Rockbiter Weapon adds threat.</li><li>Keep Lightning Shield up.</li><li>Use Earth Shock on cooldown for extra threat.</li><li>Stoneskin Totem for damage reduction.</li></ul><h4>Cooldowns</h4><ul><li>No real defensive cooldown, per Warcraft Tavern.</li></ul><h4>Leveling</h4><ul><li>Warcraft Tavern says Enhancement can tank early dungeons while leveling but does not scale well into late game.</li><li>No true taunt.</li><li>Anticipation and Spirit Weapons help. Spirit Weapons also adds threat.</li><li>A strong two-hander may be enough threat early. A shield adds survival but may cost too much threat.</li></ul><h4>Forever changes</h4><ul><li>Warcraft Tavern lists Tank as an Enhancement role and calls it capable of tanking in a pinch.</li><li>Alliance can play Shaman (Dwarf).</li></ul></div>
+</div>
+<div class="guide-section-label">Threat</div><div class="fv-extra-card fv-wide"><ul><li>Forever uses Classic-style threat. Addon pages and Classic sources describe the 110% melee and 130% ranged pull rule. Blizzard has not published Forever-specific threat docs.</li><li>The game&#x27;s own threat percent is scaled so you pull at 100%. Raw meters show the 110% and 130% values.</li><li>Stance and form bonuses (beta notes): Defensive Stance +80%, Bear and Dire Bear Form +115%, Righteous Fury +33% plus 90% extra on Holy damage.</li><li>Blessing of Salvation does not exist in Forever. DPS must watch their own threat.</li><li>There is no built-in threat meter. You can see a threat number in the mob tooltip.</li><li>The built-in damage meter is under Gameplay options.</li><li>ForeverThreat is a popular threat meter addon on CurseForge (/ft to toggle, /ft o for options). Others: Forever: Threat (Plates &amp; Bar), ForeverMeter, Forever Simple Threat.</li><li>Consecration and Thunder Clap only hit hard on 4 targets. Blizzard does not want tanks holding huge packs.</li><li>Some Forever threat drops: Hunter Disengage, Retribution two-handed talent, Priest Silence Resolve.</li></ul></div>
+<div class="guide-section-label">Pulling &amp; Tanking</div><div class="fv-extra-card fv-wide"><ul><li>Pull packs yourself so you build threat before DPS start.</li><li>Open on the skull with your strongest single-target threat, then tab to other targets.</li><li>Thunder Clap, Consecration and Swipe only cover a few targets. CC or kill order matters on big packs.</li><li>Warriors: keep Demoralizing Shout and Thunder Clap up.</li><li>Paladins: turn on Righteous Fury before the pull. Save Swift Judgement for a resisted taunt.</li><li>Paladin bubbles drop you from the threat table. Plan who picks up the mob.</li><li>Bears: Faerie Fire is a free ranged pull and causes threat.</li><li>Wait for the healer&#x27;s mana. Drinking is common between pulls.</li><li>Druid tanks cannot interrupt. Ask the group to cover casters.</li></ul></div>
+<div class="guide-section-label">Dungeon Systems</div><div class="fv-extra-card fv-wide"><ul><li>There is no auto Dungeon Finder. The Looking For Group tool lists groups but does not match you or teleport you.</li><li>LFG listings have a playstyle: Learning, Relaxed, Competitive or Carry Offered. You can also set a voice chat mode.</li><li>Meeting Stones cannot summon. Walk to the entrance or use a Warlock&#x27;s Ritual of Summoning with two other party members present.</li><li>You can reset a dungeon 5 times per hour. After that you are locked out until the hour passes.</li><li>To reset, everyone leaves, then the leader right-clicks the character frame.</li><li>There are no Heroic or Mythic dungeons. Each dungeon has one difficulty.</li><li>Forever has 9 new dungeons plus all Classic dungeons. Level 60 new ones: Blackmaw Hold (55-60, North Azshara) and Shaper&#x27;s Terrace (58-60, Un&#x27;Goro).</li><li>Every item that drops in a dungeon unlocks its transmog for every eligible looter.</li><li>Dungeon items may roll stats tied to a class, spec, zone or enemy type.</li><li>Tarnished Undermine Real is a dungeon currency for extra rewards.</li><li>Spelunker challenges (Novice, Experienced, Master) give 1 Legacy Point each. Progress is account-wide.</li><li>Most dungeon XP comes from one-time dungeon quests. Kill XP was tuned several times in November.</li><li>Since Nov 14, kills give no XP to the group if a member is more than 12 levels above the enemies.</li><li>Leaving a group early gives a short quitter debuff (40 seconds, Nov 3 notes).</li></ul></div>
+<div class="guide-section-label">Tank Consumables</div><div class="fv-extra-card fv-wide"><ul><li>Flask of the Titans: +1200 max health. Use level 50. Lasts 2 hours and stays through death.</li><li>Flask of Chromatic Resistance: +25 all resistances for magic-heavy fights.</li><li>Elixir of the Phalanx: +400 max health and +500 armor (level 55).</li><li>Elixir of Greater Fortitude: +400 max health. Do not stack with Phalanx.</li><li>Elixir of Greater Defense: +450 armor. Same stat as Phalanx, so use one.</li><li>Elixir of Brute Force: +18 Strength and Stamina. Major Troll&#x27;s Blood Elixir for health regen.</li><li>Greater Stoneshield Potion: +2000 armor for 2 minutes.</li><li>Free Action Potion, Living Action Potion, Limited Invulnerability Potion, Major Healing Potion.</li><li>Greater protection potions absorb one magic school.</li><li>Mighty Rage Potion for Warriors. Rage potions and Thistle Tea now work for Druids too.</li><li>Food: Savory Turtle Stew (+20 Stamina), Spider Sausage (+15 Stamina). Buff food also gives 5% bonus kill XP.</li><li>Leatherworking armor kits: Core Armor Kit, Wild Leather Armor Kit, Rugged Armor Kit.</li><li>Tank enchants listed: Cloak Superior Defense, Bracer Superior Deflection or Superior Stamina, Chest Major Stamina, Shield Excellent Stamina, Gloves Threat (+2%).</li><li>All potions share one cooldown.</li></ul></div>
+<div class="guide-section-label">Raid Marks</div><div class="fv-marks"><div><strong>Skull</strong><span>Kill first.</span></div><div><strong>Cross (X)</strong><span>Kill second.</span></div><div><strong>Moon</strong><span>Mage Polymorph.</span></div><div><strong>Circle</strong><span>Rogue Sap.</span></div><div><strong>Diamond</strong><span>Warlock Banish, Seduce or Fear.</span></div><div><strong>Square</strong><span>Hunter Frost Trap.</span></div><div><strong>Star</strong><span>Priest Shackle Undead.</span></div><div><strong>Triangle</strong><span>Druid Hibernate.</span></div></div>
+<div class="guide-section-label">Healers &amp; DPS</div><div class="role-grid">
+<div class="role-card healer"><div class="role-card-title">&#10010; Healer</div><ul><li>Tell the tank when you need to drink.</li><li>Healing makes threat. Let the tank build threat before big heals.</li><li>Holy Binding&#x27;s Flash Heal part makes no threat (Priest talent).</li></ul></div>
+<div class="role-card dps"><div class="role-card-title">&#9876; DPS</div><ul><li>Attack the skull first, then the X.</li><li>There is no Salvation in Forever. Use a threat meter or watch the tooltip.</li><li>Let the tank pull and hit a few times before you open up.</li><li>Do not break crowd control on marked targets.</li><li>Druid tanks cannot interrupt. Cover the casters.</li></ul></div>
+</div>
+      </div>
+
+      <p class="fv-updated">Updated <time datetime="2026-11-29">November 29, 2026</time>. Forever is still being patched, so level ranges and abilities may change.</p>
+    </div>
+  </section>
+
+  <script>
+    var FV_TABS = ['dungeons', 'raids', 'sheet', 'basics'];
+    function showTab(tab) {
+      document.querySelectorAll('.guide-tab-btn').forEach(function (b) { b.classList.toggle('active', b.dataset.tab === tab); });
+      document.querySelectorAll('.guide-tab-panel').forEach(function (p) { p.style.display = p.id === 'guide-panel-' + tab ? '' : 'none'; });
+    }
+    document.querySelectorAll('.guide-tab-btn').forEach(function (btn) {
+      btn.setAttribute('role', 'button');
+      btn.setAttribute('tabindex', '0');
+      btn.addEventListener('click', function () { location.hash = btn.dataset.tab; showTab(btn.dataset.tab); });
+      btn.addEventListener('keydown', function (e) { if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); btn.click(); } });
+    });
+    function restoreTab() {
+      var t = location.hash.replace('#', '');
+      showTab(FV_TABS.indexOf(t) >= 0 ? t : 'dungeons');
+    }
+    window.addEventListener('hashchange', restoreTab);
+    restoreTab();
+  </script>
+
+  <footer>
+    <div class="brand-bar"></div>
+    <div class="container footer-inner">
+      <div class="footer-logo">
+        <img src="logo-small.webp" alt="PassiveAggressive" class="footer-logo-img" width="128" height="128" loading="lazy" />
+        <span style="white-space:nowrap"><span style="color:var(--purple)">Passive</span><span style="color:#F4B800">Aggressive</span></span>
+      </div>
+      <p class="footer-sub">World of Warcraft Guild &bull; Est. 2026</p>
+      <p class="footer-copy">&copy; 2026 PassiveAggressive. Not affiliated with Blizzard Entertainment.</p>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>

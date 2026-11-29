@@ -75,3 +75,18 @@ A successful lookup fills the official name, realm, class, active spec, and role
 spec and role remain editable for the application. Manual entry remains available
 when a character is private, absent, or Blizzard is unavailable. This is a public
 profile lookup, not a verification of account ownership.
+
+## WoW Forever guides
+
+`forever.html`, every `forever-*.html` page and `img/forever/` are generated.
+Edit the JSON in `_forever/data/` (one file per research batch, schema in each
+file's `instances` entries) and rebuild:
+
+```sh
+python _forever/build.py
+```
+
+Card art, the banner and the boss-order diagrams are SVGs drawn by the script.
+Forever is still being patched; most Classic dungeon mechanics come from Classic
+guides and each page's `confidence` line says so. Barrow Deeps and Hyjal Summit
+have boss names only until the raids open on December 9, 2026.
