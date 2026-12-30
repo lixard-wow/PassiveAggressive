@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+  <meta name="description" content="Upcoming raids for PassiveAggressive. See who is coming and sign up in Discord." />
+  <meta property="og:type" content="website" />
+  <meta property="og:url" content="https://passiveaggressive.us/signups.html" />
+  <meta property="og:title" content="Raid Signups – PassiveAggressive" />
+  <meta property="og:description" content="Upcoming raids for PassiveAggressive. See who is coming and sign up in Discord." />
+  <meta property="og:image" content="https://passiveaggressive.us/logo.png" />
+  <meta name="twitter:card" content="summary" />
+  <meta name="twitter:title" content="Raid Signups – PassiveAggressive" />
+  <meta name="twitter:description" content="Upcoming raids for PassiveAggressive. See who is coming and sign up in Discord." />
+  <meta name="twitter:image" content="https://passiveaggressive.us/logo.png" />
+  <title>Raid Signups – PassiveAggressive</title>
+  <link rel="icon" type="image/png" sizes="32x32" href="favicon.png" />
+  <link rel="shortcut icon" href="favicon.png" />
+  <style>html,body{background:#0a0a0f;color:#ccc}</style>
+  <meta name="referrer" content="no-referrer" />
+  <link rel="stylesheet" href="styles.css" />
+  <link rel="stylesheet" href="signups.css" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;700;900&family=Open+Sans:wght@300;400;600&display=swap" rel="stylesheet" />
+
+</head>
+<body>
+
+
+  <script src="nav.js"></script>
+
+
+  <section id="signups" class="page-section">
+    <div class="container">
+      <h2 class="section-title">Raid Signups</h2>
+      <p class="section-sub">Upcoming raids and open spots. Times are shown in your time zone.</p>
+
+      <div id="managePanel" class="manage-panel" hidden>
+        <form id="raidForm" class="apply-form">
+          <h3 id="formTitle">New raid signup</h3>
+          <div class="form-group">
+            <label for="raidTitle">Raid</label>
+            <input type="text" id="raidTitle" maxlength="100" placeholder="Type any raid name" autocomplete="off" required />
+          </div>
+          <div class="form-row">
+            <div class="form-group">
+              <label for="raidStart">Date and time <span id="raidZone" class="label-note"></span></label>
+              <input type="datetime-local" id="raidStart" required />
+            </div>
+            <div class="form-group">
+              <label for="raidImage">Image link <span class="label-note">(optional)</span></label>
+              <input type="url" id="raidImage" maxlength="500" pattern="https://.*" placeholder="https://" />
+            </div>
+          </div>
+          <div class="form-group">
+            <label for="raidDetails">Details <span class="label-note">(optional)</span></label>
+            <textarea id="raidDetails" rows="4" maxlength="1000"></textarea>
+          </div>
+          <div class="spots-row">
+            <div class="form-group"><label for="raidTanks">Tanks</label><input type="number" id="raidTanks" min="0" max="40" value="2" required /></div>
+            <div class="form-group"><label for="raidHealers">Healers</label><input type="number" id="raidHealers" min="0" max="40" value="4" required /></div>
+            <div class="form-group"><label for="raidDps">DPS</label><input type="number" id="raidDps" min="0" max="40" value="14" required /></div>
+            <div class="form-group"><label for="raidColor">Color</label><input type="color" id="raidColor" value="#c8a96e" /></div>
+          </div>
+          <p class="label-note">Set a role to 0 for no limit.</p>
+          <label class="check-row"><input type="checkbox" id="raidNames" /> Show Discord names on this public page</label>
+          <label class="check-row" id="pingRow"><input type="checkbox" id="raidPing" /> Ping the Raider role</label>
+          <div class="form-actions">
+            <button type="submit" id="raidSubmit" class="btn btn-primary">Post signup</button>
+            <button type="button" id="raidReset" class="btn btn-secondary" hidden>Stop editing</button>
+          </div>
+        </form>
+      </div>
+      <p class="form-status" id="manageStatus" role="status" aria-live="polite" hidden></p>
+
+      <div id="raidList" class="signup-list" aria-live="polite"><p class="signup-empty">Loading raids...</p></div>
+    </div>
+  </section>
+
+
+  <footer>
+    <div class="brand-bar"></div>
+    <div class="container footer-inner">
+      <div class="footer-logo">
+        <img src="logo-small.webp" alt="PassiveAggressive" class="footer-logo-img" width="128" height="128" loading="lazy" />
+        <span style="white-space:nowrap"><span style="color:var(--purple)">Passive</span><span style="color:#F4B800">Aggressive</span></span>
+      </div>
+      <p class="footer-sub">World of Warcraft Guild &bull; Est. 2026</p>
+      <p class="footer-copy">&copy; 2026 PassiveAggressive. Not affiliated with Blizzard Entertainment.</p>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+  <script src="signups.js"></script>
+</body>
+</html>

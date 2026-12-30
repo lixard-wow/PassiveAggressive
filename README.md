@@ -9,7 +9,7 @@ Worker**; pushing to GitHub does not deploy the Worker.
 Use Node.js 22 or newer:
 
 ```sh
-node --test tests/worker.test.mjs tests/application.test.mjs tests/home.test.mjs tests/character-lookup.test.mjs
+node --test tests/worker.test.mjs tests/application.test.mjs tests/home.test.mjs tests/character-lookup.test.mjs tests/raids.test.mjs
 ```
 
 The tests mock external services and never send applications to Discord.
@@ -90,3 +90,13 @@ Card art, the banner and the boss-order diagrams are SVGs drawn by the script.
 Forever is still being patched; most Classic dungeon mechanics come from Classic
 guides and each page's `confidence` line says so. Barrow Deeps and Hyjal Summit
 have boss names only until the raids open on December 9, 2026.
+
+## Raid signups
+
+`signups.html` lists open raids. Officers use `/raid` in Discord to get a private
+2-hour link that opens the form on that page. The Worker holds requests until the
+Discord bot collects them (every 10 seconds), and the bot sends back the list.
+Signing up happens with the buttons in Discord.
+
+The Worker secret `RAID_SYNC_KEY` must match `RAID_SYNC_KEY` in the bot's `.env`.
+Without it, the raid routes return 503. Deploy the Worker before the page.
