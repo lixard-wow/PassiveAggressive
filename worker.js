@@ -103,29 +103,9 @@ async function characterSearch(request) {
   } catch { return json({ error: 'search_unavailable' }, 502); }
 }
 
-const RAID_JOB_LIFETIME_MS = 30 * 60 * 1000;
-const DISCORD_ID = /^\d{15,22}$/;
-
 async function hmacKey(secret) {
   return crypto.subtle.importKey('raw', new TextEncoder().encode(secret),
     { name: 'HMAC', hash: 'SHA-256' }, false, ['sign', 'verify']);
-}
-
-function fromBase64Url(text) {
-  return Uint8Array.from(atob(text.replace(/-/g, '+').replace(/_/g, '/')), char => char.charCodeAt(0));
-}
-
-async function readManageToken(token, secret) {
-  if (typeof token !== 'string' || token.length > 1000) return null;
-  const [payload, signature, extra] = token.split('.');
-  if (!payload || !signature || extra !== undefined) return null;
-  try {
-    const valid = await crypto.subtle.verify('HMAC', await hmacKey(secret),
-      fromBase64Url(signature), new TextEncoder().encode(`raid-manage.${payload}`));
-    if (!valid) return null;
-    const data = JSON.parse(new TextDecoder().decode(fromBase64Url(payload)));
-    return data.exp > Date.now() && DISCORD_ID.test(data.userId) && DISCORD_ID.test(data.channelId) ? data : null;
-  } catch { return null; }
 }
 
 async function isBot(request, secret) {
@@ -133,26 +113,6 @@ async function isBot(request, secret) {
   const key = await hmacKey(secret);
   const expected = await crypto.subtle.sign('HMAC', key, encoder.encode(`Bearer ${secret}`));
   return crypto.subtle.verify('HMAC', key, expected, encoder.encode(request.headers.get('Authorization') || ''));
-}
-
-function raidFields(raid) {
-  if (!raid || typeof raid !== 'object') return null;
-  const title = typeof raid.title === 'string' ? raid.title.trim() : '';
-  const details = typeof raid.details === 'string' ? raid.details.trim() : '';
-  const image = typeof raid.image === 'string' ? raid.image.trim() : '';
-  const start = typeof raid.startTime === 'string' ? Date.parse(raid.startTime) : NaN;
-  if (!title || title.length > 100 || details.length > 1000 || image.length > 500) return null;
-  if (!(start > Date.now()) || start > Date.now() + 366 * 86400000) return null;
-  if (!/^#[0-9a-f]{6}$/i.test(raid.color)) return null;
-  if (image) {
-    try { if (new URL(image).protocol !== 'https:') return null; } catch { return null; }
-  }
-  for (const role of ['tanks', 'healers', 'dps']) {
-    if (!Number.isInteger(raid[role]) || raid[role] < 0 || raid[role] > 40) return null;
-  }
-  return { title, details, image, color: raid.color, startTime: new Date(start).toISOString(),
-    tanks: raid.tanks, healers: raid.healers, dps: raid.dps,
-    showNames: raid.showNames === true, ping: raid.ping === true };
 }
 
 async function raidRequest(request, env, pathname) {
@@ -171,32 +131,10 @@ async function raidRequest(request, env, pathname) {
     if (!await isBot(request, env.RAID_SYNC_KEY)) return json({ error: 'unauthorized' }, 401);
     let body;
     try { body = await request.json(); } catch { return json({ error: 'invalid_json' }, 400); }
-    return json(await ask({ type: 'sync', raids: body.raids, results: body.results }));
+    if (!Array.isArray(body?.raids)) return json({ error: 'invalid_raids' }, 400);
+    return json(await ask({ type: 'publish', raids: body.raids }));
   }
-
-  if (request.headers.get('Origin') !== ALLOWED_ORIGIN) return json({ error: 'origin_not_allowed' }, 403);
-  if (request.method === 'OPTIONS') return new Response(null, { status: 204, headers: CORS });
-  if (request.method !== 'POST') return json({ error: 'method_not_allowed' }, 405, { Allow: 'POST, OPTIONS' });
-  let body;
-  try { body = await readBody(request); } catch { return json({ error: 'invalid_json' }, 400); }
-  const manager = await readManageToken(body?.token, env.RAID_SYNC_KEY);
-  if (!manager) return json({ error: 'link_expired' }, 401);
-
-  if (body.action === 'session') return json({ ok: true, expires: manager.exp });
-  if (body.action === 'status') return json(await ask({ type: 'status', id: String(body.id), userId: manager.userId }));
-  if (!['create', 'edit', 'cancel'].includes(body.action)) return json({ error: 'invalid_action' }, 400);
-  const job = { id: crypto.randomUUID(), action: body.action, userId: manager.userId,
-    channelId: manager.channelId, createdAt: Date.now() };
-  if (body.action !== 'create') {
-    if (!/^\d{10,20}$/.test(body.eventId)) return json({ error: 'invalid_raid' }, 400);
-    job.eventId = body.eventId;
-  }
-  if (body.action !== 'cancel') {
-    job.raid = raidFields(body.raid);
-    if (!job.raid) return json({ error: 'invalid_raid' }, 400);
-  }
-  await ask({ type: 'add', job });
-  return json({ id: job.id });
+  return json({ error: 'not_found' }, 404);
 }
 
 export class RaidBoard {
@@ -211,36 +149,16 @@ export class RaidBoard {
     return (await this.storage.get('board')) || { raids: [], updatedAt: null };
   }
 
-  async add({ job }) {
-    await this.storage.put(`job:${job.id}`, job);
+  async publish({ raids }) {
+    await this.storage.put('board', { raids, updatedAt: Date.now() });
     return { ok: true };
-  }
-
-  async status({ id, userId }) {
-    const job = await this.storage.get(`job:${id}`);
-    if (!job || job.userId !== userId) return { state: 'missing' };
-    return job.result ? { state: 'done', ...job.result } : { state: 'waiting' };
-  }
-
-  async sync({ raids, results }) {
-    if (Array.isArray(raids)) await this.storage.put('board', { raids, updatedAt: Date.now() });
-    for (const { id, ok, message } of Array.isArray(results) ? results : []) {
-      const job = await this.storage.get(`job:${id}`);
-      if (job) await this.storage.put(`job:${id}`, { ...job, result: { ok, message } });
-    }
-    const waiting = [];
-    for (const [key, job] of await this.storage.list({ prefix: 'job:' })) {
-      if (Date.now() - job.createdAt > RAID_JOB_LIFETIME_MS) await this.storage.delete(key);
-      else if (!job.result) waiting.push(job);
-    }
-    return { jobs: waiting.sort((a, b) => a.createdAt - b.createdAt) };
   }
 }
 
 export default {
   async fetch(request, env) {
     const { pathname } = new URL(request.url);
-    if (['/raids', '/raids/sync', '/raids/manage'].includes(pathname)) return raidRequest(request, env, pathname);
+    if (['/raids', '/raids/sync'].includes(pathname)) return raidRequest(request, env, pathname);
     if (!['/apply', '/blizzard-token', '/character-search'].includes(pathname)) return json({ error: 'not_found' }, 404);
     // CORS alone restricts browsers; explicitly reject off-site requests too.
     if (request.headers.get('Origin') !== ALLOWED_ORIGIN) return json({ error: 'origin_not_allowed' }, 403);
