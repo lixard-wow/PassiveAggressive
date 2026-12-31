@@ -4,6 +4,9 @@ Static site at https://passiveaggressive.us/. GitHub Pages publishes the root of
 
 - `index.html`, `404.html`, `style.css`, `app.js`: the site.
 - `lines.js`: every joke. Each situation has trigger words and three levels of lines. `DAILY` is the note of the day.
+- `quiz.html`, `quiz.js`: the quiz questions. Scores map to `VERDICTS` in `awards.js`.
+- `certificates.html`, `certificates.js`: the certificate maker. Awards are in `awards.js`.
+- `draw.js`: canvas drawing and saving shared by the note and certificate makers.
 - `share.png`: the picture shown when the site is linked.
 
 ## Guides

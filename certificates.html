@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Certificates – PassiveAggressive</title>
+  <meta name="description" content="Put a friend's name on an award they've earned, in a way.">
+  <link rel="icon" type="image/svg+xml" href="/favicon.svg">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@75..125,400..900&family=Gochi+Hand&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/style.css">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://passiveaggressive.us/certificates.html">
+  <meta property="og:title" content="Certificates">
+  <meta property="og:description" content="Put a friend's name on an award they've earned, in a way.">
+  <meta property="og:image" content="https://passiveaggressive.us/share.png">
+  <meta name="twitter:card" content="summary_large_image">
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-L6P9NYS2P5"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('js', new Date());
+    gtag('config', 'G-L6P9NYS2P5');
+  </script>
+</head>
+<body>
+  <header class="top">
+    <a class="name" href="/">PassiveAggressive</a>
+    <nav aria-label="Main">
+      <a href="/#translator">Translator</a>
+      <a href="/#notes">Note maker</a>
+      <a href="/quiz.html">Quiz</a>
+      <a href="/certificates.html" aria-current="page">Certificates</a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="panel maker first" aria-labelledby="cert-title">
+      <div>
+        <h1 id="cert-title">Someone deserves this</h1>
+        <form id="cert-form">
+          <label for="cert-name">Who it's for</label>
+          <input id="cert-name" type="text" maxlength="40" autocomplete="off" placeholder="You know who you are">
+          <label for="cert-award">What they did</label>
+          <select id="cert-award"></select>
+          <div id="own-award" hidden>
+            <label for="cert-own">Your own award</label>
+            <input id="cert-own" type="text" maxlength="70" autocomplete="off" placeholder="Bravery in Microwaving Fish">
+          </div>
+          <label for="cert-from">Signed</label>
+          <input id="cert-from" type="text" maxlength="40" value="Everyone else">
+          <button class="button" type="submit">Save the certificate</button>
+          <p class="small" id="cert-status" role="status"></p>
+        </form>
+      </div>
+      <canvas id="cert-canvas" width="1600" height="1130" role="img" aria-label="Preview of the certificate"></canvas>
+    </section>
+  </main>
+
+  <footer>
+    <p>Last updated by me. Again.</p>
+  </footer>
+
+  <script src="draw.js"></script>
+  <script src="awards.js"></script>
+  <script src="certificates.js"></script>
+</body>
+</html>
