@@ -1,17 +1,14 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>404 – Page Not Found – PassiveAggressive</title>
-  <link rel="icon" type="image/png" sizes="32x32" href="favicon.png" />
-  <link rel="shortcut icon" href="favicon.png" />
-  <style>html,body{background:#0a0a0f;color:#ccc}</style>
-  <link rel="stylesheet" href="styles.css" />
-  <link rel="preconnect" href="https://fonts.googleapis.com" />
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;700;900&family=Open+Sans:wght@300;400;600&display=swap" rel="stylesheet" />
-
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Page not found – PassiveAggressive</title>
+  <link rel="icon" type="image/svg+xml" href="/favicon.svg">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@75..125,400..900&family=Gochi+Hand&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/style.css">
   <script async src="https://www.googletagmanager.com/gtag/js?id=G-L6P9NYS2P5"></script>
   <script>
     window.dataLayer = window.dataLayer || [];
@@ -19,44 +16,20 @@
     gtag('js', new Date());
     gtag('config', 'G-L6P9NYS2P5');
   </script>
-  <meta property="og:type" content="website" />
-  <meta property="og:url" content="https://passiveaggressive.us/404.html" />
-  <meta property="og:title" content="Page Not Found – PassiveAggressive" />
-  <meta property="og:description" content="The page you were looking for could not be found. Return to the PassiveAggressive guild website." />
-  <meta property="og:image" content="https://passiveaggressive.us/logo.png" />
-  <meta name="twitter:card" content="summary" />
-  <meta name="twitter:title" content="Page Not Found – PassiveAggressive" />
-  <meta name="twitter:description" content="The page you were looking for could not be found. Return to the PassiveAggressive guild website." />
-  <meta name="twitter:image" content="https://passiveaggressive.us/logo.png" />
 </head>
 <body>
-
-  <script src="nav.js"></script>
-
-  <section class="page-section" style="display:flex;align-items:center;justify-content:center;text-align:center;">
-    <div class="container">
-      <div style="font-family:'Cinzel',serif;font-size:6rem;font-weight:900;color:var(--border);line-height:1;margin-bottom:1rem;">404</div>
-      <h1 style="font-family:'Cinzel',serif;font-size:clamp(1.4rem,3vw,2rem);color:var(--gold-lt);margin-bottom:1rem;">Page Not Found</h1>
-      <p style="color:#888;font-size:1rem;max-width:440px;margin:0 auto 2.5rem;">That page doesn't exist — maybe a bad link, a moved guide, or you just took a wrong turn. Head back to safety.</p>
-      <div style="display:flex;gap:1rem;justify-content:center;flex-wrap:wrap;">
-        <a href="index.html" class="btn btn-primary">Go Home</a>
-        <a href="raids.html" class="btn btn-secondary">Mythic+</a>
+  <header class="top"><a class="name" href="/">PassiveAggressive</a></header>
+  <main>
+    <section class="hero">
+      <div class="sign">
+        <h1>No, no. <span class="fine">I'll</span> look for it.</h1>
+        <p>This page doesn't exist. I'm sure you typed it perfectly.</p>
+        <a class="button" href="/">Back to the front page</a>
       </div>
-    </div>
-  </section>
-
-  <footer>
-    <div class="brand-bar"></div>
-    <div class="container footer-inner">
-      <div class="footer-logo">
-        <img src="logo-small.webp" alt="PassiveAggressive" class="footer-logo-img" width="128" height="128" loading="lazy" />
-        <span style="white-space:nowrap"><span style="color:var(--purple)">Passive</span><span style="color:#F4B800">Aggressive</span></span>
-      </div>
-      <p class="footer-sub">World of Warcraft Guild &bull; Est. 2026</p>
-      <p class="footer-copy">&copy; 2026 PassiveAggressive. Not affiliated with Blizzard Entertainment.</p>
-    </div>
-  </footer>
-
-  <script src="script.js"></script>
+      <ul class="replies" aria-label="Note stuck to the sign">
+        <li class="sticky yellow">It was here when I left. (404)</li>
+      </ul>
+    </section>
+  </main>
 </body>
 </html>

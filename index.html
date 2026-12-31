@@ -1,28 +1,21 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-
-  <meta name="description" content="A Mythic+ focused WoW guild on US-Area 52. We push keys all week, run an optional casual raid for gear, and hang out in Discord. Cross-faction welcome." />
-  <meta property="og:type" content="website" />
-  <meta property="og:url" content="https://passiveaggressive.us/" />
-  <meta property="og:title" content="PassiveAggressive – Mythic+ Guild | US-Area 52" />
-  <meta property="og:description" content="A Mythic+ focused WoW guild on US-Area 52. We push keys all week, run an optional casual raid for gear, and hang out in Discord. Cross-faction welcome." />
-  <meta property="og:image" content="https://passiveaggressive.us/logo.png" />
-  <meta name="twitter:card" content="summary" />
-  <meta name="twitter:title" content="PassiveAggressive – Mythic+ Guild | US-Area 52" />
-  <meta name="twitter:description" content="A Mythic+ focused WoW guild on US-Area 52. We push keys all week, run an optional casual raid for gear, and hang out in Discord. Cross-faction welcome." />
-  <meta name="twitter:image" content="https://passiveaggressive.us/logo.png" />
-  <title>PassiveAggressive – WoW Guild</title>
-  <link rel="icon" type="image/png" sizes="32x32" href="favicon.png" />
-  <link rel="shortcut icon" href="favicon.png" />
-  <style>html,body{background:#0a0a0f;color:#ccc}</style>
-  <link rel="stylesheet" href="styles.css" />
-  <link rel="preconnect" href="https://fonts.googleapis.com" />
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;700;900&family=Open+Sans:wght@300;400;600&display=swap" rel="stylesheet" />
-
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>PassiveAggressive – It's fine.</title>
+  <meta name="description" content="Say what you mean and get the polite version, then put it on a note. No, really, take your time.">
+  <link rel="icon" type="image/svg+xml" href="/favicon.svg">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@75..125,400..900&family=Gochi+Hand&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://passiveaggressive.us/">
+  <meta property="og:title" content="PassiveAggressive – It's fine.">
+  <meta property="og:description" content="Tell us what you really want to say. We'll make it polite, and somehow worse.">
+  <meta property="og:image" content="https://passiveaggressive.us/share.png">
+  <meta name="twitter:card" content="summary_large_image">
   <script async src="https://www.googletagmanager.com/gtag/js?id=G-L6P9NYS2P5"></script>
   <script>
     window.dataLayer = window.dataLayer || [];
@@ -32,197 +25,88 @@
   </script>
 </head>
 <body>
+  <header class="top">
+    <a class="name" href="/">PassiveAggressive</a>
+    <nav aria-label="Main">
+      <a href="#translator">Translator</a>
+      <a href="#notes">Note maker</a>
+    </nav>
+  </header>
 
-
-  <script src="nav.js"></script>
-
-
-  <section id="hero">
-        <div class="hero-content">
-      <p class="hero-realm">Mythic+ Guild &mdash; Area 52</p>
-      <h1 class="hero-title"><span style="white-space:nowrap"><span style="color:var(--purple)">Passive</span><span style="color:#F4B800">Aggressive</span></span></h1>
-      <p class="hero-tagline">Consistent keys. Familiar teammates. A relaxed place to push higher.</p>
-      <div class="hero-fit" aria-label="Guild at a glance">
-        <span>US &bull; Area 52</span><span>Usually +10&ndash;15 keys</span><span>All roles open</span><span>Cross-faction welcome</span>
+  <main>
+    <section class="hero">
+      <div class="sign">
+        <h1>It's <span class="fine">fine.</span></h1>
+        <p>Tell us what you really want to say. We'll make it polite, and somehow worse.</p>
+        <a class="button" href="#translator">Go ahead, I'll wait</a>
       </div>
-      <div class="hero-buttons">
-        <a href="https://discord.gg/Dvw5UAqQgC" class="btn btn-discord" target="_blank" rel="noopener">Join Discord</a>
-        <a href="apply.html" class="btn btn-secondary">Apply to Guild</a>
+      <ul class="replies" aria-label="Notes stuck to the sign">
+        <li class="sticky yellow">Is it, though?</li>
+        <li class="sticky pink">Please don't write on the sign.</li>
+        <li class="sticky blue">That's not <u>on</u> the sign. That's next to it. Thanks!</li>
+      </ul>
+    </section>
+
+    <section class="daily" aria-labelledby="daily-title">
+      <h2 id="daily-title">Today's note</h2>
+      <p id="daily-text"></p>
+      <button type="button" class="plain" id="daily-use">Put this on a note</button>
+    </section>
+
+    <section id="translator" class="panel" aria-labelledby="translator-title">
+      <div>
+        <h2 id="translator-title">What you mean, but nicer</h2>
+        <form id="translate-form">
+          <label for="meaning">What you'd like to say</label>
+          <input id="meaning" type="text" maxlength="120" autocomplete="off" placeholder="You're late again">
+          <div class="chips" id="chips" role="group" aria-label="Or pick a situation"></div>
+          <fieldset>
+            <legend>How do we feel about it?</legend>
+            <label><input type="radio" name="level" value="0"> Fine</label>
+            <label><input type="radio" name="level" value="1" checked> "Fine"</label>
+            <label><input type="radio" name="level" value="2"> Fine.</label>
+          </fieldset>
+          <button class="button" type="submit">Say it nicely, I guess</button>
+        </form>
       </div>
-      <p class="hero-availability">Active seven days a week: weekdays 5:30–10:30 p.m. Eastern / Area 52 server time, and throughout the day on weekends.</p>
-      <div class="hero-stats" id="heroStats" style="opacity:0;transition:opacity 0.6s ease;">
-        <div class="stat">
-          <span class="stat-num" id="statMembers">&mdash;</span>
-          <span class="stat-label">Members</span>
+      <div class="result">
+        <p class="small">What you'll say instead</p>
+        <p id="result-text" aria-live="polite">Don't worry, we only repeated the first part twice.</p>
+        <div class="row">
+          <button type="button" class="plain" id="again">Not that one</button>
+          <button type="button" class="plain" id="copy">Copy</button>
+          <button type="button" class="plain" id="use">Put it on a note</button>
         </div>
       </div>
-      <div class="countdown-banner" id="countdownBanner" style="display:none">
-        <div class="countdown-title">Midnight Season 2 M+ Launches</div>
-        <div class="countdown-timer" id="countdownTimer"></div>
-      </div>
-      <div id="seasonLiveBadge" style="display:none;margin-top:2rem;text-align:center;">
-        <span class="season-badge">Patch 12.1 &mdash; Curse of Ula'tek &mdash; Season 2 Now Live</span>
-      </div>
-    </div>
-  </section>
+    </section>
 
-
-  <section style="padding:5rem 1.5rem;background-color:var(--dark2);">
-    <div class="container">
-      <h2 class="section-title">Who We Are</h2>
-      <p class="section-sub">We are a small community of Mythic+ players who prefer consistent groups instead of random pugs. Most of us have been playing together since Dragonflight and plan to continue pushing keys through Midnight and beyond.</p>
-      <p class="section-sub" style="margin-top:1rem;">The guild is designed for players who enjoy Mythic+ as their primary content. While we do run raids occasionally, our focus will always remain Mythic+.</p>
-      <p class="section-sub" style="margin-top:1rem;">Our goal is simple: have people online who want to run keys, improve each season, and keep the environment relaxed and drama free.</p>
-      <div style="display:flex;gap:1rem;justify-content:center;flex-wrap:wrap;margin-top:2.5rem;">
-        <div style="background:var(--dark3);border:1px solid var(--border);border-radius:8px;padding:0.85rem 1.5rem;text-align:center;">
-          <div style="font-family:'Cinzel',serif;font-size:0.65rem;letter-spacing:2.5px;text-transform:uppercase;color:#666;margin-bottom:0.35rem;">Server</div>
-          <div style="font-family:'Cinzel',serif;font-size:0.95rem;font-weight:700;color:var(--gold-lt);">Area 52 (US)</div>
-        </div>
-        <div style="background:var(--dark3);border:1px solid var(--border);border-radius:8px;padding:0.85rem 1.5rem;text-align:center;">
-          <div style="font-family:'Cinzel',serif;font-size:0.65rem;letter-spacing:2.5px;text-transform:uppercase;color:#666;margin-bottom:0.35rem;">Faction</div>
-          <div style="font-family:'Cinzel',serif;font-size:0.95rem;font-weight:700;color:var(--gold-lt);">Cross-Faction</div>
-        </div>
-        <div style="background:var(--dark3);border:1px solid var(--border);border-radius:8px;padding:0.85rem 1.5rem;text-align:center;">
-          <div style="font-family:'Cinzel',serif;font-size:0.65rem;letter-spacing:2.5px;text-transform:uppercase;color:#666;margin-bottom:0.35rem;">Focus</div>
-          <div style="font-family:'Cinzel',serif;font-size:0.95rem;font-weight:700;color:var(--gold-lt);">Mythic+</div>
-        </div>
+    <section id="notes" class="panel maker" aria-labelledby="notes-title">
+      <div>
+        <h2 id="notes-title">Leave a note about it</h2>
+        <form id="note-form">
+          <label for="note-text">Your note</label>
+          <textarea id="note-text" rows="4" maxlength="180">I washed your bowl. We're close now.</textarea>
+          <label for="note-from">Signed</label>
+          <input id="note-from" type="text" maxlength="40" value="Nobody in particular">
+          <fieldset>
+            <legend>Put it on</legend>
+            <label><input type="radio" name="paper" value="sticky" checked> A sticky note</label>
+            <label><input type="radio" name="paper" value="sign"> A laminated sign</label>
+            <label><input type="radio" name="paper" value="memo"> An official memo</label>
+          </fieldset>
+          <button class="button" type="submit">Save the picture</button>
+          <p class="small" id="note-status" role="status"></p>
+        </form>
       </div>
-      <div style="text-align:center;margin-top:2rem;">
-        <a href="about.html" class="btn btn-secondary">Learn More</a>
-      </div>
-    </div>
-  </section>
-
-
-  <section style="padding:5rem 1.5rem;background-color:var(--dark);">
-    <div class="container" style="text-align:center;">
-      <h2 class="section-title">Who Fits Well Here</h2>
-      <div style="max-width:480px;margin:2rem auto 0;display:flex;flex-direction:column;gap:1rem;text-align:left;">
-        <div style="display:flex;align-items:flex-start;gap:0.85rem;">
-          <span style="color:var(--gold);font-size:1rem;line-height:1.6;flex-shrink:0;">&#8594;</span>
-          <p style="margin:0;color:var(--text);line-height:1.7;">Players who enjoy Mythic+ as their main form of content.</p>
-        </div>
-        <div style="display:flex;align-items:flex-start;gap:0.85rem;">
-          <span style="color:var(--gold);font-size:1rem;line-height:1.6;flex-shrink:0;">&#8594;</span>
-          <p style="margin:0;color:var(--text);line-height:1.7;">Players who want a consistent group of people to run keys with instead of relying on pugs.</p>
-        </div>
-        <div style="display:flex;align-items:flex-start;gap:0.85rem;">
-          <span style="color:var(--gold);font-size:1rem;line-height:1.6;flex-shrink:0;">&#8594;</span>
-          <p style="margin:0;color:var(--text);line-height:1.7;">Players who are willing to improve their class and learn dungeon mechanics.</p>
-        </div>
-        <div style="display:flex;align-items:flex-start;gap:0.85rem;">
-          <span style="color:var(--gold);font-size:1rem;line-height:1.6;flex-shrink:0;">&#8594;</span>
-          <p style="margin:0;color:var(--text);line-height:1.7;">Players who want a relaxed environment without drama, politics, or unnecessary arguments.</p>
-        </div>
-        <p style="margin-top:1rem;color:#888;font-size:0.92rem;line-height:1.7;">This guild is built for people who enjoy running keys regularly and want a stable community around that activity.</p>
-      </div>
-    </div>
-  </section>
-
-
-  <section style="padding:5rem 1.5rem;background-color:var(--dark2);">
-    <div class="container" style="text-align:center;">
-      <h2 class="section-title">Join the Community</h2>
-      <p class="section-sub">Most of our activity happens in Discord. Come hang out and run keys before you even apply.</p>
-      <div class="btn-or-row" style="margin-top:2rem;">
-        <a href="https://discord.gg/Dvw5UAqQgC" class="btn btn-discord" target="_blank" rel="noopener" style="font-size:1rem;padding:0.85rem 2.5rem;">Join Discord</a>
-        <span class="btn-or-text">or</span>
-        <a href="apply.html" class="btn btn-primary" style="font-size:1rem;padding:0.85rem 2.5rem;">Apply to Guild</a>
-      </div>
-      <div style="margin-top:1.5rem;display:inline-flex;align-items:center;gap:0.6rem;background:var(--dark3);border:1px solid var(--border);border-radius:8px;padding:0.75rem 1.5rem;">
-        <span style="width:10px;height:10px;border-radius:50%;background:#23d18b;display:inline-block;flex-shrink:0;"></span>
-        <span id="discordOnlineCount" style="font-family:'Cinzel',serif;font-size:1rem;font-weight:700;color:var(--text-lt);">—</span>
-        <span style="font-size:0.85rem;color:#888;">members online in Discord</span>
-      </div>
-      <script>
-        fetch('https://discord.com/api/guilds/846470516486963240/widget.json')
-          .then(r => r.json())
-          .then(d => { document.getElementById('discordOnlineCount').textContent = d.presence_count ?? '—'; })
-          .catch(() => {});
-      </script>
-    </div>
-  </section>
-
+      <canvas id="note-canvas" width="1200" height="1200" role="img" aria-label="Preview of your note"></canvas>
+    </section>
+  </main>
 
   <footer>
-    <div class="brand-bar"></div>
-    <div class="container footer-inner">
-      <div class="footer-logo">
-        <img src="logo-small.webp" alt="PassiveAggressive" class="footer-logo-img" width="128" height="128" loading="lazy" />
-        <span style="white-space:nowrap"><span style="color:var(--purple)">Passive</span><span style="color:#F4B800">Aggressive</span></span>
-      </div>
-      <p class="footer-sub">World of Warcraft Guild &bull; Est. 2026</p>
-      <p class="footer-copy">&copy; 2026 PassiveAggressive. Not affiliated with Blizzard Entertainment.</p>
-    </div>
+    <p>Last updated by me. Again.</p>
   </footer>
 
-  <script src="script.js"></script>
-  <script>
-    // Hero stat counter
-    function animateCount(el, target, duration = 1800) {
-      let start = 0;
-      const step = Math.ceil(target / (duration / 16));
-      const timer = setInterval(() => {
-        start = Math.min(start + step, target);
-        el.textContent = start;
-        if (start >= target) clearInterval(timer);
-      }, 16);
-    }
-    const blizzPromise = fetch('https://pa-proxy.pnutjr-lw.workers.dev/blizzard-token', {
-      method: 'POST', signal: AbortSignal.timeout(10000)
-    })
-      .then(r => { if (!r.ok) throw new Error('Token unavailable'); return r.json(); })
-      .then(({ access_token }) => {
-        if (!access_token) throw new Error('Token unavailable');
-        return fetch('https://us.api.blizzard.com/data/wow/guild/area-52/passiveaggressive/roster?namespace=profile-us&locale=en_US', {
-          headers: { 'Authorization': `Bearer ${access_token}` }, signal: AbortSignal.timeout(10000)
-        });
-      })
-      .then(r => { if (!r.ok) throw new Error('Roster unavailable'); return r.json(); })
-      .then(data => {
-        if (!Array.isArray(data.members)) throw new Error('Roster unavailable');
-        const el = document.getElementById('statMembers');
-        if (window.matchMedia('(prefers-reduced-motion: reduce)').matches) el.textContent = data.members.length;
-        else animateCount(el, data.members.length);
-      })
-      .catch(() => {
-        const el = document.getElementById('statMembers');
-        el.textContent = '—';
-        el.setAttribute('aria-label', 'Member count currently unavailable');
-      })
-      .finally(() => { document.getElementById('heroStats').style.opacity = '1'; });
-
-    // Midnight S2 M+ countdown — August 18 2026, 10:00 AM PDT (17:00 UTC)
-    (function () {
-      const target = new Date('2026-08-18T17:00:00Z');
-      const banner = document.getElementById('countdownBanner');
-      const timer  = document.getElementById('countdownTimer');
-
-      function update() {
-        const diff = target - Date.now();
-        if (diff <= 0) {
-          banner.style.display = 'none';
-          document.getElementById('seasonLiveBadge').style.display = '';
-          return;
-        }
-        banner.style.display = '';
-        const d = Math.floor(diff / 86400000);
-        const h = Math.floor((diff % 86400000) / 3600000);
-        const m = Math.floor((diff % 3600000) / 60000);
-        const s = Math.floor((diff % 60000) / 1000);
-        timer.innerHTML =
-          `<span class="cd-unit"><span class="cd-num">${d}</span><span class="cd-label">Days</span></span>` +
-          `<span class="cd-sep">:</span>` +
-          `<span class="cd-unit"><span class="cd-num">${String(h).padStart(2, '0')}</span><span class="cd-label">Hrs</span></span>` +
-          `<span class="cd-sep">:</span>` +
-          `<span class="cd-unit"><span class="cd-num">${String(m).padStart(2, '0')}</span><span class="cd-label">Min</span></span>` +
-          `<span class="cd-sep">:</span>` +
-          `<span class="cd-unit"><span class="cd-num">${String(s).padStart(2, '0')}</span><span class="cd-label">Sec</span></span>`;
-      }
-
-      update();
-      setInterval(update, 1000);
-    })();
-  </script>
+  <script src="lines.js"></script>
+  <script src="app.js"></script>
 </body>
 </html>
