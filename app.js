@@ -85,57 +85,22 @@ $("daily-text").textContent = DAILY[day % DAILY.length];
 $("daily-use").addEventListener("click", () => putOnNote($("daily-text").textContent));
 
 const canvas = $("note-canvas");
-const ctx = canvas.getContext("2d");
-const PAPERS = {
-  sticky: { size: [1200, 1200], font: "'Gochi Hand'", weight: 400, max: 150, box: [210, 230, 780, 620] },
-  sign: { size: [1500, 1100], font: "Archivo", weight: 800, max: 150, box: [190, 330, 1120, 460] },
-  memo: { size: [1200, 1500], font: "Archivo", weight: 400, max: 74, box: [210, 610, 780, 560] }
-};
+
+function currentNote() {
+  return {
+    kind: checked("paper"),
+    text: $("note-text").value.trim() || "No, nothing. Never mind.",
+    from: $("note-from").value.trim() || "You know who"
+  };
+}
 
 function drawNote() {
-  const kind = checked("paper");
-  const paper = PAPERS[kind];
-  const text = $("note-text").value.trim() || "No, nothing. Never mind.";
-  const from = $("note-from").value.trim() || "You know who";
-  [canvas.width, canvas.height] = paper.size;
-  const [width, height] = paper.size;
-  ctx.fillStyle = "#c9d6cd";
-  ctx.fillRect(0, 0, width, height);
-  if (kind === "sticky") {
-    ctx.translate(width / 2, height / 2);
-    ctx.rotate(-0.03);
-    ctx.translate(-width / 2, -height / 2);
-    sheet(ctx, 130, 130, 940, 940, "#ffe66d", 0);
-    ctx.fillStyle = "#1d3f94";
-    fitText(ctx, text, paper, false);
-    label(ctx, `– ${from}`, 990, 930, "400 64px 'Gochi Hand'", "right", 780);
-  } else if (kind === "sign") {
-    sheet(ctx, 80, 80, 1340, 940, "#fdfdfa", 34);
-    ctx.strokeStyle = "#b9c3bf";
-    ctx.lineWidth = 3;
-    ctx.beginPath();
-    ctx.roundRect(104, 104, 1292, 892, 20);
-    ctx.stroke();
-    ctx.fillStyle = "#c3272b";
-    label(ctx, "A FRIENDLY REMINDER", 750, 180, "900 88px Archivo", "center", 1120);
-    ctx.fillStyle = "#20282b";
-    fitText(ctx, text, paper, true);
-    label(ctx, `Thank you! ${from}`, 750, 860, "500 50px Archivo", "center", 1120);
-  } else {
-    sheet(ctx, 110, 90, 980, 1320, "#fdfdfa", 0);
-    ctx.fillStyle = "#20282b";
-    label(ctx, "Memo", 210, 180, "900 130px Archivo", "left", 780);
-    label(ctx, "To: You know who you are", 210, 360, "500 44px Archivo", "left", 780);
-    label(ctx, `From: ${from}`, 210, 420, "500 44px Archivo", "left", 780);
-    label(ctx, "About: Nothing. It's fine.", 210, 480, "500 44px Archivo", "left", 780);
-    ctx.fillRect(210, 560, 780, 4);
-    fitText(ctx, text, paper, false);
-    label(ctx, "No need to reply. I'll know.", 210, 1270, "500 40px Archivo", "left", 780);
-  }
-  canvas.setAttribute("aria-label", `Preview of your note: ${text} Signed, ${from}`);
+  $("note-status").textContent = "";
+  paintNote(canvas, currentNote());
 }
 
 $("note-form").addEventListener("input", drawNote);
+$("note-link").addEventListener("click", () => copyLink(currentNote(), $("note-status")));
 $("note-form").addEventListener("submit", event => {
   event.preventDefault();
   drawNote();

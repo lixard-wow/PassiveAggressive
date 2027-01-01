@@ -96,7 +96,10 @@
             <label><input type="radio" name="paper" value="sign"> A laminated sign</label>
             <label><input type="radio" name="paper" value="memo"> An official memo</label>
           </fieldset>
-          <button class="button" type="submit">Save the picture</button>
+          <div class="row">
+            <button class="button" type="submit">Save the picture</button>
+            <button class="plain" type="button" id="note-link">Copy a link to send</button>
+          </div>
           <p class="small" id="note-status" role="status"></p>
         </form>
       </div>
@@ -115,6 +118,8 @@
 
   <script src="lines.js"></script>
   <script src="draw.js"></script>
+  <script src="awards.js"></script>
+  <script src="links.js"></script>
   <script src="app.js"></script>
 </body>
 </html>

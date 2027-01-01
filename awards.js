@@ -17,3 +17,11 @@ const VERDICTS = [
   { id: "professional", upTo: 16, title: "Professionally Fine", text: "You've never raised your voice in your life. You've never needed to. People just feel a draft.", reason: "For never once saying what the matter was." },
   { id: "last-word", upTo: 21, title: "Per My Last Everything", text: "You didn't take this quiz. You left it a note. We'd say more, but we know you're keeping a list.", reason: "For keeping a list, and mentioning that there's a list." }
 ];
+
+function findAward(id) {
+  return [...AWARDS, ...VERDICTS].find(award => award.id === id);
+}
+
+function ownAward(title) {
+  return { id: "own", title, reason: "For reasons everyone already knows." };
+}

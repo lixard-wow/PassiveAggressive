@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Someone left you a note – PassiveAggressive</title>
+  <meta name="referrer" content="no-referrer">
+  <meta name="robots" content="noindex">
+  <meta name="description" content="No rush. They said it twice.">
+  <link rel="icon" type="image/svg+xml" href="/favicon.svg">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@75..125,400..900&family=Gochi+Hand&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/style.css">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://passiveaggressive.us/note.html">
+  <meta property="og:title" content="Someone left you a note.">
+  <meta property="og:description" content="No rush. They said it twice.">
+  <meta property="og:image" content="https://passiveaggressive.us/share-note.png">
+  <meta name="twitter:card" content="summary_large_image">
+</head>
+<body>
+  <header class="top">
+    <a class="name" href="/">PassiveAggressive</a>
+    <nav aria-label="Main">
+      <a href="/#translator">Translator</a>
+      <a href="/#notes">Note maker</a>
+      <a href="/quiz.html">Quiz</a>
+      <a href="/certificates.html">Certificates</a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero" id="closed">
+      <div class="sign">
+        <h1 id="title">Someone left you a note.</h1>
+        <p id="intro">They said there's no rush. They said it twice.</p>
+        <button type="button" class="button" id="show">Fine, show me</button>
+        <a class="button" id="instead" href="/#notes" hidden>Write your own instead</a>
+      </div>
+      <ul class="replies" aria-label="Note stuck to the sign">
+        <li class="sticky yellow">We didn't write it. We just hold the tape.</li>
+      </ul>
+    </section>
+    <section class="opened" id="opened" hidden>
+      <h2 id="opened-title" tabindex="-1">Here it is</h2>
+      <canvas id="note-canvas" width="1200" height="1200" role="img" aria-label="Your note"></canvas>
+      <div class="row">
+        <a class="button" id="reply" href="/#notes">Write one back</a>
+        <button type="button" class="plain" id="save">Save the picture</button>
+      </div>
+      <p class="small" id="note-status" role="status"></p>
+      <p class="small">Whoever sent you this link wrote it. PassiveAggressive didn't, and doesn't keep a copy.</p>
+    </section>
+  </main>
+
+  <footer>
+    <p>Last updated by me. Again.</p>
+  </footer>
+
+  <script src="draw.js"></script>
+  <script src="awards.js"></script>
+  <script src="links.js"></script>
+  <script src="note.js"></script>
+</body>
+</html>

@@ -7,7 +7,8 @@ Static site at https://passiveaggressive.us/. GitHub Pages publishes the root of
 - `quiz.html`, `quiz.js`: the quiz questions. Scores map to `VERDICTS` in `awards.js`.
 - `certificates.html`, `certificates.js`: the certificate maker. Awards are in `awards.js`.
 - `draw.js`: canvas drawing and saving shared by the note and certificate makers.
-- `share.png`: the picture shown when the site is linked.
+- `note.html`, `note.js`, `links.js`: notes and certificates sent as a link. The message is packed into the part after `#`, so it is never sent to the server. Keep Analytics off `note.html` so the message stays private.
+- `share.png`, `share-note.png`: the pictures shown when the site is linked.
 
 ## Guides
 

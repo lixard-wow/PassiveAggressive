@@ -66,7 +66,12 @@ button, .button { font: 700 1rem/1.2 var(--print); cursor: pointer; }
 .small { font-size: .95rem; }
 .more { padding-top: 5.5rem; }
 .more p { max-width: 58ch; margin-top: 1rem; }
-#cert-form .button { margin-top: .75rem; }
+form .row { align-items: center; margin-top: .5rem; }
+form .small { overflow-wrap: anywhere; }
+.opened { max-width: 620px; margin-inline: auto; padding-top: 1.5rem; display: grid; gap: 1.25rem; }
+.opened h2:focus { outline: none; }
+.opened .row { align-items: center; }
+#closed .sign h1 { font-size: clamp(2.8rem, 9vw, 6.5rem); }
 .first { padding-top: 2.5rem; }
 .panel h1 { font-size: clamp(2.3rem, 5vw, 3.6rem); }
 #own-award { width: 100%; display: grid; gap: .6rem; font-weight: 700; margin-top: .5rem; }

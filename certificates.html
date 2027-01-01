@@ -50,7 +50,10 @@
           </div>
           <label for="cert-from">Signed</label>
           <input id="cert-from" type="text" maxlength="40" value="Everyone else">
-          <button class="button" type="submit">Save the certificate</button>
+          <div class="row">
+            <button class="button" type="submit">Save the certificate</button>
+            <button class="plain" type="button" id="cert-link">Copy a link to send</button>
+          </div>
           <p class="small" id="cert-status" role="status"></p>
         </form>
       </div>
@@ -64,6 +67,7 @@
 
   <script src="draw.js"></script>
   <script src="awards.js"></script>
+  <script src="links.js"></script>
   <script src="certificates.js"></script>
 </body>
 </html>
